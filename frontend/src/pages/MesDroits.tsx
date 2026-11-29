@@ -82,7 +82,7 @@ const POURQUOI: Record<string, { regles: string[]; texte: ReactNode }> = {
     {' '}Ce montant fixe est prévu par le III de l'<a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038929265" target="_blank" rel="noreferrer">article R844-4
     du code de la sécurité sociale</a> : 30 % de la base mensuelle des allocations familiales par enfant (22,5 % dans certains cas), en vigueur depuis le 1er septembre 2019.</> },
   ars: { regles: [], texte: "Versée une fois par an, fin août, pour chaque enfant de 6 à 18 ans scolarisé, sous condition de ressources. Son montant dépend de l'âge de l'enfant." },
-  aspa: { regles: ['prestations.aspa.montant_personne_seule'], texte: 'Le minimum vieillesse garantit un revenu minimal aux personnes âgées.' },
+  aspa: { regles: ['prestations.aspa.montant_personne_seule'], texte: <>Le minimum vieillesse (<Terme id="aspa">ASPA</Terme>) garantit un revenu minimal aux personnes âgées.</> },
   aah: { regles: ['prestations.aah.montant'], texte: 'Allocation pour les personnes en situation de handicap aux ressources modestes.' },
   salaire_net: { regles: ['fiscalite.csg.salaires_taux'], texte: 'Salaire brut moins les cotisations sociales, la CSG et la CRDS.' },
   revenu_micro: { regles: ['travail.micro_entreprise.cotisations_services', 'travail.micro_entreprise.cotisations_vente', 'travail.micro_entreprise.cotisations_liberal'],

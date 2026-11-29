@@ -34,7 +34,7 @@ export default function Sources() {
           <ul className="list">{data?.sources.map((s) => <SourceItem key={s.id} s={s} />)}</ul>
         </div>
       )}
-      <p className="small muted" style={{ marginTop: 12 }}>Les types de sources sont classés par fiabilité intrinsèque : <Link to="/methode#sources">en savoir plus</Link>.</p>
+      <p className="small muted" style={{ marginTop: 12 }}>Les types de sources sont classés par fiabilité intrinsèque : <Link className="lien-fin-phrase" to="/methode#sources">en savoir plus</Link>.</p>
     </div>
   )
 }
