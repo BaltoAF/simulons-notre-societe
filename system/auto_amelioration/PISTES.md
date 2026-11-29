@@ -363,6 +363,8 @@ Chaque piste dit d'où elle vient. Les pistes « à soumettre » relèvent du re
 
 ## Fait
 
+- 29/11/2026 (visite du lexique, des sources et de la fiabilité, dimanche) : « ASPA (minimum vieillesse) » et « Prélèvements obligatoires » ajoutés au lexique, ASPA expliquée au toucher dans « Mes droits » ; liens « en savoir plus » et « comment c'est fait » à zone tactile agrandie. Aucun débordement à 390 px. Reste : relier « prélèvements obligatoires » aux pages du budget, dire « taux de remplacement » et « crédit d'impôt » en clair.
+
 - 28/11/2026 (visite des propositions et de « Comparer », samedi) : aucun débordement à 390 px ; « heures supplémentaires » (25 % / 50 %, L3121-36) et « forfait en jours » (218 jours, L3121-64) ajoutés au lexique et expliqués au toucher dans les grandes questions ; page « introuvable » avec cinq parcours au lieu d'une impasse ; bouton « Un avis sur cette page » du pied de page à 44 px de haut sur téléphone. Reste : « Retour à l'accueil » des anciennes impasses, relire la page d'une proposition chiffrée à 390 px (aucune proposition publique dans la copie locale).
 
 - 27/11/2026 (visite du budget et de « Vrai ou faux », vendredi) : les affirmations en titre des cartes expliquent RSA et dette au toucher ; « Durée légale du travail » ajoutée au lexique (Code du travail L3121-27) et expliquée dans la carte des 35 heures ; titres du registre des sources plus faciles à toucher sur téléphone. Aucun débordement à 390 px sur budget, sources, lexique. Reste : « heures supplémentaires » et « forfait » à dire en clair (source Code du travail à joindre).

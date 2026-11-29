@@ -29,7 +29,7 @@ export default function VosAvis() {
     <div className="container page" style={{ maxWidth: 900 }}>
       <h1>Ce que vos avis ont changé</h1>
       <p className="lead ink2">Chaque jour, les avis laissés sur le site sont lus et servent à l'améliorer, en suivant une charte publique
-        (<Link to="/qui-fait-ce-site">comment c'est fait</Link>). Voici chaque décision, avec sa raison.</p>
+        (<Link className="lien-fin-phrase" to="/qui-fait-ce-site">comment c'est fait</Link>). Voici chaque décision, avec sa raison.</p>
       <div className="row" style={{ marginBottom: 18 }}>
         <button className="btn primary" onClick={ouvrirAvis}><MessageSquarePlus size={16} /> Donner mon avis</button>
         {data && recus > 0 && <span className="small muted">{recus} avis reçus · {appliques} ont déjà amélioré le site</span>}
