@@ -458,3 +458,4 @@ Chaque piste dit d'où elle vient. Les pistes « à soumettre » relèvent du re
   en clair dans le tableau (qui est « gagnant » : pouvoir d'achat en hausse, TVA comprise). Fait le 22/11/2026 (entrée « Gagnants et perdants » du lexique).
 - **Lexique, dimanche 22/11/2026** : « France Travail » ajouté ; « SMIC » relié dans « Notre méthode ». Reste : France Travail dans les
   aides de « Mes droits » (chaînes de texte simples, à passer en JSX avec `Terme`).
+- **Accueil, lundi 30/11/2026** : OpenFisca, AGPL, Licence Ouverte expliqués (fait). Reste : « médian » (entrée du lexique ajoutée) à relier dans les textes des grandes questions (« Le travail »), aujourd'hui des chaînes simples.
