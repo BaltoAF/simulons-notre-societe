@@ -4,6 +4,7 @@ import { ChevronDown, GitFork, LogIn, LogOut, Menu, User, X } from 'lucide-react
 import { api } from './lib/api'
 import { useApp } from './lib/state'
 import { Loading, useClickOutside } from './components/ui'
+import { Terme } from './components/Terme'
 import { Bienvenue } from './components/Bienvenue'
 import { DonnerAvis, ouvrirAvis } from './components/DonnerAvis'
 import Accueil from './pages/Accueil'
@@ -136,7 +137,7 @@ function Footer() {
       <div className="container row between top">
         <div style={{ maxWidth: 560 }}>
           <div className="logo" style={{ marginBottom: 6 }}><GitFork size={18} /> Simulons notre société</div>
-          <p className="small">Un bien commun numérique : code sous licence AGPL, données sous Licence Ouverte. Chaque chiffre est relié à ses sources.
+          <p className="small">Un bien commun numérique : code sous <Terme id="agpl">licence AGPL</Terme>, données sous <Terme id="licence_ouverte">Licence Ouverte</Terme>. Chaque chiffre est relié à ses sources.
             Visites comptées de façon anonyme, par le site lui-même : ni cookie, ni outil tiers.
             Simulons notre société est un projet indépendant ; il ne représente aucune administration.</p>
         </div>

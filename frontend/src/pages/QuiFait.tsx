@@ -2,6 +2,7 @@
 // Test Gérard (lecteur méfiant) : « on ne sait pas qui est derrière », et le mot « IA » n'apparaissait nulle part.
 // L'IA est dite ici, mais pas en titre ni en vitrine ailleurs : le sujet clive (choix du responsable).
 import { Link } from 'react-router-dom'
+import { Terme } from '../components/Terme'
 import { Calculator, Coins, FileText, RefreshCw, Scale, ShieldCheck } from 'lucide-react'
 
 const DEPOT = 'https://github.com/BaltoAF/simulons-notre-societe'
@@ -15,7 +16,7 @@ export default function QuiFait() {
       <div className="stack">
         <div className="card">
           <h2 style={{ fontSize: '1.2rem', marginTop: 0 }}><Calculator size={20} /> D'où viennent les chiffres</h2>
-          <p style={{ marginTop: 0 }}>Les impôts et les aides de chaque foyer sont calculés par <strong>OpenFisca-France</strong>, un modèle public de la
+          <p style={{ marginTop: 0 }}>Les impôts et les aides de chaque foyer sont calculés par <strong><Terme id="openfisca">OpenFisca</Terme>-France</strong>, un modèle public de la
             loi française, aussi utilisé par l'Assemblée nationale. Les autres chiffres viennent de sources officielles (Insee, DREES, DGFiP,
             ministères…) ou d'études publiées : chacun est relié à sa source, dans le <Link to="/sources">registre des sources</Link>.</p>
           <p style={{ marginBottom: 0 }}>Le site compare ses calculs aux chiffrages officiels des mêmes réformes et publie les écarts, même quand ils ne
@@ -33,7 +34,7 @@ export default function QuiFait() {
         </div>
         <div className="card">
           <h2 style={{ fontSize: '1.2rem', marginTop: 0 }}><FileText size={20} /> Tout est ouvert</h2>
-          <p style={{ margin: 0 }}>Le code du site est public (licence AGPL) et ses données aussi (Licence Ouverte) : chacun peut vérifier comment un
+          <p style={{ margin: 0 }}>Le code du site est public (<Terme id="agpl">licence AGPL</Terme>) et ses données aussi (<Terme id="licence_ouverte">Licence Ouverte</Terme>) : chacun peut vérifier comment un
             chiffre est calculé, ou reprendre le site. <a href={DEPOT} target="_blank" rel="noreferrer">Voir le code</a> ·{' '}
             <Link to="/systeme">Journal des mises à jour</Link> · <Link to="/methode">Méthode et indice de confiance</Link></p>
         </div>
