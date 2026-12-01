@@ -357,11 +357,12 @@ Chaque piste dit d'où elle vient. Les pistes « à soumettre » relèvent du re
 
 ## En bêta
 
-- **Page « Tester le site en 10 minutes »** (/tester, depuis le 30/10/2026), à envoyer à de vrais testeurs. Bilan du
-  17/11/2026 : aucun avis reçu, aucun chiffre de visites exploitable ; badge gardé, nouveau bilan à partir du 01/12/2026.
+(aucune pour le moment)
 
 
 ## Fait
+
+- 01/12/2026 (visite de « Mes droits », mardi) : « Crédit d'impôt » et « Taux de remplacement » ajoutés au lexique ; « crédit d'impôt » expliqué au toucher dans « Mes droits » et dans le coût de la garde. Bilan de la page « Tester le site » (aucun avis reçu, retours neutres) : gardée, badge Bêta retiré. Reste : relier « taux de remplacement » dans les textes des retraites ; « prélèvements obligatoires » aux pages du budget.
 
 - 29/11/2026 (visite du lexique, des sources et de la fiabilité, dimanche) : « ASPA (minimum vieillesse) » et « Prélèvements obligatoires » ajoutés au lexique, ASPA expliquée au toucher dans « Mes droits » ; liens « en savoir plus » et « comment c'est fait » à zone tactile agrandie. Aucun débordement à 390 px. Reste : relier « prélèvements obligatoires » aux pages du budget, dire « taux de remplacement » et « crédit d'impôt » en clair.
 

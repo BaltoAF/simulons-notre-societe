@@ -73,10 +73,10 @@ export function CoutGarde({ s, lignes, valeurs }: { s: SituationSaisie; lignes: 
             <li><div className="list-row"><span>Complément de la CAF (<Terme id="cmg">CMG</Terme>)</span><strong className={`delta ${a.cmg > 0 ? 'pos' : ''}`}>{a.cmg > 0 ? '−' : ''}{euros(a.cmg)}</strong></div>
               {a.cmg === 0 && <div className="small muted" style={{ marginTop: 2 }}>À ce niveau de revenus, le complément est nul.</div>}</li>
             <li><div className="list-row"><span><strong>Chaque mois, vous payez</strong></span><strong>{euros(a.paye)}</strong></div></li>
-            {moinsDe6 && <li><div className="list-row"><span>Crédit d'impôt, versé l'année suivante</span><strong className="delta pos">−{euros(a.creditAn)} pour l'année</strong></div>
+            {moinsDe6 && <li><div className="list-row"><span><Terme id="credit_impot">Crédit d'impôt</Terme>, versé l'année suivante</span><strong className="delta pos">−{euros(a.creditAn)} pour l'année</strong></div>
               <div className="small muted" style={{ marginTop: 2 }}>Les impôts vous le versent même si vous ne payez pas d'impôt.</div></li>}
           </ul>
-          {moinsDe6 && <div style={{ marginTop: 8 }}>Au final, crédit d'impôt compris : <strong>environ {euros(a.final)} par mois</strong>.</div>}
+          {moinsDe6 && <div style={{ marginTop: 8 }}>Au final, <Terme id="credit_impot">crédit d'impôt</Terme> compris : <strong>environ {euros(a.final)} par mois</strong>.</div>}
           {creche != null && <div className="small ink2" style={{ marginTop: 8 }}>En crèche, au tarif que fixe la CAF selon les revenus, les mêmes heures
             coûteraient environ {euros(creche)} par mois, soit environ {euros(crecheFinal!)} une fois le crédit d'impôt déduit (repas et couches souvent compris).</div>}
           {e.auDessusDuPlafond && <div className="small muted" style={{ marginTop: 4 }}>Votre tarif dépasse {euros(p.plafondHoraire, 2)} de l'heure : le complément ne compte pas ce qui dépasse.</div>}

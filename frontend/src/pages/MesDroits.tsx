@@ -369,7 +369,7 @@ export default function MesDroits() {
                         : <><strong className="delta neg">il manque {euros(-apresLoyer)}</strong> chaque mois.</>}</div>
                     )}
                     <div className="small" style={{ marginTop: 6 }}>Calcul pour : {resumeSituation(s)} · <button className="lien" onClick={() => setStep(0)}>modifier</button></div>
-                    {gardeConcernee(s) && <div className="small muted" style={{ marginTop: 4 }}>Non compté ici : les aides à la garde d'un jeune enfant (complément de la <Terme id="caf">CAF</Terme>, crédit d'impôt), à estimer plus bas.</div>}
+                    {gardeConcernee(s) && <div className="small muted" style={{ marginTop: 4 }}>Non compté ici : les aides à la garde d'un jeune enfant (complément de la <Terme id="caf">CAF</Terme>, <Terme id="credit_impot">crédit d'impôt</Terme>), à estimer plus bas.</div>}
                   </div>
                   <ConfidenceBadge c={res.confiance} align="right" />
                 </div>

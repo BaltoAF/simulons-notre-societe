@@ -4,7 +4,6 @@
 import { Link } from 'react-router-dom'
 import { Clock, Landmark, MessageSquare, Shuffle, Wallet } from 'lucide-react'
 import { ouvrirAvis } from '../components/DonnerAvis'
-import { Beta } from '../components/Beta'
 
 const MISSIONS = [
   { icone: Wallet, titre: 'Vos droits', lien: '/mes-droits', bouton: 'Calculer mes droits',
@@ -21,7 +20,7 @@ const MISSIONS = [
 export default function Tester() {
   return (
     <div className="container page" style={{ maxWidth: 820 }}>
-      <h1><Clock size={28} /> Tester le site en 10 minutes <Beta /></h1>
+      <h1><Clock size={28} /> Tester le site en 10 minutes</h1>
       <p className="lead ink2">Ce site veut que chacun, sans connaissances en économie, comprenne les règles de la France et leurs effets.
         Pour savoir s'il y arrive, rien ne vaut votre regard. Faites ces trois petites missions, à votre rythme, sur téléphone ou sur ordinateur.</p>
       <div className="notice" style={{ marginBottom: 18 }}><div>Il n'y a pas de bonne ou de mauvaise réponse : <strong>si quelque chose vous
