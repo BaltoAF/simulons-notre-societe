@@ -296,7 +296,7 @@ export default function Budget() {
         </div>
         <div className="card">
           <h3><PiggyBank size={18} /> D'où vient l'argent</h3>
-          <p className="small muted">Principales recettes publiques ({n.recettes[0]?.annee}).</p>
+          <p className="small muted">Principales recettes publiques ({n.recettes[0]?.annee}) : surtout des impôts et des cotisations, ce qu'on appelle les <Terme id="prelevements_obligatoires">prélèvements obligatoires</Terme>.</p>
           {(toutesRecettes ? n.recettes : n.recettes.slice(0, 5)).map((r) => (
             <div key={r.id} style={{ marginBottom: 12 }}>
               <div className="row between small"><strong>{r.titre}</strong><span>{milliards(r.md)} · {euros(r.par_habitant_an)}/hab.</span></div>

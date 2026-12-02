@@ -944,3 +944,6 @@ section.card.depliant:not(.ouvert):not(.link):hover { border-color: var(--primar
 
 /* Comparer : écart entre deux propositions, indicateur par indicateur */
 .ecart-comparaison { margin-top: 14px; padding: 12px 14px; border-radius: 12px; background: var(--conteneur); }
+
+/* Boutons texte (« Des idées », « Le budget de l'État »…) : zone tactile d'au moins 44 px sur écran tactile */
+@media (pointer: coarse), (max-width: 640px) { .btn.ghost { min-height: 44px; } }

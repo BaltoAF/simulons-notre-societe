@@ -362,6 +362,8 @@ Chaque piste dit d'où elle vient. Les pistes « à soumettre » relèvent du re
 
 ## Fait
 
+- 02/12/2026 (visite de l'atelier, mercredi) : boutons texte (« Des idées », « Le budget de l'État »…) à 44 px de haut sur téléphone ; « prélèvements obligatoires » relié dans « D'où vient l'argent » (budget) ; « Retraite par répartition » ajouté au lexique. Aucun débordement à 390 px. Reste : relier « répartition » et « taux de remplacement » dans les textes des retraites (chaînes simples, à passer en JSX avec `Terme`) ; étapes 3 et 4 de l'atelier (effets, équilibres) à relire.
+
 - 01/12/2026 (visite de « Mes droits », mardi) : « Crédit d'impôt » et « Taux de remplacement » ajoutés au lexique ; « crédit d'impôt » expliqué au toucher dans « Mes droits » et dans le coût de la garde. Bilan de la page « Tester le site » (aucun avis reçu, retours neutres) : gardée, badge Bêta retiré. Reste : relier « taux de remplacement » dans les textes des retraites ; « prélèvements obligatoires » aux pages du budget.
 
 - 29/11/2026 (visite du lexique, des sources et de la fiabilité, dimanche) : « ASPA (minimum vieillesse) » et « Prélèvements obligatoires » ajoutés au lexique, ASPA expliquée au toucher dans « Mes droits » ; liens « en savoir plus » et « comment c'est fait » à zone tactile agrandie. Aucun débordement à 390 px. Reste : relier « prélèvements obligatoires » aux pages du budget, dire « taux de remplacement » et « crédit d'impôt » en clair.
