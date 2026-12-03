@@ -60,6 +60,8 @@ const TERMES: [RegExp, string][] = [
   [/prime d['’]activité/i, 'prime_activite'], [/allocation aux adultes handicapés|\bAAH\b/, 'aah'], [/\bAPL\b/, 'apl'], [/\bCAF\b/, 'caf'], [/\bCRDS\b/, 'crds'],
   [/\bInsee\b/, 'insee'], [/\bEurostat\b/, 'eurostat'], [/\bCepii\b/, 'cepii'], [/\bDGFiP\b/, 'dgfip'], [/France Travail/, 'france_travail'],
   [/durée légale/i, 'duree_legale'], [/heures supplémentaires/i, 'heures_sup'], [/forfait(?:s)? (?:en )?jours?/i, 'forfait_jours'], [/\bdette\b/, 'dette'], [/\bdéficit\b/, 'deficit'],
+  [/taux de remplacement/i, 'taux_remplacement'], [/«[\s\u202f\u00a0]?répartition[\s\u202f\u00a0]?»/i, 'repartition'], [/\bmédian(?:e)?\b/i, 'mediane'],
+  [/\binflation\b/i, 'inflation'], [/\bindexation\b|\bindexé(?:e|s|es)?\b|\brevalorisation\b/i, 'indexation'],
 ]
 
 function avecTermes(txt: string, deja: Set<string>): ReactNode[] {
