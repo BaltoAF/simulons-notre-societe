@@ -362,6 +362,8 @@ Chaque piste dit d'où elle vient. Les pistes « à soumettre » relèvent du re
 
 ## Fait
 
+- 03/12/2026 (visite des grandes questions, jeudi) : « médian » expliqué au toucher dans les grandes questions ; « inflation » et « indexation » ajoutés au lexique et reliés. 10 questions relues à 390 px : aucun débordement, liens de retour déjà à bonne taille. Reste : relier « taux de remplacement » et « répartition » dans les textes des retraites (chaînes simples dans les pages, hors grandes questions).
+
 - 02/12/2026 (visite de l'atelier, mercredi) : boutons texte (« Des idées », « Le budget de l'État »…) à 44 px de haut sur téléphone ; « prélèvements obligatoires » relié dans « D'où vient l'argent » (budget) ; « Retraite par répartition » ajouté au lexique. Aucun débordement à 390 px. Reste : relier « répartition » et « taux de remplacement » dans les textes des retraites (chaînes simples, à passer en JSX avec `Terme`) ; étapes 3 et 4 de l'atelier (effets, équilibres) à relire.
 
 - 01/12/2026 (visite de « Mes droits », mardi) : « Crédit d'impôt » et « Taux de remplacement » ajoutés au lexique ; « crédit d'impôt » expliqué au toucher dans « Mes droits » et dans le coût de la garde. Bilan de la page « Tester le site » (aucun avis reçu, retours neutres) : gardée, badge Bêta retiré. Reste : relier « taux de remplacement » dans les textes des retraites ; « prélèvements obligatoires » aux pages du budget.
