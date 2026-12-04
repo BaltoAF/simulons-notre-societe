@@ -89,6 +89,11 @@ const LEVIERS_FONCTION: Record<string, [string, string]> = {
 }
 
 // Le budget de l'État, domaine par domaine : ce qu'on peut changer, ce qui est verrouillé (et pourquoi), et comment le modifier.
+// Recettes dont le nom est un mot technique : expliqué au toucher (mêmes entrées du lexique que dans « Mes droits »)
+const TERME_RECETTE: Record<string, string> = { cotisations_sociales_effectives: 'cotisations', tva: 'tva', csg: 'csg', impot_societes: 'impot_societes', taxe_fonciere: 'taxe_fonciere' }
+// Dépenses « obligatoires » de l'État : une icône d'aide dit en clair de quoi il s'agit
+const TERME_MISSION: Record<string, string> = { remboursements_degrevements: 'remboursements', engagements_financiers_etat: 'charge_dette' }
+
 function BudgetEtat({ missions, depenseTotale }: { missions: { id: string; titre: string; md: number }[]; depenseTotale: number }) {
   const [tout, setTout] = useState(false)
   const totalEtat = missions.reduce((a, x) => a + x.md, 0)
@@ -114,7 +119,7 @@ function BudgetEtat({ missions, depenseTotale }: { missions: { id: string; titre
               <div key={x.id} className="ligne-montant">
                 <div className="row between" style={{ flexWrap: 'nowrap', gap: 10 }}>
                   <span style={{ minWidth: 0 }}>
-                    {i.verrou && <Lock size={14} color="var(--ink-2)" style={{ verticalAlign: -2 }} />} <Link to={`/regles/r/${x.id}`}>{i.nom}</Link>
+                    {i.verrou && <Lock size={14} color="var(--ink-2)" style={{ verticalAlign: -2 }} />} <Link to={`/regles/r/${x.id}`}>{i.nom}</Link> {TERME_MISSION[x.id.split('.').pop() ?? ''] && <Terme id={TERME_MISSION[x.id.split('.').pop() ?? '']} icone />}
                     {i.verrou && <span className="badge" style={{ marginLeft: 6 }}>obligatoire</span>}
                   </span>
                   <strong className="small" style={{ whiteSpace: 'nowrap' }}>{milliards(x.md)}</strong>
@@ -299,7 +304,7 @@ export default function Budget() {
           <p className="small muted">Principales recettes publiques ({n.recettes[0]?.annee}) : surtout des impôts et des cotisations, ce qu'on appelle les <Terme id="prelevements_obligatoires">prélèvements obligatoires</Terme>.</p>
           {(toutesRecettes ? n.recettes : n.recettes.slice(0, 5)).map((r) => (
             <div key={r.id} style={{ marginBottom: 12 }}>
-              <div className="row between small"><strong>{r.titre}</strong><span>{milliards(r.md)} · {euros(r.par_habitant_an)}/hab.</span></div>
+              <div className="row between small"><strong>{TERME_RECETTE[r.id.split('.').pop() ?? ''] ? <Terme id={TERME_RECETTE[r.id.split('.').pop() ?? '']}>{r.titre}</Terme> : r.titre}</strong><span>{milliards(r.md)} · {euros(r.par_habitant_an)}/hab.</span></div>
               <Barre part={r.md / Math.max(...n.recettes.map((x) => x.md))} couleur="var(--t8)" />
             </div>
           ))}
