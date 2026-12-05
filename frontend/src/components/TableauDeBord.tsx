@@ -7,6 +7,7 @@ import { Link } from 'react-router-dom'
 import { api, type IndicateursCles, type Sens, type ValeurIndicateur } from '../lib/api'
 import { nombre } from '../lib/format'
 import { ConfidenceBadge } from './ui'
+import { Terme } from './Terme'
 
 type Def = { id: string; libelle: string; libelleRef?: string; effet: (v: number) => [string, string]; ref?: (v: number) => [string, string] }
 
@@ -107,7 +108,7 @@ export function LegendeTableau() {
       Effets estimés par an, par rapport à la loi actuelle.
       <span className="legende-item"><span className="pastille favorable" aria-hidden /> favorable</span>
       <span className="legende-item"><span className="pastille defavorable" aria-hidden /> défavorable</span>
-      <span className="legende-item"><span className="conf-mini" aria-hidden>●●○○</span> fiabilité</span>
+      <span className="legende-item"><span className="conf-mini" aria-hidden>●●○○</span> <Terme id="confiance">fiabilité</Terme></span>
       <Link to="/methode#confiance">Comment c'est calculé</Link>
     </p>
   )
