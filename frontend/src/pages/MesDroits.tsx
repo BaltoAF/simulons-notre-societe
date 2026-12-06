@@ -640,7 +640,7 @@ export default function MesDroits() {
             {s.logement.startsWith('locataire') && (
               <label className="field"><span>Loyer mensuel hors charges, avant l'aide au logement</span>
                 <div className="input-suffix"><input type="number" min={0} step={10} placeholder="ex. 600" value={s.loyer_mensuel || ''} onChange={(e) => up({ loyer_mensuel: Number(e.target.value) })} /><span className="suffix">€ / mois</span></div>
-                <span className="hint">Si la <Terme id="caf">CAF</Terme> verse l'aide directement à votre bailleur (c'est souvent le cas en HLM), indiquez le loyer hors charges inscrit sur votre avis d'échéance (le document que le bailleur envoie chaque mois), avant que l'aide en soit retirée, et non ce qu'il vous reste à payer.</span></label>
+                <span className="hint">Si la <Terme id="caf">CAF</Terme> verse l'aide directement à votre bailleur (c'est souvent le cas en <Terme id="hlm">HLM</Terme>), indiquez le loyer hors charges inscrit sur votre avis d'échéance (le document que le bailleur envoie chaque mois), avant que l'aide en soit retirée, et non ce qu'il vous reste à payer.</span></label>
             )}
             {/* la zone ne sert qu'à l'aide au logement : la demander à un propriétaire le faisait hésiter pour rien (test Monique) */}
             {s.logement.startsWith('locataire') && <>

@@ -62,6 +62,8 @@ const TERMES: [RegExp, string][] = [
   [/durée légale/i, 'duree_legale'], [/heures supplémentaires/i, 'heures_sup'], [/forfait(?:s)? (?:en )?jours?/i, 'forfait_jours'], [/\bdette\b/, 'dette'], [/\bdéficit\b/, 'deficit'],
   [/taux de remplacement/i, 'taux_remplacement'], [/«[\s\u202f\u00a0]?répartition[\s\u202f\u00a0]?»/i, 'repartition'], [/\bmédian(?:e)?\b/i, 'mediane'],
   [/loi de finances/i, 'loi_finances'], [/équivalent(?:s)? temps plein|\bEQTP\b/i, 'eqtp'],
+  [/loi de financement de la Sécurité sociale|\bLFSS\b/i, 'lfss'], [/prélèvements obligatoires/i, 'prelevements_obligatoires'], [/\bSécurité sociale\b/, 'securite_sociale'], [/\bcotisations?\b/i, 'cotisations'],
+  [/impôt sur les sociétés/i, 'impot_societes'], [/taxe foncière/i, 'taxe_fonciere'], [/\bONDAM\b/, 'ondam'], [/niveau de vie/i, 'niveau_vie'],
   [/\binflation\b/i, 'inflation'], [/\bindexation\b|\bindexé(?:e|s|es)?\b|\brevalorisation\b/i, 'indexation'],
 ]
 
