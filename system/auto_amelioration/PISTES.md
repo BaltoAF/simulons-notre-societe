@@ -468,3 +468,4 @@ Chaque piste dit d'où elle vient. Les pistes « à soumettre » relèvent du re
 - **Lexique, dimanche 22/11/2026** : « France Travail » ajouté ; « SMIC » relié dans « Notre méthode ». Reste : France Travail dans les
   aides de « Mes droits » (chaînes de texte simples, à passer en JSX avec `Terme`).
 - **Accueil, lundi 30/11/2026** : OpenFisca, AGPL, Licence Ouverte expliqués (fait). Reste : « médian » (entrée du lexique ajoutée) à relier dans les textes des grandes questions (« Le travail »), aujourd'hui des chaînes simples.
+- **Lexique, 06/12/2026** : HLM, ONDAM et loi de financement de la Sécurité sociale ajoutés ; sept termes déjà définis reliés dans « Comprendre ». Reste : relier « HLM » aux autres textes de « Mes droits » (libellé du choix du logement, dans un bouton), et vérifier à 390 px l'affichage des bulles dans les textes denses.
