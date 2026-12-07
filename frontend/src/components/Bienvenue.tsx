@@ -76,9 +76,11 @@ export function Bienvenue({ onClose }: { onClose: () => void }) {
               <div className="small" style={{ marginTop: 12 }}>Par exemple : <span className="conf tres_eleve">Fiabilité très élevée</span>{' '}
                 <span className="conf faible">Fiabilité faible</span></div>
             )}
-            <div className="points" aria-label={`Écran ${i + 1} sur ${ECRANS.length}`}>
+            <div className="points" aria-hidden>
               {ECRANS.map((_, k) => <span key={k} className={k === i ? 'on' : ''} />)}
             </div>
+            {/* l'avancement en toutes lettres : les points seuls ne disent rien à un lecteur d'écran ni à qui ne les distingue pas */}
+            <p className="small muted" style={{ textAlign: 'center', margin: '6px 0 0' }}>Étape {i + 1} sur {ECRANS.length}</p>
           </div>
         )
       })() : (
