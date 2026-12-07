@@ -9,24 +9,24 @@ import { nombre } from '../lib/format'
 import { ConfidenceBadge } from './ui'
 import { Terme } from './Terme'
 
-type Def = { id: string; libelle: string; libelleRef?: string; effet: (v: number) => [string, string]; ref?: (v: number) => [string, string] }
+type Def = { id: string; libelle: string; libelleRef?: string; termeRef?: string; effet: (v: number) => [string, string]; ref?: (v: number) => [string, string] }
 
 const s = (v: number, txt: string) => (v > 0 ? '+' : v < 0 ? '−' : '') + txt
 const md = (v: number) => nombre(Math.abs(v), Math.abs(v) < 10 ? 1 : 0)
 
 // valeur affichée, puis unité sous la valeur, dite en toutes lettres (« Md€ » et « Mt » disent peu à beaucoup de visiteurs)
 export const TUILES: Def[] = [
-  { id: 'finances', libelle: 'Argent public', libelleRef: 'Solde public',
+  { id: 'finances', libelle: 'Argent public', libelleRef: 'Solde public', termeRef: 'solde_public',
     effet: (v) => [s(v, md(v)), 'milliards € par an'], ref: (v) => [s(v, md(v)), 'milliards € par an'] },
   // effet moyen par ménage, taxes sur les achats comprises ; gagnants et perdants dessous (la part de gagnants seule cache les pertes)
   { id: 'menages', libelle: "Pouvoir d'achat", libelleRef: 'Ménages',
     effet: (v) => [Math.abs(v) < 0.5 ? '0' : s(v, nombre(Math.abs(v), 0)) + ' €', 'par ménage et par mois'] },
-  { id: 'pauvrete', libelle: 'Taux de pauvreté',
+  { id: 'pauvrete', libelle: 'Taux de pauvreté', termeRef: 'pauvrete',
     effet: (v) => [Math.abs(v) < 0.005 ? '0' : s(v, nombre(Math.abs(v), 2)), 'point'], ref: (v) => [`${nombre(v, 1)} %`, 'des personnes'] },
-  { id: 'emploi', libelle: 'Emploi', libelleRef: 'Chômage',
+  { id: 'emploi', libelle: 'Emploi', libelleRef: 'Chômage', termeRef: 'chomage_bit',
     // toujours en milliers : la même unité d'une carte à l'autre, et un chiffre qui tient dans la tuile
     effet: (v) => [Math.abs(v) < 50 ? '0' : s(v, nombre(Math.abs(v) / 1000, Math.abs(v) < 10000 ? 1 : 0)), "milliers d'emplois"], ref: (v) => [`${nombre(v, 1)} %`, 'des actifs'] },
-  { id: 'climat', libelle: 'Émissions', libelleRef: 'Émissions',
+  { id: 'climat', libelle: 'Émissions', libelleRef: 'Émissions', termeRef: 'equivalent_co2',
     effet: (v) => [s(v, nombre(Math.abs(v), Math.abs(v) < 1 ? 2 : 1)), 'millions de tonnes de CO₂ par an'], ref: (v) => [nombre(v, 0), 'millions de tonnes de CO₂ par an'] },
 ]
 
@@ -65,7 +65,7 @@ function Tuile({ d, v, statut }: { d: Def; v?: ValeurIndicateur; statut: Indicat
     : null
   return (
     <div className={`tuile ${sens}`} title={reference ? `Chiffre officiel${v?.annee ? ` (${v.annee})` : ''}` : v?.incertain ? "Les études ne s'accordent pas même sur le sens de l'effet" : SENS_TXT[sens]}>
-      <span className="tuile-libelle">{libelle}</span>
+      <span className="tuile-libelle">{reference && d.termeRef ? <Terme id={d.termeRef}>{libelle}</Terme> : libelle}</span>
       <span className="tuile-valeur">{Fleche && <Fleche size={16} strokeWidth={2.6} aria-hidden />}{fmt[0]}
         {!reference && <span className="sr-only"> ({SENS_TXT[sens]})</span>}</span>
       <span className="tuile-unite">{unite}{reference && v?.annee ? ` · ${v.annee}` : ''}</span>
@@ -105,7 +105,7 @@ export function useRelance(enCalcul: boolean, chemin: string, appliquer: (d: any
 export function LegendeTableau() {
   return (
     <p className="legende-tableau small muted">
-      Effets estimés par an, par rapport à la loi actuelle.
+      Effets estimés par an, par rapport à la <Terme id="societe_1_0">loi actuelle</Terme>.
       <span className="legende-item"><span className="pastille favorable" aria-hidden /> favorable</span>
       <span className="legende-item"><span className="pastille defavorable" aria-hidden /> défavorable</span>
       <span className="legende-item"><span className="conf-mini" aria-hidden>●●○○</span> <Terme id="confiance">fiabilité</Terme></span>
