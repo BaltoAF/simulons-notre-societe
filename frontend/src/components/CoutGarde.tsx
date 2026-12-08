@@ -52,7 +52,7 @@ export function CoutGarde({ s, lignes, valeurs }: { s: SituationSaisie; lignes: 
         <label className="field" style={{ minWidth: 0, flex: '1 1 180px' }}><span>Ce que coûte la garde par mois</span>
           <div className="input-suffix"><input type="number" min={0} step={10} value={cout || ''} placeholder="ex. 800" onChange={(x) => setCout(Number(x.target.value))} /><span className="suffix">€</span></div>
           {/* avec Pajemploi+, la CAF paie directement sa part : sans le dire, le complément était compté deux fois (test Mehdi) */}
-          <span className="hint">Salaire net et indemnités d'entretien et de repas, avant l'aide de la CAF (même si, avec Pajemploi+, vous ne payez que la différence).
+          <span className="hint">Salaire net et indemnités d'entretien et de repas, avant l'aide de la CAF (même si, avec <Terme id="pajemploi">Pajemploi+</Terme>, vous ne payez que la différence).
             Les cotisations sociales, elles, sont payées par la CAF.</span></label>
       </div>
       <div className="small muted" style={{ marginTop: 8 }}>

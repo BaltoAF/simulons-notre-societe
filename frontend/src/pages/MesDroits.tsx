@@ -59,8 +59,8 @@ const DEFAUT: SituationSaisie = { couple: 'seul', adultes: [ADULTE], enfants: []
 // À qui demander chaque aide (le site calcule des droits théoriques ; la demande se fait auprès de l'organisme)
 const DEMANDER: Record<string, ReactNode> = {
   ass: <>auprès de <Terme id="france_travail">France Travail</Terme>, qui vous envoie le formulaire à la fin de vos droits au chômage</>,
-  rsa: <>auprès de la <Terme id="caf">CAF</Terme> (caf.fr), ou de la MSA si vous êtes agriculteur</>, prime_activite: <>auprès de la <Terme id="caf">CAF</Terme> (caf.fr), ou de la MSA si vous êtes agriculteur</>,
-  aides_logement: <>auprès de la <Terme id="caf">CAF</Terme> (caf.fr), ou de la MSA si vous êtes agriculteur</>, allocations_familiales: <>à la <Terme id="caf">CAF</Terme> seulement si vous ne les touchez pas encore : en général, elles arrivent sans démarche</>,
+  rsa: <>auprès de la <Terme id="caf">CAF</Terme> (caf.fr), ou de la <Terme id="msa">MSA</Terme> si vous êtes agriculteur</>, prime_activite: <>auprès de la <Terme id="caf">CAF</Terme> (caf.fr), ou de la <Terme id="msa">MSA</Terme> si vous êtes agriculteur</>,
+  aides_logement: <>auprès de la <Terme id="caf">CAF</Terme> (caf.fr), ou de la <Terme id="msa">MSA</Terme> si vous êtes agriculteur</>, allocations_familiales: <>à la <Terme id="caf">CAF</Terme> seulement si vous ne les touchez pas encore : en général, elles arrivent sans démarche</>,
   aspa: 'auprès de votre caisse de retraite', aah: <>auprès de la <Terme id="mdph">MDPH</Terme> de votre département, puis de la <Terme id="caf">CAF</Terme></>,
   complement_familial: <>auprès de la <Terme id="caf">CAF</Terme></>, asf: <>auprès de la <Terme id="caf">CAF</Terme></>, paje: <>auprès de la <Terme id="caf">CAF</Terme></>, ars: <>à la <Terme id="caf">CAF</Terme> seulement si vous ne la touchez pas encore : en général, elle arrive sans démarche</>,
 }
