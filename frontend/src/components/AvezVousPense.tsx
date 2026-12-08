@@ -6,6 +6,14 @@ import { AlertCircle, CheckCircle2, ExternalLink, Lightbulb, Users } from 'lucid
 import { aidesPourVous, type AideOubliee } from '../lib/aidesOubliees'
 import { date, euros } from '../lib/format'
 import { useFetch, type SituationSaisie } from '../lib/state'
+import { Terme } from './Terme'
+
+/** Un texte d'aide où « revenu fiscal de référence » s'explique au toucher (la première fois seulement). */
+function avecRfr(texte: string) {
+  const r = texte.match(/revenu fiscal de référence/i)
+  if (!r || r.index === undefined) return texte
+  return <>{texte.slice(0, r.index)}<Terme id="rfr">{r[0]}</Terme>{texte.slice(r.index + r[0].length)}</>
+}
 
 type Ligne = { id: string; montant: number; nature: string; libelle?: string }
 
@@ -43,7 +51,7 @@ export function AvezVousPense({ s, lignes }: { s: SituationSaisie; lignes: Ligne
                     <button className="btn ghost small" title="Vous touchez déjà cette aide : on ne vous la propose plus" onClick={() => marquer(a.id)}>Je l'ai déjà</button></span>}
             </div>
             <p className="small" style={{ margin: '4px 0 0' }}>{a.en_bref}</p>
-            <p className="small muted" style={{ margin: '4px 0 0' }}>{a.pourquoi_vous}</p>
+            <p className="small muted" style={{ margin: '4px 0 0' }}>{avecRfr(a.pourquoi_vous)}</p>
             {a.non_recours && <p className="small aide-non-recours"><Users size={14} aria-hidden="true" /> {a.non_recours}</p>}
             {a.rappelVisible && a.rappel && (a.rappel.ton === 'rassurant'
               ? <div className="notice ok small" style={{ marginTop: 8 }}><CheckCircle2 size={16} style={{ flexShrink: 0 }} /> {a.rappel.texte}</div>
@@ -52,7 +60,7 @@ export function AvezVousPense({ s, lignes }: { s: SituationSaisie; lignes: Ligne
               <summary>Comment la demander</summary>
               <p className="small" style={{ marginTop: 0 }}>{a.ou_la_demander}</p>
               <p className="small"><strong>Ce que ça apporte : </strong>{a.ce_que_ca_apporte}</p>
-              {a.pour_qui && <p className="small"><strong>Pour qui : </strong>{a.pour_qui}</p>}
+              {a.pour_qui && <p className="small"><strong>Pour qui : </strong>{avecRfr(a.pour_qui)}</p>}
               <div className="small row" style={{ gap: 14 }}>
                 <a href={a.url_officielle} target="_blank" rel="noreferrer noopener">La fiche officielle <ExternalLink size={12} /></a>
                 {a.source && <Link to={`/sources/${encodeURIComponent(a.source.id)}`}>D'où viennent ces informations</Link>}

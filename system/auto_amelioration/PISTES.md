@@ -355,6 +355,8 @@ Chaque piste dit d'où elle vient. Les pistes « à soumettre » relèvent du re
   images, illisibles). En réserve, des totaux de secteur : fret 41 → 31 MtCO2/an en 2027 puis 1 en 2050 ; secteur
   de l'autonomie −70 % d'ici 2050 (2,9 MtCO2e restantes, rapport d'avril 2024).
 
+- **Sigles de « Mes droits »** : faits le 08/12/2026 (MSA, Pajemploi+, revenu fiscal de référence). Reste : « Casa » et autres sigles des fiches d'aides en YAML, selon la visite.
+
 ## En bêta
 
 (aucune pour le moment)
