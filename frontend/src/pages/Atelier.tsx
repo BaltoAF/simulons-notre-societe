@@ -206,7 +206,7 @@ export default function Atelier() {
         <div className="notice small" style={{ margin: '6px 0' }}><div>Votre réforme a été effacée.{' '}
           <button className="lien" onClick={() => { setDraft(annulable); setAnnulable(null) }}>Annuler</button></div></div>
       )}
-      <p className="ink2" style={{ maxWidth: 760, marginBottom: 8 }}>Réécrivez les règles de la France : le site simule ce qu'elles changeraient, pour vous et pour le pays, et vous aide à trouver vos équilibres (argent public, climat, bien-être).
+      <p className="ink2" style={{ maxWidth: 760, marginBottom: 8 }}>Réécrivez les règles de la France : le site simule ce qu'elles changeraient, pour vous et pour le pays, et vous aide à trouver vos <Terme id="equilibre">équilibres</Terme> (argent public, climat, bien-être).
         C'est libre et anonyme ; un compte n'est utile que pour enregistrer et partager.</p>
       <Etapes etape={etape} />
 
@@ -353,7 +353,7 @@ export default function Atelier() {
           )}
           {aJour && !loading && desequilibres.length > 0 && (
             <div className="notice warn" style={{ marginBottom: 12 }}><div><strong>Encore une étape :</strong>{' '}
-              {desequilibres.map((e) => e.id === 'budget' ? `il manque ${milliards(e.manque)} par an pour financer votre réforme` : `votre réforme ajouterait ${tonnes(e.manque)} d'émissions par an, à compenser pour tenir l'objectif climat de la France`).join(', et ')}.
+              {desequilibres.map((e, i) => <span key={e.id}>{i > 0 && ', et '}{e.id === 'budget' ? `il manque ${milliards(e.manque)} par an pour financer votre réforme` : <>{`votre réforme ajouterait ${tonnes(e.manque)} d'émissions par an, à `}<Terme id="compensation">compenser</Terme>{' pour tenir l\'objectif climat de la France (son '}<Terme id="budget_carbone">budget carbone</Terme>{')'}</>}</span>)}.
               {/* une baisse d'impôt qui « pollue » surprend : dire d'où viennent ces émissions */}
               {desequilibres.some((e) => e.id === 'carbone') && rapport?.bilan?.some((p) => p.indicateurs.some((i) => i.id === 'equilibre_carbone_revenus'))
                 && <> Elles viennent du <Terme id="pouvoir_achat">pouvoir d'achat</Terme> : plus de revenus, plus de consommation.</>}
@@ -391,7 +391,7 @@ export default function Atelier() {
                 <li>ce que votre réforme change pour {avecFoyer && situation ? 'votre foyer et ' : ''}des foyers types, en euros par mois ;</li>
                 <li>ce qu'elle coûte ou rapporte à l'État, et qui y gagne ou y perd ;</li>
                 <li>ses effets probables sur l'emploi, le climat et le bien-être, avec leur degré de certitude ;</li>
-                <li>s'il faut la financer ou la compenser, avec des solutions en un clic.</li>
+                <li>s'il faut la financer ou la <Terme id="compensation">compenser</Terme>, avec des solutions en un clic.</li>
               </ul>
             </div>
           )}
@@ -501,7 +501,7 @@ function Etapes({ etape }: { etape: number }) {
 function Progression({ phase, demarrage, lent }: { phase: number; demarrage: boolean; lent: boolean }) {
   const etapes = [
     'Votre foyer et des ménages types',
-    'Les finances publiques et les inégalités (sur une population représentative de la France)',
+    <>Les finances publiques et les inégalités (sur une <Terme id="population_synthetique">population représentative</Terme> de la France)</>,
     "L'emploi, le climat et le bien-être (d'après les études)",
   ]
   return (
@@ -511,7 +511,7 @@ function Progression({ phase, demarrage, lent }: { phase: number; demarrage: boo
         {etapes.map((e, i) => {
           const st = phase <= 1 ? (i === 0 ? 'encours' : '') : (i === 0 ? 'ok' : 'encours')
           return (
-            <div key={e} className={`etape-calc ${st}`}>
+            <div key={i} className={`etape-calc ${st}`}>
               {st === 'ok' ? <CheckCircle2 size={18} /> : st === 'encours' ? <span className="spinner" style={{ width: 16, height: 16, borderWidth: 2 }} /> : <span style={{ width: 18, display: 'inline-block' }} />}
               {e}
             </div>

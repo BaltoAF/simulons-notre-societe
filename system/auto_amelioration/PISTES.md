@@ -364,6 +364,7 @@ Chaque piste dit d'où elle vient. Les pistes « à soumettre » relèvent du re
 
 ## Fait
 
+- 09/12/2026 (atelier, mercredi) : « équilibres », « compenser », « budget carbone » et « population représentative » expliqués au toucher dans l'atelier. Reste : relire les textes des solutions du rapport (`report.tsx`) pour d'autres sigles.
 - 07/12/2026 (visite de l'accueil et de la visite guidée, lundi) : titres des tuiles de « La France aujourd'hui » expliqués au toucher (« Solde public » ajouté au lexique) ; « Étape X sur 5 » écrit dans la visite guidée ; « loi actuelle » relié dans la légende des tableaux. Aucun débordement à 390 px. Reste : relier « ménage » (lexique à ajouter) dans les unités « par ménage et par mois » des tuiles, sans imbriquer de bouton dans les cartes cliquables.
 
 - 04/12/2026 (visite du budget, vendredi) : « Impôt sur les sociétés » et « Taxe foncière » ajoutés au lexique (règles `fiscalite.is.taux_normal` et taxe foncière du modèle) ; les noms des recettes (cotisations, TVA, CSG, impôts) sont expliqués au toucher dans « D'où vient l'argent » ; icône « ? » sur les dépenses obligatoires de l'État (remboursements et crédits d'impôt, intérêts de la dette) ; zone tactile de l'icône « ? » agrandie sur téléphone. Aucun débordement à 390 px. Reste : relire « Vrai ou faux » (cartes) à 390 px ; relier « taux de remplacement » et « répartition » hors des grandes questions (déjà reliés dans `Comprendre.tsx`).
