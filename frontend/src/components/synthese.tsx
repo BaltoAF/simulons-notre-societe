@@ -135,7 +135,7 @@ export function EnBref({ r, contexte = 'reforme', overrides }: { r: Rapport; con
               const b = r.equilibres?.find((e) => e.id === 'budget')
               return b && b.statut === 'a_compenser' && b.manque > 0.05
                 ? <div className="small muted" style={{ marginTop: 4 }}>Sans compter son financement, pas encore choisi : il manque {milliards(b.manque)} par an,
-                    soit environ {parMenageMois(b.manque)} par mois et par ménage, à trouver par des économies, des impôts ou de l'emprunt.</div>
+                    soit environ {parMenageMois(b.manque)} par mois et par <Terme id="menage">ménage</Terme>, à trouver par des économies, des impôts ou de l'emprunt.</div>
                 : null
             })()}
             {departs.map((d) => (
@@ -319,7 +319,7 @@ export function EquilibresPanel({ r, overrides, onAppliquer, contexte = 'reforme
               {e.statut !== 'non_mesure' && <ConfidenceBadge c={e.confiance} align="right" />}
             </div>
             <div className="phrase-xl" style={{ margin: '6px 0' }}><Titre e={e} /></div>
-            {budget && alerte && <div className="small muted">soit environ {parMenageMois(e.manque)} par mois et par ménage.</div>}
+            {budget && alerte && <div className="small muted">soit environ {parMenageMois(e.manque)} par mois et par <Terme id="menage">ménage</Terme>.</div>}
             {/* la même mesure chiffrée par une institution : à côté de notre chiffre, pour que chacun juge */}
             {budget && r.reference_officielle && (
               <div className="small" style={{ marginTop: 4 }}>Pour comparer, la même mesure chiffrée par une institution ({r.reference_officielle.source.editeur ?? 'source publique'}) :{' '}
