@@ -6,6 +6,7 @@ import type { Regle, Valeur } from '../lib/api'
 import { milliards, parMenageMois } from '../lib/humain'
 import { infoMission } from '../lib/missions'
 import { AGE_TERME } from '../lib/retraite'
+import { Terme } from './Terme'
 import { Modal } from './ui'
 
 type Mode = 'repartir' | 'total'
@@ -113,8 +114,8 @@ export function BudgetEditor({ regles, overrides, onClose, onApply, onRegle }: {
     Math.abs(ecartTotal) < 0.005
       ? <div className="muted">Utilisez + et − pour dépenser plus ou moins.</div>
       : ecartTotal > 0
-        ? <div><strong className="delta neg">+{milliards(ecartTotal)} de dépenses par an</strong>{Math.abs(ecartTotal) >= 0.4 && <> (environ {parMenageMois(ecartTotal)} par mois et par ménage)</>}. Il faudra les financer : à l'étape suivante, le site vous proposera comment.</div>
-        : <div><strong className="delta pos">{milliards(Math.abs(ecartTotal))} d'économies par an</strong>{Math.abs(ecartTotal) >= 0.4 && <> (environ {parMenageMois(ecartTotal)} par mois et par ménage)</>}. Elles réduisent le déficit, ou financent vos autres mesures.</div>
+        ? <div><strong className="delta neg">+{milliards(ecartTotal)} de dépenses par an</strong>{Math.abs(ecartTotal) >= 0.4 && <> (environ {parMenageMois(ecartTotal)} par mois et par <Terme id="menage">ménage</Terme>)</>}. Il faudra les financer : à l'étape suivante, le site vous proposera comment.</div>
+        : <div><strong className="delta pos">{milliards(Math.abs(ecartTotal))} d'économies par an</strong>{Math.abs(ecartTotal) >= 0.4 && <> (environ {parMenageMois(ecartTotal)} par mois et par <Terme id="menage">ménage</Terme>)</>}. Elles réduisent le déficit, ou financent vos autres mesures.</div>
   )
 
   return (

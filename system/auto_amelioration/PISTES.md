@@ -364,6 +364,7 @@ Chaque piste dit d'où elle vient. Les pistes « à soumettre » relèvent du re
 
 ## Fait
 
+- 10/12/2026 (grandes questions, jeudi) : « ménage » ajouté au lexique et expliqué au toucher dans le budget de l'atelier et le rapport ; CSG, CRDS, Casa et cotisations expliquées dans « Pourquoi ce montant ? » de « Mes droits ». Reste : « par ménage et par mois » dans les tuiles de `TableauDeBord.tsx` (cartes cliquables) ; relire à 390 px les bulles dans « Pourquoi ce montant ? ».
 - 09/12/2026 (atelier, mercredi) : « équilibres », « compenser », « budget carbone » et « population représentative » expliqués au toucher dans l'atelier. Reste : relire les textes des solutions du rapport (`report.tsx`) pour d'autres sigles.
 - 07/12/2026 (visite de l'accueil et de la visite guidée, lundi) : titres des tuiles de « La France aujourd'hui » expliqués au toucher (« Solde public » ajouté au lexique) ; « Étape X sur 5 » écrit dans la visite guidée ; « loi actuelle » relié dans la légende des tableaux. Aucun débordement à 390 px. Reste : relier « ménage » (lexique à ajouter) dans les unités « par ménage et par mois » des tuiles, sans imbriquer de bouton dans les cartes cliquables.
 
