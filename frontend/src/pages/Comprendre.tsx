@@ -231,7 +231,7 @@ function Sur100() {
           </li>
         ))}
       </ul>
-      <p className="small muted" style={{ marginBottom: 0 }}>Toutes les administrations (État, Sécurité sociale, collectivités), par grand domaine. « Protection sociale » regroupe surtout les retraites, mais aussi les allocations familiales, le chômage et les aides. Source : Eurostat et Insee.</p>
+      <p className="small muted" style={{ marginBottom: 0 }}>Toutes les administrations (État, Sécurité sociale, collectivités), par grand domaine. Montants arrondis à l'euro. « Protection sociale » regroupe surtout les retraites, mais aussi les allocations familiales, le chômage et les aides. Source : Eurostat et Insee.</p>
     </div>
   )
 }

@@ -77,7 +77,7 @@ function SurCent({ fonctions }: { fonctions: Fonction[] }) {
           <Barre part={p.md / max} />
         </div>
       ))}
-      <p className="small muted" style={{ marginBottom: 0 }}>Le détail officiel, domaine par domaine, est plus bas.</p>
+      <p className="small muted" style={{ marginBottom: 0 }}>Montants arrondis à l'euro : le total peut s'écarter de 100 € d'un euro. Le détail officiel, domaine par domaine, est plus bas.</p>
     </div>
   )
 }
@@ -90,7 +90,7 @@ const LEVIERS_FONCTION: Record<string, [string, string]> = {
 
 // Le budget de l'État, domaine par domaine : ce qu'on peut changer, ce qui est verrouillé (et pourquoi), et comment le modifier.
 // Recettes dont le nom est un mot technique : expliqué au toucher (mêmes entrées du lexique que dans « Mes droits »)
-const TERME_RECETTE: Record<string, string> = { cotisations_sociales_effectives: 'cotisations', tva: 'tva', csg: 'csg', impot_societes: 'impot_societes', taxe_fonciere: 'taxe_fonciere' }
+const TERME_RECETTE: Record<string, string> = { cotisations_sociales_effectives: 'cotisations', tva: 'tva', impot_revenu: 'impot_revenu', csg: 'csg', impot_societes: 'impot_societes', taxe_fonciere: 'taxe_fonciere' }
 // Dépenses « obligatoires » de l'État : une icône d'aide dit en clair de quoi il s'agit
 const TERME_MISSION: Record<string, string> = { remboursements_degrevements: 'remboursements', engagements_financiers_etat: 'charge_dette' }
 
