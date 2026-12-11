@@ -5,6 +5,8 @@ Chaque piste dit d'où elle vient. Les pistes « à soumettre » relèvent du re
 
 ## À faire
 
+- **Visite du 11/12/2026 (vendredi)** : faite par lecture du code. À contrôler en navigateur sur téléphone : longueur de la page Budget ; fait le 11/12 : « impôt sur le revenu » et « crédits » expliqués, arrondis des « 100 € » dits.
+
 - **Lire un texte de loi sans Légifrance** (outil du 02/11/2026, accord du responsable) : Légifrance bloque les lectures
   automatiques ; `python system/legi.py LEGIARTI…` lit la même base dans les données ouvertes de la DILA (archive
   complète + mises à jour quotidiennes, en flux, ~1 h la première fois ; reprise automatique après une coupure ; cache
