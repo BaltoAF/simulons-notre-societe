@@ -85,6 +85,7 @@ export default function Societes() {
         {auteur && <Link to="/societes" className="small">Voir toutes les propositions</Link>}
       </div>
       {loading ? <Loading /> : (data?.societes.length ? (<>
+        {selon && <p className="small muted" style={{ margin: '0 0 8px' }}>Classement indicatif, d'après les estimations de chaque carte : la loi d'aujourd'hui reste en tête, et les propositions pas encore chiffrées sont à la fin.</p>}
         <LegendeTableau />
         <div className="grid cols-2 cartes-propositions">
           {classer(data.societes, selon).map((s) => {
