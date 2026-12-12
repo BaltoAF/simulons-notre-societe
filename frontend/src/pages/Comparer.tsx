@@ -99,6 +99,7 @@ export default function Comparer() {
   return (
     <div className="container page">
       <h1>Comparer deux propositions</h1>
+      <p className="ink2" style={{ maxWidth: 720, margin: '0 0 14px' }}>Choisissez deux idées pour voir, côte à côte, ce qu'elles changent et ce qui en résulterait pour l'argent public, le climat et les ménages. La première est par défaut la loi d'aujourd'hui : vous pouvez la remplacer.</p>
       <div className="grid cols-2" style={{ marginBottom: 18 }}>
         {(['a', 'b'] as const).map((cle) => (
           <label key={cle} className="field"><span>{cle === 'a' ? 'Première proposition' : 'Deuxième proposition'}</span>
@@ -109,7 +110,7 @@ export default function Comparer() {
           </label>
         ))}
       </div>
-      {!b ? <div className="card soft">Choisissez la deuxième proposition à comparer.</div> : a === b ? <ErrorBox message="Choisissez deux propositions différentes." />
+      {!b ? <div className="card soft">Choisissez la deuxième proposition dans la liste ci-dessus. Pas d'idée ? Regardez d'abord <Link to="/societes">les propositions des autres</Link>, ou <Link to="/atelier">créez la vôtre</Link>.</div> : a === b ? <ErrorBox message="Choisissez deux propositions différentes." />
         // adresse ancienne ou proposition supprimée : le dire, plutôt qu'une comparaison vide (« aucune règle changée »)
         : liste && (!sa || !sb) ? <ErrorBox message="Une des deux propositions est introuvable (supprimée, ou adresse erronée) : choisissez-en une autre dans les listes ci-dessus." /> : (
         <div className="stack">
@@ -141,7 +142,7 @@ export default function Comparer() {
                     const [v, u] = d.effet(e)
                     return <li key={d.id} className="list-row"><span>{d.libelle}</span><span><strong>{v}</strong> <span className="small muted">{u}</span></span></li>
                   })}</ul>
-                  <p className="small muted" style={{ margin: '4px 0 0' }}>Différence entre les deux estimations : chacune a sa propre fiabilité, indiquée sur ses tuiles.</p>
+                  <p className="small muted" style={{ margin: '4px 0 0' }}>Un chiffre positif veut dire que la deuxième proposition donne plus que la première, un chiffre négatif moins. Différence entre les deux estimations : chacune a sa propre fiabilité, indiquée sur ses tuiles.</p>
                 </div>
               )
             })()}

@@ -5,6 +5,8 @@ Chaque piste dit d'où elle vient. Les pistes « à soumettre » relèvent du re
 
 ## À faire
 
+- **Visite du 12/12/2026 (samedi)** : faite par lecture du code. Fait : introduction et signe de l'écart sur « Comparer », note du classement sur « Les propositions ». À contrôler en navigateur sur téléphone : le tableau « Leurs effets » de Comparer.
+
 - **Visite du 11/12/2026 (vendredi)** : faite par lecture du code. À contrôler en navigateur sur téléphone : longueur de la page Budget ; fait le 11/12 : « impôt sur le revenu » et « crédits » expliqués, arrondis des « 100 € » dits.
 
 - **Lire un texte de loi sans Légifrance** (outil du 02/11/2026, accord du responsable) : Légifrance bloque les lectures
