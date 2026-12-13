@@ -62,6 +62,9 @@ export default function Fiabilite() {
       <h1>Nos chiffres face aux chiffrages officiels</h1>
       <p className="lead ink2">Pour savoir si le site calcule juste, on lui fait chiffrer des réformes que des institutions publiques ont déjà chiffrées
         (Cour des comptes, Conseil d'orientation des retraites, ministère des Finances…), et on compare. Les écarts sont publiés, pas cachés.</p>
+      <p className="small muted" style={{ maxWidth: 800 }}>Pour lire les cartes : « à comportements inchangés » veut dire qu'on suppose que les gens ne changent
+        ni leur travail ni leurs achats après la réforme ; « en tenant compte des réactions » ajoute ces changements de comportement ; « constaté après coup » est un résultat
+        mesuré une fois la réforme appliquée. Deux chiffrages ne sont comparables que s'ils comptent de la même façon.</p>
 
       {faits.length > 0 && (
         <div className="grid cols-3" style={{ marginBottom: 18 }}>
