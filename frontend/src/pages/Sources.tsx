@@ -16,6 +16,7 @@ export default function Sources() {
     <div className="container page">
       <h1>Le registre des sources</h1>
       <p className="lead ink2" style={{ maxWidth: 800 }}>Tout ce sur quoi repose la description de la loi actuelle : textes de loi, statistiques publiques, rapports, études. Chaque source indique qui la cite, pour remonter de n'importe quel chiffre jusqu'à son origine.</p>
+      <p className="small muted" style={{ maxWidth: 800 }}>Par où commencer ? Les « Textes officiels » et les « Statistiques publiques » sont les plus solides : ce sont eux qui fixent les valeurs de la loi actuelle. Les études et les rapports servent à estimer les effets d'une réforme, avec moins de certitude.</p>
       <div className="row" style={{ margin: '10px 0 16px' }}>
         <form className="input-suffix grow" style={{ maxWidth: 420 }} onSubmit={(e) => { e.preventDefault(); if (q) p.set('q', q); else p.delete('q'); setP(p) }}>
           <input type="search" placeholder="Titre, éditeur, auteur…" value={q} onChange={(e) => setQ(e.target.value)} />
