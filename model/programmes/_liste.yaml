@@ -20,6 +20,7 @@ date_limite_parrainages: "2027-03-12"
 # du 27/08 n'était pas une déclaration officielle, selon son entourage). À ajouter le jour de sa déclaration.
 # Personnes déclarées à cette date (identifiant = nom du fichier de leur fiche). Toutes doivent avoir une fiche :
 # le test test_chaque_declare_a_sa_fiche refuse une liste incomplète (aucun candidat ne doit manquer).
-candidats: [arthaud, asselineau, attal, batho, becht, billetdoux, branco, cazeneuve, collovati, dupont-aignan, egger,
-            glucksmann, kazib, labib, lalanne, lassalle, le-pen, legendre, lisnard, markovic, mathieu, melenchon,
-            mikolajczak, philippe, philippot, platret, polony, retailleau, riner, rohou, roussel, villepin, zemmour]
+candidats: [arthaud, asselineau, attal, batho, becht, billetdoux, branco, cazeneuve, cheve, collovati, dupont-aignan,
+            durif, egger, glucksmann, kazib, labib, lalanne, lassalle, le-pen, legendre, lisnard, markovic, mathieu,
+            melenchon, mikolajczak, mlekuz, philippe, philippot, platret, polony, retailleau, riner, rohou, roussel,
+            tinland, villepin, zemmour]
