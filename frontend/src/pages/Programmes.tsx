@@ -97,14 +97,14 @@ function ProgrammeDetail({ id }: { id: string }) {
       {nb > 0 && (
         <div className="card" style={{ marginBottom: 16 }}>
           <h2 style={{ fontSize: '1.2rem', marginTop: 0 }}>Les effets des mesures chiffrées</h2>
-          {!effets && !calcul && <Loading label="Calcul des effets (jusqu'à une minute)…" />}
-          {calcul && <ErrorBox message={calcul} />}
-          {effets?.cles && <div className="bord-atelier"><TableauDeBord ind={effets.cles} /><LegendeTableau /></div>}
-          <div className="notice warn small" style={{ marginTop: 10 }}><div>
+          <div className="notice warn small" style={{ marginBottom: 12 }}><div>
             Ces chiffres ne portent que sur les {d.mesures.length} mesure{d.mesures.length > 1 ? 's' : ''} ci-dessous, celles que le site sait traduire en règles.
             {p.nombre_mesures ? ` Le programme en compte ${p.nombre_mesures}.` : ''} Les autres, dont certaines peuvent coûter ou rapporter, ne sont pas comptées :
             ce n'est donc pas le chiffrage du programme entier.
           </div></div>
+          {!effets && !calcul && <Loading label="Calcul des effets (jusqu'à une minute)…" />}
+          {calcul && <ErrorBox message={calcul} />}
+          {effets?.cles && <div className="bord-atelier"><TableauDeBord ind={effets.cles} /><LegendeTableau /></div>}
           <button className="btn primary" style={{ marginTop: 12 }} onClick={ouvrir}>Voir le détail dans l'atelier <ArrowRight size={15} /></button>
         </div>
       )}
