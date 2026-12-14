@@ -5,6 +5,8 @@ Chaque piste dit d'où elle vient. Les pistes « à soumettre » relèvent du re
 
 ## À faire
 
+- **Visite du 14/12/2026 (lundi)** : faite par lecture du code. Fait : « élasticité » et « PLFSS » au lexique, « ménage » expliqué au survol des tuiles. Reste : l'explication de « ménage » n'existe qu'au survol (pas au toucher sur téléphone) ; visite en navigateur de l'accueil à 390 px.
+
 - **Visite du 13/12/2026 (dimanche)** : faite par lecture du code. Fait : quatre mots au lexique, note sur le « périmètre » des chiffrages (Fiabilité), point d'entrée du registre des sources. Idées restantes : « élasticité » et « PLFSS » au lexique ; vérifier en navigateur sur téléphone la longueur du lexique (une barre de lettres ?).
 
 - **Visite du 12/12/2026 (samedi)** : faite par lecture du code. Fait : introduction et signe de l'écart sur « Comparer », note du classement sur « Les propositions ». À contrôler en navigateur sur téléphone : le tableau « Leurs effets » de Comparer.
