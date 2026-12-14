@@ -5,6 +5,14 @@ Chaque piste dit d'où elle vient. Les pistes « à soumettre » relèvent du re
 
 ## À faire
 
+- **Présidentielle 2027 : tenir les fiches à jour** (demande du responsable, 14/12/2026). Page /programmes, une fiche par
+  personne déclarée (model/programmes/, règles dans LISEZMOI.md ; la liste des déclarés est dans _liste.yaml et un test
+  exige une fiche pour chacune). À suivre : Xavier Bertrand a annoncé qu'il se déclarerait en janvier 2027 (ajouter sa
+  fiche ce jour-là) ; les programmes annoncés (Asselineau, Riner, Polony en janvier, Retailleau : 6 thèmes « à venir ») ;
+  retraits éventuels (statut `retiree`) ; liste officielle du Conseil constitutionnel après le 12 mars 2027. Points
+  laissés non chiffrés par prudence, à revoir si le programme se précise : SMIC « net » obtenu par baisse de cotisations
+  (Glucksmann, Dupont-Aignan), contribution à l'UE (solde net ≠ prélèvement brut), durées d'indemnisation en mois.
+
 - **Visite du 14/12/2026 (lundi)** : faite par lecture du code. Fait : « élasticité » et « PLFSS » au lexique, « ménage » expliqué au survol des tuiles. Reste : l'explication de « ménage » n'existe qu'au survol (pas au toucher sur téléphone) ; visite en navigateur de l'accueil à 390 px.
 
 - **Visite du 13/12/2026 (dimanche)** : faite par lecture du code. Fait : quatre mots au lexique, note sur le « périmètre » des chiffrages (Fiabilité), point d'entrée du registre des sources. Idées restantes : « élasticité » et « PLFSS » au lexique ; vérifier en navigateur sur téléphone la longueur du lexique (une barre de lettres ?).
