@@ -1,0 +1,17 @@
+candidat:
+  nom: François Asselineau
+  nom_tri: Asselineau
+  parti: Union populaire républicaine (UPR)
+  candidature: declaree
+  # Date de déclaration non retrouvée dans une source vérifiable (presse ou site de l'UPR).
+  declaree_le: null
+  source_candidature:
+    url: https://upr.fr/actualites/presidentielle-2027-parrainez-francois-asselineau-en-ligne-directe
+    editeur: Union populaire républicaine (site du parti, 13 décembre 2026)
+programme:
+  statut: aucun
+  titre: "Programme présidentiel 2027 (annoncé, non publié : « Notre programme présidentiel 2027 sera publié prochainement. En cours d'élaboration »)"
+  url: https://upr.fr/notre-programme
+  consulte_le: "2026-12-14"
+mesures: []
+non_chiffrees: []

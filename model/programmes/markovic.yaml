@@ -1,0 +1,16 @@
+candidat:
+  nom: Mira Markovic
+  nom_tri: Markovic
+  parti: Parti animaliste
+  candidature: declaree
+  declaree_le: "2026-10-02"
+  source_candidature:
+    url: https://parti-animaliste.fr/news/communique-de-presse/mira-markovic-representera-le-parti-animaliste-a-la-presidentielle
+    editeur: Parti animaliste (communiqué du 2 octobre 2026)
+programme:
+  statut: aucun
+  # Aucun programme pour 2027 publié sur parti-animaliste.fr (page « Mira Markovic 2027 » et page « Programmes »
+  # consultées) : le parti ne publie que son « Programme national 2022 » et son programme européen 2024.
+  consulte_le: "2026-12-14"
+mesures: []
+non_chiffrees: []

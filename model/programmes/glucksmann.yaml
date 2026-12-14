@@ -1,0 +1,54 @@
+candidat:
+  nom: Raphaël Glucksmann
+  nom_tri: Glucksmann
+  parti: Place publique
+  candidature: declaree
+  declaree_le: "2026-08-23"
+  source_candidature:
+    url: https://lcp.fr/actualites/presidentielle-2027-raphael-glucksmann-officialise-sa-candidature-et-participera-a-la
+    editeur: LCP
+programme:
+  statut: premieres_propositions
+  titre: "Révolution écologique — Les premiers 100 jours pour sortir des énergies fossiles (première partie)"
+  url: https://glucks2027.fr/revolution-ecologique/
+  publie_le: "2026-11-09"
+  consulte_le: "2026-12-14"
+mesures: []
+non_chiffrees_note: "Le livret annonce d’autres volets du programme et une trajectoire de finances publiques à venir. Les mesures ci-dessous, tirées du livret et du simulateur de salaire publié par la campagne (monsalaire.glucks2027.fr), touchent des postes que le site simule mais ne se traduisent pas sans interprétation en une valeur de règle."
+non_chiffrees:
+  - citation: "Notre engagement : un SMIC à 1 700 € net PAR MOIS, en combinant la hausse du salaire brut et la baisse de CSG."
+    emplacement: "Simulateur « Mon salaire avec Glucksmann », page Méthodologie (https://monsalaire.glucks2027.fr/methodologie), section « Hausse du SMIC »"
+    raison: "Le montant net combine une hausse du salaire brut et une baisse de CSG dont le partage n’est pas chiffré : le convertir en SMIC horaire brut au taux de cotisations actuel ne correspondrait pas à la mesure"
+  - citation: "Nous instaurerons une CSG progressive jusqu’à 4 000 € net par mois avant impôt sur le revenu, pour soutenir le pouvoir d’achat des salariés."
+    emplacement: "Simulateur « Mon salaire avec Glucksmann », page Méthodologie (https://monsalaire.glucks2027.fr/methodologie), section « Cotisations et CSG »"
+    raison: "Barème progressif non publié ; le site ne simule qu’un taux unique de CSG sur les revenus d’activité"
+  - citation: "Nous recalibrerons la prime d’activité avec un objectif de coût global constant, afin de neutraliser les effets négatifs de la mesure sur ce dispositif."
+    emplacement: "Simulateur « Mon salaire avec Glucksmann », page Méthodologie (https://monsalaire.glucks2027.fr/methodologie), section « Prime d’activité »"
+    raison: "Nouveaux paramètres de la prime d’activité non précisés"
+  - citation: "Hausse de la taxation des héritages supérieurs à 2 millions d'euros, notamment par des taux marginaux plus élevés."
+    emplacement: "Simulateur « Mon salaire avec Glucksmann » (https://monsalaire.glucks2027.fr/), section « Comment c'est financé », point 01"
+    raison: "Pas de règle correspondante sur le site (droits de succession)"
+  - citation: "Réforme du pacte Dutreil pour abolir son usage comme instrument d'optimisation fiscale et le rendre dégressif"
+    emplacement: "Simulateur « Mon salaire avec Glucksmann » (https://monsalaire.glucks2027.fr/), section « Comment c'est financé », point 02"
+    raison: "Pas de règle correspondante sur le site"
+  - citation: "Imposition des plus-values latentes transmises par héritage, aujourd'hui effacées au décès."
+    emplacement: "Simulateur « Mon salaire avec Glucksmann » (https://monsalaire.glucks2027.fr/), section « Comment c'est financé », point 03"
+    raison: "Pas de règle correspondante sur le site"
+  - citation: "Nous investirons, sur la durée du quinquennat, 200 milliards d’euros d’argent public."
+    emplacement: "Livret, partie 01 « 200 milliards d’euros sur cinq ans », p. 8"
+    raison: "Montant sur cinq ans non réparti entre les missions budgétaires"
+  - citation: "C’est le sens de notre contribution exceptionnelle pour l’investissement climatique sur les plus hauts patrimoines, dont le produit sera affecté à un fonds dédié exclusivement au financement de mesures d’investissement dans la transition climatique. Cette contribution concernera une infime minorité de foyers, tout en haut de l’échelle des patrimoines, et rapportera 50 milliards d’euros."
+    emplacement: "Livret, partie 01 « 200 milliards d’euros sur cinq ans », p. 9"
+    raison: "Pas de règle correspondante sur le site (contribution exceptionnelle sur le patrimoine, perçue une seule année)"
+  - citation: "Dès les 100 premiers jours, nous mettrons fin aux exonérations fiscales sur le carburant pour les vols intérieurs et nous augmenterons la taxe sur les billets d’avion."
+    emplacement: "Livret, partie 01 « 200 milliards d’euros sur cinq ans », p. 9"
+    raison: "Pas de règle correspondante sur le site ; montant non précisé"
+  - citation: "Chèque énergie : sans attendre, face à l’explosion des prix de l’énergie, nous verserons un chèque énergie de 500 euros pour six millions de familles, de 200 euros pour dix millions de familles des classes moyennes."
+    emplacement: "Livret, partie 02 « Contre la vie chère, protéger et transformer », p. 12"
+    raison: "Pas de règle correspondante sur le site (chèque énergie) ; périodicité non précisée"
+  - citation: "Nous adopterons un moratoire sur les hausses de taxes sur l’électricité, et nous garantirons que son prix n’augmente pas plus vite que l’inflation."
+    emplacement: "Livret, partie 03 « Sortir des fossiles pour retrouver notre souveraineté », p. 16"
+    raison: "Pas de règle correspondante sur le site (fiscalité de l’électricité)"
+  - citation: "Sécurité civile : nous préparerons notre pays à mieux faire face aux risques de canicules et d’incendies, en allouant 1 Md € d’investissement, dès juin 2027, à la sécurité civile."
+    emplacement: "Livret, partie 04 « Adapter la France au nouveau régime climatique », p. 18"
+    raison: "La sécurité civile n’est qu’un programme de la mission « Sécurités », et le texte ne dit pas si le montant est ponctuel ou annuel"

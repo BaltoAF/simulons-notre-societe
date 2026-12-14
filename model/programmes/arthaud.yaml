@@ -1,0 +1,24 @@
+candidat:
+  nom: "Nathalie Arthaud"
+  nom_tri: "Arthaud"
+  parti: "Lutte ouvrière"
+  candidature: "declaree"
+  declaree_le: "2026-05-16"
+  source_candidature:
+    url: "https://www.lutte-ouvriere.org/medias/breve/fichiers/2026/05/20260516-reponseLO-NPA-R.pdf"
+    editeur: "Lutte ouvrière (lettre au NPA-Révolutionnaires du 16 mai 2026)"
+programme:
+  statut: "premieres_propositions"
+  titre: "Le camp des travailleurs — dépliant de campagne"
+  url: "https://www.nathalie-arthaud.info/presidentielle/documents/depliant-campagne-209499.html"
+  publie_le: "2026-11-03"
+  consulte_le: "2026-12-14"
+mesures: []
+non_chiffrees_note: "Aucun programme complet n’est publié : la candidate présente des « objectifs de lutte ». Ses documents de campagne formulent des revendications que le site ne sait pas chiffrer sans interprétation (citées ci-dessous)."
+non_chiffrees:
+  - citation: "Exigeons L’AUGMENTATION des salaires, des retraites et des pensions, le SMIC à 2 200 € et leur INDEXATION sur l’inflation."
+    emplacement: "Dépliant de campagne du 3 novembre 2026, p. 2, partie « Contre les bas salaires et le chômage, prenons sur les profits ! »"
+    raison: "SMIC : net ou brut non précisé dans la phrase (le même encadré évoque « un salaire au-dessus de 2 200 € net ») ; retraites et pensions : montant non précisé"
+  - citation: "Nous devons imposer une augmentation massive des salaires, des allocations et des pensions et leur indexation sur la hausse des prix : quand les prix montent, notre salaire doit suivre !"
+    emplacement: "Brochure de campagne du 26 juin 2026, p. 8 (p. 11 du PDF)"
+    raison: "Montant non précisé"

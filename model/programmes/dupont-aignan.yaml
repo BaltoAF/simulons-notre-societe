@@ -1,0 +1,209 @@
+candidat:
+  nom: Nicolas Dupont-Aignan
+  nom_tri: Dupont-Aignan
+  parti: Debout la France
+  candidature: declaree
+  declaree_le: "2025-03-08"
+  source_candidature:
+    url: https://info.fr/yerres-dupont-aignan-candidature-presidentielle-2027-sursaut-gaulliste/
+    editeur: info.fr (annonce devant les militants à Yerres, relayée par Le Figaro et Le Parisien)
+programme:
+  statut: premieres_propositions
+  titre: "Le projet de Debout la France (en cours d'actualisation pour 2027) — dont « Économie et finances : produire en France et récompenser le travail » (programme et plan de financement économique, 30 mesures)"
+  url: https://www.debout-la-france.fr/notre-projet/
+  # Document de financement : https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf
+  # (ci-dessous « PDF financement », pages du fichier). Les autres citations viennent des pages thématiques du site.
+  consulte_le: "2026-12-14"
+mesures:
+  - citation: "Augmenter et sanctuariser le budget de la Défense à 2,3 % du PIB (équipements, second porte-avion, service national)"
+    emplacement: "PDF financement, p. 14, tableau « Reconstruire l’État »"
+    regle: budget.etat.mission.defense
+    valeur_programme: 7
+    unite_programme: variation
+    note: "Montants du tableau : +3,4 Md€ en 2027-28, +5, +6, puis +7 Md€ en 2030-31 et 2031-32 (« soit environ 7 milliards d’euros à l’horizon 2032 »). Ce sous-total comprend les lignes fidélisation des militaires, service civique, renseignement et second porte-avions. La page « Défense » du site évoque par ailleurs un objectif de 2,5 % du PIB."
+  - citation: "Renforcer les moyens au ministère de la justice et doubler la dépense moyenne par Français dans la justice"
+    emplacement: "PDF financement, p. 14, tableau « Reconstruire l’État »"
+    regle: budget.etat.mission.justice
+    valeur_programme: 6
+    unite_programme: variation
+    note: "Montants du tableau : +2 Md€ en 2027-28, puis +3, +4, +5 et +6 Md€ en 2031-32. La page « Justice » du site évoque un budget de la justice porté « de 10,1 milliards à 15 milliards »."
+  - citation: "Créer 40 000 places de prison supplémentaires au cours du quinquennat"
+    emplacement: "PDF financement, p. 14, tableau « Reconstruire l’État »"
+    regle: budget.etat.mission.justice
+    valeur_programme: 1.8
+    unite_programme: variation
+    note: "Montant de 2031-32 ; le tableau prévoit +1,2, +3,4, +3,9, +1,95 puis +1,8 Md€ selon les années. S’ajoute à la ligne précédente sur la même mission."
+  - citation: "Recruter 30 000 représentants des forces de l’ordre et 10 000 personnels administratifs."
+    emplacement: "PDF financement, p. 14, tableau « Reconstruire l’État »"
+    regle: budget.etat.mission.securites
+    valeur_programme: 2.2
+    unite_programme: variation
+    note: "Montant de 2031-32 ; le tableau prévoit +0,8 Md€ en 2027-28 puis une montée progressive."
+  - citation: "Renforcer et moderniser les moyens matériels des policiers et gendarmes"
+    emplacement: "PDF financement, p. 14, tableau « Reconstruire l’État »"
+    regle: budget.etat.mission.securites
+    valeur_programme: 1
+    unite_programme: variation
+    note: "+0,7 Md€ en 2027-28, puis +1 Md€ par an. S’ajoute à la ligne précédente sur la même mission."
+  - citation: "Renforcer la francophonie et notre diplomatie"
+    emplacement: "PDF financement, p. 14, tableau « Reconstruire l’État »"
+    regle: budget.etat.mission.action_exterieure_etat
+    valeur_programme: 1
+    unite_programme: variation
+    note: "+0,2 Md€ en 2027-28, +0,6 en 2028-29, puis +1 Md€ par an."
+  - citation: "Valoriser notre patrimoine et retrouver une ambition culturelle"
+    emplacement: "PDF financement, p. 14, tableau « Reconstruire l’État »"
+    regle: budget.etat.mission.culture
+    valeur_programme: 1
+    unite_programme: variation
+    note: "+0,2 Md€ en 2027-28, +0,5 en 2028-29, puis +1 Md€ par an."
+  - citation: "Revaloriser les salaires des professeurs en deux temps : 20% d’augmentation automatique pour tous les professeurs, et 20% supplémentaires en contrepartie d’heures de soutien scolaire auprès des élèves en difficulté."
+    emplacement: "PDF financement, p. 16, tableau « Rétablir les services publics »"
+    regle: budget.etat.mission.enseignement_scolaire
+    valeur_programme: 8
+    unite_programme: variation
+    note: "8 Md€ par an dès 2027-28 selon le tableau."
+  - citation: "Revaloriser l'AAH de 100 euros"
+    emplacement: "PDF financement, p. 16, tableau « Faire du Handicap une grande cause nationale »"
+    regle: prestations.aah.montant
+    valeur_programme: 100
+    unite_programme: variation
+    note: "100 € par mois ajoutés au montant maximal (coût indiqué : 1 Md€ par an). La page « Handicap » du site prévoit aussi une revalorisation d’environ 300 € pour les seules personnes en situation de handicap lourd (citée plus bas)."
+  - citation: "En revalorisant le quotient familial à 3 000 € par demi-part."
+    emplacement: "Site, page « Famille » (https://www.debout-la-france.fr/projet/famille/), « Soutenir les familles françaises et favoriser la natalité », mesure « Restaurer les avantages familiaux supprimés ou amoindris »"
+    regle: fiscalite.impot_revenu.quotient_familial.plafond_demi_part
+    valeur: 3000
+non_chiffrees_note: "Le programme finance ses dépenses par des économies et recettes que le site ne sait pas encore chiffrer, et prévoit d’autres dépenses ou baisses d’impôts sans règle correspondante (citées ci-dessous). Montants : dernière année du tableau (2031-32) sauf mention contraire."
+non_chiffrees:
+  - citation: "Augmenter le SMIC à 1 600 euros net (98 euros supplémentaires par mois) en compensant cette hausse par une baisse proportionnelle des cotisations salariales pour ne pas pénaliser les entreprises."
+    emplacement: "PDF financement, p. 4, mesure 12 ; tableau p. 13 (3 Md€ par an)"
+    raison: "La hausse du net passe par une baisse des cotisations salariales, pas par une hausse du SMIC brut ; le site ne simule pas ces cotisations"
+  - citation: "Supprimer notre contribution à l’UE"
+    emplacement: "PDF financement, p. 9, tableau « Avoir le courage de lutter contre les gaspillages » (12 Md€ en 2027-28, puis 15 Md€) ; mesure 21, p. 5 : « Sortir de l’UE et économiser ainsi les 15 milliards d’euros de notre solde contributeur. »"
+    raison: "Économie exprimée en solde net (versements moins retours de l’UE) ; le site ne simule que le prélèvement sur recettes brut, sans les retours"
+  - citation: "Lutte contre les fraudes à la sécurité sociale : fausses cartes vitales, faux documents d'identité, fraudes au RSA, aux fausses retraites à l'étranger"
+    emplacement: "PDF financement, p. 9, tableau des économies (20 Md€)"
+    raison: "Pas de règle correspondante sur le site"
+  - citation: "Couper les pompes aspirantes migratoires et conditionner les aides sociales à 5 ans de travail légal pour tout étranger, supprimer l'AME, Lutter contre les fraudes aux mineurs isolés"
+    emplacement: "PDF financement, p. 9, tableau des économies (5 Md€)"
+    raison: "Postes concernés non répartis"
+  - citation: "Rationaliser le millefeuille administratif :"
+    emplacement: "PDF financement, p. 9, tableau des économies (40 Md€ : agences 20, échelon régional et CESE 10, subventions aux associations 10)"
+    raison: "Postes concernés non répartis entre les missions"
+  - citation: "Arrêt des subventions aux éoliennes et aux panneaux solaires"
+    emplacement: "PDF financement, p. 9, tableau des économies (10 Md€)"
+    raison: "Imputation budgétaire non précisée"
+  - citation: "Économies générées par des emprunts à 0% auprès de la Banque de France."
+    emplacement: "PDF financement, p. 9, tableau des économies (10 Md€)"
+    raison: "Pas de règle correspondante sur le site (charge de la dette)"
+  - citation: "Mettre fin aux aides à l’Ukraine (7 milliards d’euros par an en comptant les aides de la France et la quote-part des aides de l’UE dues par la France)."
+    emplacement: "PDF financement, p. 5, mesure 22"
+    raison: "Pas de règle correspondante sur le site"
+  - citation: "Éradiquer les escroqueries à la TVA"
+    emplacement: "PDF financement, p. 10, tableau « Garantir les ressources de l’État » (10 Md€)"
+    raison: "Pas de règle correspondante sur le site"
+  - citation: "Lutter contre la grande fraude fiscale"
+    emplacement: "PDF financement, p. 10, tableau « Garantir les ressources de l’État » (10 Md€)"
+    raison: "Pas de règle correspondante sur le site"
+  - citation: "Imposer le bénéfice consolidé des multinationales au prorata du chiffre d’affaires réalisé dans le pays (Accord OCDE)"
+    emplacement: "PDF financement, p. 10, tableau « Garantir les ressources de l’État » (10 Md€)"
+    raison: "Pas de changement du taux de l’impôt sur les sociétés"
+  - citation: "Recettes liées à une taxe anti-dumping"
+    emplacement: "PDF financement, p. 10, tableau « Garantir les ressources de l’État » (5 Md€)"
+    raison: "Pas de règle correspondante sur le site"
+  - citation: "Taxe sur l'exploitation des données personnelles"
+    emplacement: "PDF financement, p. 10, tableau « Garantir les ressources de l’État » (5 Md€)"
+    raison: "Pas de règle correspondante sur le site"
+  - citation: "Recettes liées aux cotisations sociales supplémentaires"
+    emplacement: "PDF financement, p. 11, tableau « La montée en charge » (35 Md€)"
+    raison: "Effet attendu de la croissance et de l’emploi, pas un changement de règle"
+  - citation: "Recettes liées à la relance économique"
+    emplacement: "PDF financement, p. 11, tableau « La montée en charge » (15 Md€)"
+    raison: "Effet attendu de la croissance, pas un changement de règle"
+  - citation: "Réduire les impôts de production"
+    emplacement: "PDF financement, p. 12, tableau « 20 milliards pour relocaliser » (5 Md€)"
+    raison: "Pas de règle correspondante sur le site"
+  - citation: "Accorder un crédit d’impôt production pour les entreprises qui réinvestissent leurs bénéfices sur le sol français"
+    emplacement: "PDF financement, p. 12 (4 Md€)"
+    raison: "Pas de règle correspondante sur le site"
+  - citation: "Fonds d'aide à l'industrialisation et à la relocalisation"
+    emplacement: "PDF financement, p. 12 (4 Md€)"
+    raison: "Pas de règle correspondante sur le site"
+  - citation: "Faciliter la transmission d’entreprises en les exonérant de droits de succession et de donation sur 90% de leur valeur (75 % aujourd’hui) et suppression pour les 100 premiers hectares de terres agricoles et viticoles"
+    emplacement: "PDF financement, p. 12 (1 Md€)"
+    raison: "Pas de règle correspondante sur le site (droits de succession)"
+  - citation: "Baisser le taux d'IS d'1% pour 5% d'actionnariat salarié dans une limite de 10 points de baisse d’IS."
+    emplacement: "PDF financement, p. 12 (1 Md€)"
+    raison: "Baisse conditionnelle, propre à chaque entreprise ; pas une valeur du taux normal"
+  - citation: "Exonérer de charges patronales :"
+    emplacement: "PDF financement, p. 12 (premier CDI d’un jeune de moins de 26 ans, CDI d’un chômeur de longue durée : 1 Md€)"
+    raison: "Pas de règle correspondante sur le site"
+  - citation: "Soutenir notre agriculture de proximité"
+    emplacement: "PDF financement, p. 12 (1 Md€ : fonds de désendettement et installation 0,5 ; cotisations sociales agricoles 0,5)"
+    raison: "Imputation budgétaire non précisée"
+  - citation: "Accompagner l’innovation au service des entreprises et faire de la France le paradis des chercheurs"
+    emplacement: "PDF financement, p. 12 (2 Md€)"
+    raison: "Imputation budgétaire non précisée (innovation des entreprises et recherche)"
+  - citation: "Mener une vraie politique de la mer"
+    emplacement: "PDF financement, p. 12 (1 Md€)"
+    raison: "Imputation budgétaire non précisée"
+  - citation: "Doter chaque nouveau-né français d’un capital de 10 000 euros qui sera bloqué jusqu’à sa retraite"
+    emplacement: "PDF financement, p. 13, tableau « 25 milliards pour récompenser le travail » (6 Md€)"
+    raison: "Pas de règle correspondante sur le site"
+  - citation: "TVA à taux 0 sur une liste de 50 produits de première nécessité"
+    emplacement: "PDF financement, p. 13 (2 Md€ en 2027-28, puis 3,5 Md€)"
+    raison: "Ne concerne qu’une partie des produits d’un taux de TVA"
+  - citation: "Supprimer la TVA sur la TICPE (l'accise) et baisser ainsi le prix du carburant"
+    emplacement: "PDF financement, p. 13 (4 Md€)"
+    raison: "Ne modifie ni l’accise ni le taux normal de TVA ; pas de règle correspondante"
+  - citation: "Patrimoine : supprimer les droits de succession sur la résidence principale et faciliter les donations en doublant l’ensemble des plafonds d’exonération et en divisant par 2 l’ensemble des durées permettant d’être exonéré."
+    emplacement: "PDF financement, p. 13 (4 Md€)"
+    raison: "Pas de règle correspondante sur le site"
+  - citation: "Défiscaliser les heures supplémentaires dans une limite de 300 h par an"
+    emplacement: "PDF financement, p. 13 (0,5 Md€)"
+    raison: "Pas de règle correspondante sur le site"
+  - citation: "Supprimer les droits de mutation pour les primo-accédants"
+    emplacement: "PDF financement, p. 13 (3 Md€)"
+    raison: "Pas de règle correspondante sur le site"
+  - citation: "Réduire le délai permettant d’être exonéré d’impôts sur les plus-values et cotisations immobilières à 10 ans"
+    emplacement: "PDF financement, p. 13 (1 Md€)"
+    raison: "Pas de règle correspondante sur le site"
+  - citation: "Réindexer les pensions de retraite et les traitements des fonctionnaires sur l’inflation, car l’État doit respecter son engagement vis-à-vis des Français qui ont cotisé toute leur vie professionnelle."
+    emplacement: "PDF financement, p. 4, mesure 14"
+    raison: "Taux de revalorisation non précisé (indexation sur l’inflation)"
+  - citation: "Rétablir le quotient familial, les allocations familiales et la PAJE au niveau de 2012."
+    emplacement: "PDF financement, p. 15, tableau « Faire de la famille une grande cause nationale » (1,5 Md€)"
+    raison: "Valeurs de 2012 non écrites dans le programme (le plafond du quotient familial est chiffré à part, page « Famille »)"
+  - citation: "Rétablir l’universalité des allocations familiales."
+    emplacement: "Site, page « Famille », « Soutenir les familles françaises et favoriser la natalité »"
+    raison: "Le site simule le plafond de modulation, pas sa suppression"
+  - citation: "Revaloriser immédiatement les allocations familiales et les indexer sur l’inflation."
+    emplacement: "Site, page « Famille », « Soutenir les familles françaises et favoriser la natalité »"
+    raison: "Montant non précisé"
+  - citation: "Créer un système de congé parental optionnel, complémentaire aux congés maternité et paternité existants, paritaire et rémunéré : les couples se partageraient ainsi 360 jours – trois mois chacun et six à se répartir – avec prise en charge par l’État de près de 50% du salaire avec un plafond à 3 000 € nets"
+    emplacement: "PDF financement, p. 15 (1,5 Md€)"
+    raison: "Pas de règle correspondante sur le site"
+  - citation: "Former et permettre le bien-être des jeunes"
+    emplacement: "PDF financement, p. 15 (1 Md€ : crédit d’études 0,4 ; pass’Sport 0,1 ; étudiants boursiers 0,5)"
+    raison: "Imputation budgétaire non précisée"
+  - citation: "Garantir l'égalité des territoires"
+    emplacement: "PDF financement, p. 15 (4 Md€ : fonds pour les territoires oubliés 1 ; fonds de sauvegarde du patrimoine 1 ; crédits du patrimoine 0,4 ; outre-mer 0,7 ; CSG et CRDS des Français de l’étranger 0,7 ; plan piscine 0,2)"
+    raison: "Imputation budgétaire non précisée ; pas de règle correspondante pour la CSG des non-résidents"
+  - citation: "Reconstruire un système de soins d'excellence et accessible à tous"
+    emplacement: "PDF financement, p. 16 (2 Md€ : bourse des étudiants en médecine 0,6 ; prévention 0,8 ; médecine scolaire 0,6)"
+    raison: "Imputation budgétaire non précisée"
+  - citation: "Faire du Handicap une grande cause nationale"
+    emplacement: "PDF financement, p. 16 (3 Md€, dont l’AAH chiffrée ci-dessus ; accessibilité 0,5 ; part fiscale 0,2 ; exonération de cotisations 0,8 ; aidants 0,5)"
+    raison: "Hors AAH : pas de règle correspondante sur le site"
+  - citation: "Revaloriser l’Allocation aux Adultes Handicapés (AAH) d’environ 300 euros pour les personnes en situation de handicap lourd, afin de l’aligner sur le seuil de pauvreté fixé à environ 1 337 €."
+    emplacement: "Site, page « Handicap » (https://www.debout-la-france.fr/projet/handicap/)"
+    raison: "Ne concerne qu’une partie des allocataires"
+  - citation: "Faire de la dépendance une grande cause nationale financée par le redéploiement de la CRDS"
+    emplacement: "PDF financement, p. 16 (4 Md€ : EHPAD 2 ; 30 000 postes d’aides-soignants 1,5 ; TVA sur les travaux d’aménagement 0,5)"
+    raison: "Imputation non précisée ; le redéploiement de la CRDS ne change pas son taux"
+  - citation: "Maintenir l’âge minimum de départ à la retraite et la durée de cotisations aux niveaux actuels."
+    emplacement: "Site, page « Retraites » (https://www.debout-la-france.fr/projet/retraites/), mesures (texte de 2022, non encore actualisé pour 2027)"
+    raison: "Texte antérieur à la réforme de 2023 : il vise l’âge « issu de la réforme de 2010 » sans écrire de valeur"
+  - citation: "Exclure la résidence principale de l’Impôt sur la Fortune Immobilière (IFI)"
+    emplacement: "Site, page « Logement » (https://www.debout-la-france.fr/projet/logement/)"
+    raison: "Pas de règle correspondante sur le site (assiette de l’IFI)"

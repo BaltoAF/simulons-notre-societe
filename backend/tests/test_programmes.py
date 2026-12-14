@@ -58,3 +58,12 @@ def test_api_liste_alphabetique():
         d = c.get(f"/api/programmes/{lst[0]['id']}").json()
         assert d["candidat"]["nom"] == lst[0]["candidat"]["nom"]
         assert c.get("/api/programmes/inconnu").status_code == 404
+
+
+def test_chaque_declare_a_sa_fiche():
+    """Neutralité : chaque personne de la liste des déclarés a sa fiche, et aucune fiche n'est hors de la liste."""
+    attendus = set(programmes.meta().get("candidats") or [])
+    presents = {d["id"] for d in programmes.charger()}
+    assert attendus, "liste des déclarés vide"
+    assert not attendus - presents, f"fiches manquantes : {sorted(attendus - presents)}"
+    assert not presents - attendus, f"fiches hors de la liste : {sorted(presents - attendus)}"

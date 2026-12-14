@@ -1,0 +1,16 @@
+candidat:
+  nom: Benoît Mathieu
+  nom_tri: Mathieu
+  parti: Sans étiquette
+  candidature: declaree
+  # Date de déclaration non précisée par les sources ; sa tournée à vélo pour les parrainages a débuté le 30 mars 2026.
+  declaree_le: null
+  source_candidature:
+    url: https://www.sudradio.fr/sud-radio/presidentielle-2027-un-professeur-sillonne-la-france-a-velo-en-quete-des-500-parrainages
+    editeur: Sud Radio (6 mai 2026)
+programme:
+  statut: aucun
+  # Aucun site officiel ni programme publié trouvé (la presse évoque un programme « que chacun peut compléter », sans adresse).
+  consulte_le: "2026-12-14"
+mesures: []
+non_chiffrees: []

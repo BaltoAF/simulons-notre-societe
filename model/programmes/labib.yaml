@@ -1,0 +1,24 @@
+candidat:
+  nom: "Selma Labib"
+  nom_tri: "Labib"
+  parti: "NPA-Révolutionnaires"
+  candidature: "declaree"
+  declaree_le: "2026-06-17"
+  source_candidature:
+    url: "https://npa-revolutionnaires.org/articles/communique-presidentielle-2027-selma-labib-une-candidature-ouvriere-et-revolutionnaire-soutenue-par-gael-quirante"
+    editeur: "NPA-Révolutionnaires (communiqué du 17 juin 2026)"
+programme:
+  statut: "premieres_propositions"
+  titre: "C’est aux travailleurs et aux travailleuses de diriger la société ! [Tract 4 pages de campagne]"
+  url: "https://npa-revolutionnaires.org/articles/cest-au-x-travailleurs-et-aux-travailleuses-de-diriger-la-societe"
+  publie_le: "2026-09-28"
+  consulte_le: "2026-12-14"
+mesures: []
+non_chiffrees_note: "Aucun programme complet n’est publié. Le tract de campagne formule des revendications que le site ne sait pas chiffrer (citées ci-dessous)."
+non_chiffrees:
+  - citation: "L’augmentation massive, générale des salaires mais aussi des pensions et des allocations, et leur indexation sur les prix : c’est le premier objectif que doivent se fixer les travailleurs, c’est une urgence pour l’ensemble du monde du travail !"
+    emplacement: "Tract de campagne 4 pages « C’est aux travailleurs et aux travailleuses de diriger la société ! », p. 2, encadré « Pour vivre et non survivre : Augmenter les salaires et les indexer sur les prix ! »"
+    raison: "Montant non précisé"
+  - citation: "À BAS LE MILITARISME, PAS UNE FEMME, PAS UN HOMME, PAS UN EURO POUR LES GUERRES IMPÉRIALISTES"
+    emplacement: "Tract de campagne 4 pages « C’est aux travailleurs et aux travailleuses de diriger la société ! », p. 2, titre de l’encadré sur la guerre"
+    raison: "Montant non précisé (périmètre non rapporté à la mission Défense)"

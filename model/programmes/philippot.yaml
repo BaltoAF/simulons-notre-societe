@@ -1,0 +1,60 @@
+candidat:
+  nom: Florian Philippot
+  nom_tri: Philippot
+  parti: Les Patriotes
+  candidature: declaree
+  declaree_le: "2026-05-09"
+  source_candidature:
+    url: https://www.sudradio.fr/politique/je-suis-candidat-florian-philippot-se-lance-pour-la-presidentielle-de-2027
+    editeur: Sud Radio (annonce faite sur France 2)
+programme:
+  statut: premieres_propositions
+  titre: "Grandes orientations pour un projet patriote + le Frexit en 10 questions (édition 2026-2027)"
+  url: https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf
+  # Livret téléchargeable depuis la page officielle https://les-patriotes.fr/projetpourlafrance/
+  consulte_le: "2026-12-14"
+mesures: []
+non_chiffrees_note: "Le livret chiffre ses économies et recettes dans deux tableaux (p. 15-16) ; aucune ligne ne correspond sans interprétation à une règle que le site sait simuler. Elles sont citées ci-dessous."
+non_chiffrees:
+  - citation: "Baisser l’âge de départ à la retraite."
+    emplacement: "p. 6, « Modèle social et services publics »"
+    raison: "Âge visé non précisé (« si les Français le désirent »)"
+  - citation: "Économiser 20 milliards d’euros par an par le Frexit."
+    emplacement: "p. 13, « Coût de l’Europe »"
+    raison: "Économie exprimée en contribution nette (versements moins retours de l’UE) ; le site ne simule que le prélèvement sur recettes brut, sans les retours"
+  - citation: "Le Frexit signifie la fin de la contribution française à l’UE, qui s’élève actuellement à 31,1 milliards d’euros (prévision 2026 qui inclut la contribution directe de la France + les ressources propres prélevées pour le compte de l’UE, du type droits de douane)."
+    emplacement: "p. 29, « Le Frexit en 10 questions », question 07"
+    raison: "Le livret retient comme gain le solde net (« autour de 15 milliards d’euros/an ») ; le site ne simule pas les retours de l’UE qui disparaîtraient avec la contribution"
+  - citation: "Contribution Française nette à l’UE"
+    emplacement: "p. 15-16, « Redresser les finances publiques », tableau « Économies possibles » (15 Md€ / an visés)"
+    raison: "Contribution nette : pas de règle correspondante sur le site (le prélèvement sur recettes est brut)"
+  - citation: "Suppression des doublons dans la fonction publique territoriale"
+    emplacement: "p. 15-16, tableau « Économies possibles » (30 Md€ / an visés)"
+    raison: "Pas de règle correspondante sur le site (dépenses des collectivités)"
+  - citation: "Baisse du coût lié à l’immigration"
+    emplacement: "p. 15-16, tableau « Économies possibles » (10 Md€ / an visés)"
+    raison: "Postes budgétaires concernés non précisés"
+  - citation: "Soutien aux énergies électriques alt. et bouclier énergétique"
+    emplacement: "p. 15-16, tableau « Économies possibles » (5 Md€ / an visés)"
+    raison: "Postes budgétaires concernés non précisés"
+  - citation: "Sortie UE - Récupération Droits de Douane UE actuels"
+    emplacement: "p. 15-16, tableau « Recettes possibles », ligne 1 (3,5 Md€ / an visés)"
+    raison: "Pas de règle correspondante sur le site (droits de douane)"
+  - citation: "Sortie UE - Droits de Douane 10% suppl. (Chine, Mercosur, etc.)"
+    emplacement: "p. 15-16, tableau « Recettes possibles », ligne 2 (7 Md€ / an visés)"
+    raison: "Pas de règle correspondante sur le site (droits de douane)"
+  - citation: "Croissance Economique (PIB) entrainant une augmentation des recettes fiscales et une réduction des dépenses sociales"
+    emplacement: "p. 15-16, tableau « Recettes possibles », ligne 3 (30 Md€ / an visés)"
+    raison: "Effet attendu de la croissance, pas un changement de règle"
+  - citation: "Baisse du Chômage grâce à la réindustrialisation"
+    emplacement: "p. 15-16, tableau « Recettes possibles », ligne 4 (5 Md€ / an visés)"
+    raison: "Effet attendu, pas un changement de règle"
+  - citation: "Augmentation recettes fiscales IS liées à l’amélioration de la profitabilité des entreprises (par baisse des coûts énergétiques)"
+    emplacement: "p. 15-16, tableau « Recettes possibles », ligne 5 (4,3 Md€ / an visés)"
+    raison: "Hausse de recettes sans changement du taux de l’impôt sur les sociétés"
+  - citation: "Baisse Fraude Fiscale"
+    emplacement: "p. 15-16, tableau « Recettes possibles », ligne 6 (20 Md€ / an visés)"
+    raison: "Pas de règle correspondante sur le site"
+  - citation: "Baisse Fraude sociale"
+    emplacement: "p. 15-16, tableau « Recettes possibles », ligne 7 (5 Md€ / an visés)"
+    raison: "Pas de règle correspondante sur le site"

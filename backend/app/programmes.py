@@ -39,8 +39,9 @@ def charger() -> list[dict]:
     return fiches
 
 
-def _valeur(store, m: dict) -> tuple[dict[str, Any], str | None]:
-    """Changements de règles d'une mesure (dans l'unité des règles), et l'explication d'une éventuelle conversion."""
+def _valeur(store, m: dict, deja: dict[str, Any] | None = None) -> tuple[dict[str, Any], str | None]:
+    """Changements de règles d'une mesure (dans l'unité des règles), et l'explication d'une éventuelle conversion.
+    `deja` : changements des mesures précédentes du même programme (deux hausses d'une même mission s'additionnent)."""
     rid, unite = m.get("regle"), m.get("unite_programme")
     if unite == "age_toutes_generations" or rid == "retraites.age_legal":
         age = float(m.get("valeur_programme", m.get("valeur")))
@@ -66,7 +67,9 @@ def _valeur(store, m: dict) -> tuple[dict[str, Any], str | None]:
         if not isinstance(actuelle, (int, float)):
             raise ValueError("variation sur une règle non numérique")
         d = float(m["valeur_programme"])
-        return {rid: round(actuelle + d, 4)}, f"{'+' if d >= 0 else '−'}{abs(d):g} ajouté à la valeur actuelle ({actuelle:g})."
+        base = (deja or {}).get(rid, actuelle)
+        return {rid: round(base + d, 4)}, (f"{'+' if d >= 0 else '−'}{abs(d):g} ajouté à la valeur actuelle ({actuelle:g})"
+                                           + (f", en plus d'une autre mesure du programme sur la même règle." if base != actuelle else "."))
     if unite:
         raise ValueError(f"unité de programme inconnue : {unite}")
     return {rid: m["valeur"]}, None
@@ -78,7 +81,7 @@ def detail(store, d: dict) -> dict:
     mesures, erreurs = [], []
     for i, m in enumerate(d.get("mesures") or []):
         try:
-            ch, conv = _valeur(store, m)
+            ch, conv = _valeur(store, m, overrides)
             for k in ch:
                 if k not in store.regles:
                     raise ValueError(f"règle inconnue : {k}")

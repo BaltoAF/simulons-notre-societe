@@ -1,0 +1,62 @@
+candidat:
+  nom: Natacha Polony
+  nom_tri: Polony
+  parti: Nous sommes la France
+  candidature: declaree
+  declaree_le: "2026-10-14"
+  source_candidature:
+    url: https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-deja-en-lice-et-des-pretendants-436373
+    editeur: LCP
+programme:
+  statut: premieres_propositions
+  titre: "Le Projet « Nous sommes la France » : 15 mesures pour changer la France, livres Outre-mer et Handicap, autres propositions"
+  url: https://www.npolony.fr/projet
+  # Documents lus : « 15 mesures pour changer la France » (PDF, 20 p., version 1.0, décembre 2026,
+  # https://www.npolony.fr/projet/mesures/programme-mesures.pdf) ; livre 01 « Outre-mer » (PDF, 47 p.,
+  # https://www.npolony.fr/projet/outre-mer/programme-outre-mer.pdf) ; livre 05 « Handicap » (PDF, 17 p., version 4,
+  # 1er décembre 2026, https://www.npolony.fr/projet/handicap/programme-handicap.pdf) ; 15 « autres propositions »
+  # présentées d'après des vidéos (pages https://www.npolony.fr/projet/<nom>). Douze autres livres sont « en
+  # rédaction » ; le programme « intégralement chiffré » est annoncé pour janvier 2027.
+  consulte_le: "2026-12-14"
+mesures: []
+non_chiffrees_note: "La candidate annonce pour janvier 2027 un programme intégralement chiffré et sa trajectoire budgétaire. Les mesures ci-dessous touchent des postes que le site simule mais ne se traduisent pas sans interprétation en une valeur de règle."
+non_chiffrees:
+  - citation: "J’augmenterai de 250 € le salaire net mensuel des Français jusqu’à 4 500 € brut, grâce à une refonte du financement de notre protection sociale, par un basculement d’une partie des cotisations sociales salariales et patronales vers une CSG à assiette élargie : moins taxer le travail et mieux taxer la richesse."
+    emplacement: "15 mesures pour changer la France, partie I, mesure 1 « Salaires » (PDF, p. 4)"
+    raison: "Taux de cotisations et de CSG non précisés"
+  - citation: "Une contribution sociale sur les gains issus de l’automatisation lorsqu’ils alimentent les dividendes permettra de faire bénéficier l’ensemble de la société de ces transformations."
+    emplacement: "15 mesures pour changer la France, partie I, mesure 5 « IA et robots » (PDF, p. 8)"
+    raison: "Pas de règle correspondante sur le site ; taux non précisé"
+  - citation: "Cet effort de formation demandé à chaque professeur doit s’accompagner d’une augmentation de leur rémunération de 20 % au moins, avec un effort particulier sur les milieux de carrière."
+    emplacement: "15 mesures pour changer la France, partie II, mesure 6 « Enseignants » (PDF, p. 9)"
+    raison: "Montant en euros non précisé ; la hausse ne se traduit pas sans calcul en crédits de la mission « Enseignement scolaire »"
+  - citation: "30 milliards d’euros d’économies sur les niches fiscales, en supprimant les dispositifs inefficaces et en recentrant les autres sur leur utilité économique et sociale."
+    emplacement: "15 mesures pour changer la France, « Le financement » (PDF, p. 19)"
+    raison: "Niches fiscales non précisées ; pas de règle correspondante sur le site"
+  - citation: "5 milliards d’euros de recettes supplémentaires grâce à une réforme de la fiscalité des très hauts patrimoines et des héritages de plusieurs millions d’euros, en préservant les actifs industriels et productifs."
+    emplacement: "15 mesures pour changer la France, « Le financement » (PDF, p. 19)"
+    raison: "Pas de règle correspondante sur le site (succession, patrimoine)"
+  - citation: "Une désindexation des pensions de retraite supérieures à 2 500 euros par mois, afin de préserver le pouvoir d’achat des retraités les plus modestes."
+    emplacement: "15 mesures pour changer la France, « Le financement » (PDF, p. 19)"
+    raison: "Ne concerne qu’une partie des pensions ; le site ne simule qu’un taux de revalorisation unique"
+  - citation: "Une réforme en profondeur de l’État, pour rationaliser les dépenses de fonctionnement, simplifier l’organisation administrative et améliorer l’efficacité de l’action publique."
+    emplacement: "15 mesures pour changer la France, « Le financement » (PDF, p. 19)"
+    raison: "Montant non précisé"
+  - citation: "Une refonte du financement de notre protection sociale, par un basculement progressif des cotisations sociales vers une CSG à assiette élargie. L’objectif est de moins taxer le travail et la production et de faire davantage contribuer l’ensemble des revenus, notamment ceux du capital. La CSG aura vocation, à terme, à financer l’ensemble de notre protection sociale dans une logique universelle."
+    emplacement: "15 mesures pour changer la France, « Le financement » (PDF, p. 19)"
+    raison: "Taux de CSG et de cotisations non précisés"
+  - citation: "Une contribution sociale sur les surprofits issus de l’intelligence artificielle et de la robotisation, inspirée des travaux du Fonds monétaire international, pour faire participer les gains de l’automatisation au financement de notre modèle social, sans pénaliser l’innovation ni l’investissement productif."
+    emplacement: "15 mesures pour changer la France, « Le financement » (PDF, p. 19)"
+    raison: "Pas de règle correspondante sur le site ; taux non précisé"
+  - citation: "La France pourrait remettre en place une TICPE flottante, comme je le propose depuis des mois."
+    emplacement: "Autres propositions, n° 15 « Carburants » (https://www.npolony.fr/projet/carburants), partie 1, d’après la vidéo du 23 septembre 2026"
+    raison: "Mécanisme de variation des accises sur les carburants non chiffré"
+  - citation: "investir au moins 2 milliards d’euros supplémentaires dans les infrastructures et les terminaux"
+    emplacement: "Autres propositions, n° 02 « Train » (https://www.npolony.fr/projet/train), partie 2 « Ma proposition », d’après la vidéo du 17 novembre 2026"
+    raison: "Périodicité non précisée et crédits non rattachés à une mission budgétaire précise"
+  - citation: "environ 495 M€/an de mesures nouvelles dans la note complémentaire"
+    emplacement: "Livre 01 « Outre-mer », « Repères budgétaires proposés » (PDF, p. 41)"
+    raison: "Mesures réparties entre plusieurs ministères, non rattachées à la seule mission « Outre-mer »"
+  - citation: "Je garantirai le cumul d’un salaire pour le travail et d’une allocation pour le handicap."
+    emplacement: "Livre 05 « Handicap », 10 promesses présidentielles, n° 3 (PDF, p. 2)"
+    raison: "Pas de règle correspondante sur le site (cumul de l’AAH avec un salaire) ; montant du complément non précisé"

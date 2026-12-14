@@ -11,3 +11,8 @@ sources:
     url: https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-deja-en-lice-et-des-pretendants-436373
 premier_tour: "2027-04-18"
 date_limite_parrainages: "2027-03-12"
+# Personnes déclarées à cette date (identifiant = nom du fichier de leur fiche). Toutes doivent avoir une fiche :
+# le test test_chaque_declare_a_sa_fiche refuse une liste incomplète (aucun candidat ne doit manquer).
+candidats: [arthaud, asselineau, attal, batho, becht, bertrand, branco, cazeneuve, dupont-aignan, egger, glucksmann,
+            kazib, labib, lalanne, le-pen, lisnard, markovic, mathieu, melenchon, mikolajczak, philippe, philippot,
+            platret, polony, retailleau, riner, roussel, villepin, zemmour]

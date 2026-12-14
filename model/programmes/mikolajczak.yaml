@@ -1,0 +1,37 @@
+candidat:
+  nom: Antoine Mikolajczak
+  nom_tri: Mikolajczak
+  parti: Équinoxe
+  candidature: declaree
+  # Le livret indique une désignation par les adhérents « en avril 2026 » (jour non précisé) ; la date retenue est
+  # celle du lancement public de la campagne.
+  declaree_le: "2026-06-27"
+  source_candidature:
+    url: https://parti-equinoxe.fr/retour-sur-le-lancement-de-campagne-dequinoxe/
+    editeur: Équinoxe (site du parti)
+programme:
+  statut: premieres_propositions
+  titre: "Renouer avec notre avenir — L’essentiel, programme synthétique pour l’élection présidentielle"
+  url: https://parti-equinoxe.fr/programme-2027/
+  # PDF de 52 pages : https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Lessentiel-Programme-synthetique-pour-lelection-presidentielle-1.pdf
+  # Le parti a aussi publié un « contre-budget 2027 » (https://parti-equinoxe.fr/contre-budget-2027/), réponse au projet
+  # de loi de finances pour 2027, qu'il présente comme « borné à l'année 2027 » et distinct de son programme ; il
+  # n'est pas repris ici.
+  publie_le: "2026-11-05"
+  consulte_le: "2026-12-14"
+  nombre_mesures: 12
+mesures: []
+non_chiffrees_note: "Le parti annonce un programme complet et un chiffrage sur cinq ans à venir. Les mesures fiscales ci-dessous ne se traduisent pas sans interprétation en une valeur de règle du site."
+non_chiffrees:
+  - citation: "Les énergies fossiles sont taxées selon leurs émissions de gaz à effet de serre, quel que soit leur utilisateur ou utilisatrice (entreprise, particulier, collectivité, etc.). Cela concerne le carburant, le fioul et le gaz, en remplaçant les taxes carbone existantes."
+    emplacement: "Chapitre 2 « Produire en France », mesure 3 « Mettre en place une contribution carbone redistributive », Nos propositions (p. 32)"
+    raison: "Taux par produit non précisé : la contribution remplace la composante carbone des accises, dont le site ne simule que le tarif total"
+  - citation: "Le prix du carbone est progressivement ajusté pour suivre une trajectoire de réduction des émissions fixée démocratiquement, en visant a minima 100€/tCO2e à horizon 2030."
+    emplacement: "Chapitre 2 « Produire en France », mesure 3 « Mettre en place une contribution carbone redistributive », Nos propositions (p. 32)"
+    raison: "Prix à la tonne de CO2, que le site ne sait pas convertir en tarifs d’accise ; le revenu carbone redistribué (80 % du produit) n’a pas de règle correspondante"
+  - citation: "Une taxe Territoire, unique et progressive, remplace la taxe d’habitation et la taxe foncière ; chaque habitant contribue selon ses moyens et reçoit chaque année le relevé de ce qu’il a payé."
+    emplacement: "Chapitre 1 « Décider collectivement », mesure 2 « Rapprocher la décision publique des citoyennes et des citoyens », Nos propositions (p. 16)"
+    raison: "Pas de règle correspondante sur le site (fiscalité locale)"
+  - citation: "Mise en place d’une taxe « santé » sur les produits gras, salés, sucrés, alcoolisés et ultra-transformés, identifiés comme tels par le Nutri-Score, rendu obligatoire ;"
+    emplacement: "Chapitre 3 « Vivre en bonne santé », mesure 2 « Soutenir une alimentation saine pour toutes et tous », Nos propositions (p. 44)"
+    raison: "Pas de règle correspondante sur le site ; taux non précisé"

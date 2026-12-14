@@ -1,0 +1,19 @@
+candidat:
+  nom: Delphine Batho
+  nom_tri: Batho
+  parti: Génération écologie
+  candidature: declaree
+  declaree_le: "2025-11-25"
+  source_candidature:
+    url: https://www.delphinebatho.fr/je-suis-candidate-a-lelection-presidentielle/
+    editeur: Site de campagne de Delphine Batho (reprise de son entretien au Nouvel Obs du 25 novembre 2025)
+programme:
+  statut: premieres_propositions
+  titre: "Priorités : la pleine santé, la sécurité climatique et la paix, la beauté pour vivre mieux, la République terrestre"
+  url: https://www.delphinebatho.fr/priorites/
+  # Quatre pages publiées entre le 8 octobre et le 2 novembre 2026 (« Premières propositions »), modifiées depuis
+  # (dernière modification : 9 décembre 2026). Elles comptent 5 + 5 + 6 + 8 = 24 propositions, sans que le site
+  # annonce ce total.
+  consulte_le: "2026-12-14"
+mesures: []
+non_chiffrees: []

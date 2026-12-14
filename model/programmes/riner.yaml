@@ -1,0 +1,16 @@
+candidat:
+  nom: Teddy Riner
+  nom_tri: Riner
+  parti: Sans étiquette
+  candidature: declaree
+  declaree_le: "2026-11-09"
+  source_candidature:
+    url: https://lcp.fr/actualites/le-judoka-teddy-riner-annonce-sa-candidature-a-l-election-presidentielle-de-2027-444920
+    editeur: LCP (entretien au Parisien du 9 novembre 2026)
+programme:
+  statut: aucun
+  # Programme annoncé (« La France qu'on veut ») mais non publié à la date de consultation ;
+  # les propositions connues proviennent d'entretiens de presse, qui ne sont pas un programme officiel.
+  consulte_le: "2026-12-14"
+mesures: []
+non_chiffrees: []

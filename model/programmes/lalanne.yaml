@@ -1,0 +1,15 @@
+candidat:
+  nom: Francis Lalanne
+  nom_tri: Lalanne
+  parti: France libre
+  candidature: declaree
+  declaree_le: "2026-08-19"
+  source_candidature:
+    url: https://www.lalibre.be/international/europe/2026/08/19/francis-lalanne-officiellement-candidat-a-la-presidentielle-2027-IYHINYS4IJG43AHUFIS2XZVX54/
+    editeur: La Libre Belgique (reprenant un communiqué relayé par Le Parisien)
+programme:
+  statut: aucun
+  # Aucun site officiel du candidat ou du mouvement France libre publiant un programme n'a été trouvé.
+  consulte_le: "2026-12-14"
+mesures: []
+non_chiffrees: []

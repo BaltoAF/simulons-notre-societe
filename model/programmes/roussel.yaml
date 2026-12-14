@@ -1,0 +1,62 @@
+candidat:
+  nom: "Fabien Roussel"
+  nom_tri: "Roussel"
+  parti: "Parti communiste français"
+  candidature: "declaree"
+  declaree_le: "2026-09-06"
+  source_candidature:
+    url: "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/"
+    editeur: "Touteleurope.eu"
+programme:
+  statut: "premieres_propositions"
+  titre: "Nos propositions (« Vivre mieux ! » en 20 mesures)"
+  url: "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+  consulte_le: "2026-12-14"
+  nombre_mesures: 20
+mesures:
+  - citation: "SMIC à 2 200 € brut par mois"
+    emplacement: "« Nos propositions », mesure « SMIC à 2 200 € brut par mois » (titre)"
+    regle: travail.smic.horaire_brut
+    valeur_programme: 2200
+    unite_programme: smic_brut_mensuel
+    note: "Le texte de la mesure précise : « Porter le SMIC à 2 200€ brut, contre 1 867€ depuis le 1 er juin 2026, représenterait une hausse d'environ 333€ par mois. »"
+  - citation: "Fabien Roussel demande l'abrogation totale de la réforme de 2023, qui a reporté l'âge légal à 64 ans, et le retour de la retraite à 60 ans à taux plein."
+    emplacement: "« Nos propositions », mesure « Retraite à 60 ans »"
+    regle: retraites.age_legal
+    valeur_programme: 60
+    unite_programme: age_toutes_generations
+non_chiffrees_note: "Les propositions comportent d’autres mesures de dépenses et de recettes que le site ne sait pas encore chiffrer (citées ci-dessous)."
+non_chiffrees:
+  - citation: "Les retraités ont eux aussi perdu du pouvoir d'achat, car leurs pensions n'ont pas suivi les prix : Fabien Roussel refuse tout gel des pensions et demande qu'elles augmentent au même rythme que les prix."
+    emplacement: "« Nos propositions », mesure « Indexation des salaires et des retraites sur l'inflation »"
+    raison: "Taux dépendant de l’inflation, non précisé"
+  - citation: "Pour la financer, il compte sur plus d'emplois et de meilleurs salaires pour toutes et tous, donc plus de cotisations, sur une contribution des revenus financiers des entreprises égale à celle des salaires et sur la fin des exonérations de cotisations.."
+    emplacement: "« Nos propositions », mesure « Retraite à 60 ans »"
+    raison: "Montant non précisé ; pas de règle correspondante sur le site"
+  - citation: "Pour baisser les prix de 30%, il propose de sortir de ce marché, qu'il juge spéculatif, afin que la France fixe ses prix selon ses propres coûts de production, et de baisser la TVA sur l'énergie. Elle s'inscrit dans son projet de grand pôle public de l'énergie, chargé de garantir des prix stables et bas aux ménages comme aux entreprises."
+    emplacement: "« Nos propositions », mesure « Diminution de 30 % des prix du gaz et de l’électricité »"
+    raison: "Taux non précisé ; ne porte pas sur un taux de TVA entier"
+  - citation: "Alors que la loi qui fixe le budget des armées pour plusieurs années prévoit une forte hausse des dépenses de défense et que l'OTAN a fixé à ses membres un objectif de 5% du PIB, Fabien Roussel propose de geler les budgets militaires."
+    emplacement: "« Nos propositions », mesure « Gel des budgets militaires »"
+    raison: "Niveau de référence du gel non précisé"
+  - citation: "Fabien Roussel propose de réformer la Sécurité sociale pour qu'elle prenne en charge 100% des soins prescrits. Dans la lignée d'Ambroise Croizat, ministre communiste fondateur de la Sécurité sociale, et du programme du Conseil national de la Résistance, il défend une Sécurité sociale universelle financée par les cotisations et gérée par les assurés sociaux."
+    emplacement: "« Nos propositions », mesure « Remboursement des soins à 100 % »"
+    raison: "Montant non précisé"
+  - citation: "Fabien Roussel propose un vaste plan de développement de l'hôpital public, avec l'ouverture de 100 000 emplois."
+    emplacement: "« Nos propositions », mesure « Recrutement de 100 000 personnels de santé »"
+    raison: "Montant non précisé"
+  - citation: "Il propose de recruter 90 000 enseignantes et enseignants pour réduire les effectifs par classe, garantir le remplacement des absences et renforcer l'accompagnement des élèves en difficulté."
+    emplacement: "« Nos propositions », mesure « Recrutement de 90 000 enseignantes et enseignants »"
+    raison: "Montant non précisé"
+  - citation: "Fabien Roussel propose d'ouvrir 300 000 places supplémentaires dans l'enseignement supérieur public, afin que chaque bachelier puisse suivre les études de son choix, quels que soient son origine sociale et les moyens de sa famille."
+    emplacement: "« Nos propositions », mesure « Création de 300 000 places dans l’enseignement supérieur »"
+    raison: "Montant non précisé"
+  - citation: "Parallèlement, deux millions de logements seraient produits en cinq ans, dont 200 000 logements sociaux par an, grâce au retour de 15 milliards d'euros par an d'aides de l'État à la construction et à une « loi SRU 2 » pour mieux répartir les logements sociaux sur le territoire."
+    emplacement: "« Nos propositions », mesure « Remettre 1 million de logements inoccupés sur le marché des résidences principales et produire 2 millions de logements en 5 ans »"
+    raison: "Mission budgétaire non précisée ; montant présenté comme un « retour » d’aides, sans écart à la situation actuelle"
+  - citation: "Ce redressement serait financé par un fonds public de 500 milliards d'euros sur cinq ans, alimenté par des prêts à taux zéro, et par la nationalisation des banques et des industries stratégiques, pour que l'argent serve à produire plutôt qu'à spéculer."
+    emplacement: "« Nos propositions », mesure « Doublement de la production industrielle »"
+    raison: "Pas de règle correspondante sur le site (fonds alimenté par des prêts)"
+  - citation: "Il réclame pour France Télévisions et Radio France un financement plus important et garanti dans la durée, qui ne dépende plus des choix budgétaires de chaque année, et veut garantir la liberté des journalistes face au pouvoir politique comme aux intérêts privés."
+    emplacement: "« Nos propositions », mesure « Défendre l'audiovisuel public : sanctuariser les budgets et l'indépendance des médias publics »"
+    raison: "Montant non précisé"

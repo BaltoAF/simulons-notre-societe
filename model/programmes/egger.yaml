@@ -1,0 +1,20 @@
+candidat:
+  nom: Clara Egger
+  nom_tri: Egger
+  parti: Solution démocratique
+  candidature: declaree
+  declaree_le: "2026-04-19"
+  source_candidature:
+    url: https://solutiondemocratique.fr/presidentielle2027-annonce-candidature-clara-egger/
+    editeur: Solution démocratique (communiqué du parti, 19 avril 2026)
+programme:
+  statut: complet
+  titre: "Programme de Solution Démocratique à l’élection présidentielle 2027"
+  url: https://solutiondemocratique.fr/programme-presidentielle/
+  # PDF de 28 pages : https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf
+  # Le programme, en 13 chapitres, porte sur le rôle du président et le recours au référendum ; il ne fixe aucun
+  # montant, taux ni barème.
+  publie_le: "2026-11-05"
+  consulte_le: "2026-12-14"
+mesures: []
+non_chiffrees: []

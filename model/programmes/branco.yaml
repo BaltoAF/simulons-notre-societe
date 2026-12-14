@@ -1,0 +1,105 @@
+candidat:
+  nom: Juan Branco
+  nom_tri: Branco
+  parti: Les Ruches
+  candidature: declaree
+  declaree_le: "2025-12-19"
+  source_candidature:
+    url: https://www.sudradio.fr/sud-radio/lavocat-juan-branco-candidat-a-la-presidentielle
+    editeur: Sud Radio
+programme:
+  statut: complet
+  titre: "La Voie — Pour sauver le peuple Français (programme intégral)"
+  url: https://ruches.org/le-projet
+  # Version PDF (mai 2026) : https://ruches.org/projet-1784217879253.pdf — les pages citées ci-dessous renvoient à ce PDF.
+  consulte_le: "2026-12-14"
+  nombre_mesures: 845
+mesures:
+  - citation: "Déconcentration du SMIC, avec rehaussement du seuil minimal national à 1500 euros net."
+    emplacement: "Réforme 04 « L’Économie », rubrique « Travail » (PDF, p. 30)"
+    regle: travail.smic.horaire_brut
+    valeur_programme: 1500
+    unite_programme: smic_net_mensuel
+    note: "1 500 € net par mois est présenté comme un seuil national minimal ; le programme prévoit des SMIC déconcentrés au-dessus de ce seuil, que le site ne simule pas. Le PDF écrit « réhaussement »."
+  - citation: "Suppression de l’abattement fiscal de 10% pour les retraites."
+    emplacement: "Réforme 04 « L’Économie », rubrique « Travail » (PDF, p. 30)"
+    regle: fiscalite.impot_revenu.abattement_pensions.plafond
+    valeur: 0
+    note: "Un plafond à 0 € revient à supprimer l’abattement."
+non_chiffrees_note: "Le programme finance ses dépenses par des suppressions de taxes, de niches et d’allocations et par de nouveaux impôts que le site ne sait pas encore chiffrer (cités ci-dessous)."
+non_chiffrees:
+  - citation: "Doublement des budgets de recherche et d’enseignement"
+    emplacement: "Le cadre, « Nos priorités », Investir (PDF, p. 6)"
+    raison: "Périmètre des budgets et échéance non précisés"
+  - citation: "Augmentation immédiate de 30 % des budgets de toutes les structures universitaires et de recherche publiques françaises, financée par la suppression du CIR."
+    emplacement: "Réforme 06 « L’Instruction » (PDF, p. 36)"
+    raison: "Ne correspond pas exactement à une mission budgétaire (la mission Recherche et enseignement supérieur comprend aussi la vie étudiante) ; le crédit d’impôt recherche n’est pas simulé"
+  - citation: "Augmentation de 30% de la recherche et développement, à travers notamment le doublement du budget du CNRS et l’augmentation des budgets universitaires, financés par la suppression du CIR."
+    emplacement: "Réforme 04 « L’Économie », rubrique « Industrie » (PDF, p. 33)"
+    raison: "Montant non précisé en crédits budgétaires ; le crédit d’impôt recherche n’est pas simulé"
+  - citation: "Suppression de la prime d’activité."
+    emplacement: "Réforme 04 « L’Économie », rubrique « Travail » (PDF, p. 30)"
+    raison: "Le site n’a pas de réglage de suppression de la prime d’activité ; les allocations sont fusionnées dans un revenu minimal universel dont le montant n’est pas précisé"
+  - citation: "Fusion des AVPF, APJE, APE, PAJE, AJPP, CPA, AJPA, AAH, AEEH, APA, AVA, AAH, AF, ARS, CF, ASF, ASS, ASPA, RSA, Pass’colo, CFN, ASEJP, PreParE, SAAD… au profit d’un système universel garantissant un revenu minimal modulé selon des critères universels (âge, handicap, personnes à charge), avec notamment une garantie de transfert de droits aux femmes au foyer faisant face à des divorces, décès de conjoint, etc."
+    emplacement: "Réforme 04 « L’Économie », rubrique « Fiscalité et prélèvements » (PDF, p. 28)"
+    raison: "Montant non précisé"
+  - citation: "Extension du RSA aux jeunes à partir de 18 ans, sans condition de ressources et à condition d’une dissociation du foyer fiscal familial."
+    emplacement: "Réforme 04 « L’Économie », rubrique « Social » (PDF, p. 29)"
+    raison: "Pas de règle correspondante sur le site (âge d’accès au RSA)"
+  - citation: "Augmentation de dix points du taux de TVA sur les produits de luxe à coût unitaire élevé et sur les produits alimentaires les plus transformés."
+    emplacement: "Réforme 04 « L’Économie », rubrique « Fiscalité et prélèvements » (PDF, p. 29)"
+    raison: "Ne concerne qu’une partie des produits d’un taux de TVA"
+  - citation: "Réduction des cotisations sociales sur les salaires financée par l’adoption d’une TVA sociale sur les biens non essentiels afin de procéder à une dévaluation interne et l’organisation d’un transfert relatif de ressources des aînés vers les nouvelles générations."
+    emplacement: "Réforme 04 « L’Économie », rubrique « Fiscalité et prélèvements » (PDF, p. 29)"
+    raison: "Taux et montants non précisés"
+  - citation: "Rétablissement de l’ISF avec un mécanisme de précompte sur les droits de succession."
+    emplacement: "Réforme 04 « L’Économie », rubrique « Fiscalité et prélèvements » (PDF, p. 29) ; avec la réforme de l’héritage : « Estimation de 5 milliards d’euros de rentrées fiscales supplémentaires. »"
+    raison: "Barème non précisé ; pas de règle ISF sur le site"
+  - citation: "Suppression de 267 taxes, dont 117 taxes sans rendement connu, des 37 taxes à rendement négatif (moins de 10me/an), des 99 taxes à rendement négatif à nul (entre 10 et 50 millions d’euros, par ex. CETIM, CETIAT, CTICM, CERIB, mais aussi les TGAP…) et évaluation à six mois des 44 taxes à rendement nul à faible (entre 50 et 175 millions d’euros, permettant de récolter environ 5 milliards d’euros, dont 2,5 sont immédiatement affectés) dans la perspective d’une suppression ou fusion (par exemple, les taxes environnementales sur la pollution de l’eau, les pollutions diffuses, etc. ; ou encore, les taxes sur les jeux en ligne et les cercles de jeux…)."
+    emplacement: "Réforme 04 « L’Économie », rubrique « Fiscalité et prélèvements » (PDF, p. 27) ; « Le coût budgétaire de leur suppression peut être estimé à 3 à 4 milliards d’euros. »"
+    raison: "Pas de règle correspondante sur le site"
+  - citation: "Suppression des niches fiscales liées au travail ayant un coût de gestion élevé ou privatisé (tickets restaurant, chèques vacances, chèques cadeaux…)"
+    emplacement: "Réforme 04 « L’Économie », rubrique « Fiscalité et prélèvements » (PDF, p. 28) ; « Près de cinq milliards d’euros d’économies annuelles »"
+    raison: "Pas de règle correspondante sur le site"
+  - citation: "Suppression des allocations scolaires, chèque énergie…"
+    emplacement: "Réforme 04 « L’Économie », rubrique « Fiscalité et prélèvements » (PDF, p. 28) ; « Trois milliards d’euros d’économies annuelles. »"
+    raison: "Pas de règle correspondante sur le site"
+  - citation: "Création d’un coefficient modulant la taxe foncière selon le nombre de propriétés à l’échelle mondiale, et en place d’une obligation déclarative unique de toutes les détentions effectives de titres fonciers à usage non professionnel, quelle que soit la forme juridique."
+    emplacement: "Réforme 04 « L’Économie », rubrique « Fiscalité et prélèvements » (PDF, p. 28) ; « Près de deux milliards d’euros d’économies annuelles. »"
+    raison: "Pas de règle correspondante sur le site (taxe foncière)"
+  - citation: "Suppression de la PPV"
+    emplacement: "Réforme 04 « L’Économie », rubrique « Fiscalité et prélèvements » (PDF, p. 28) ; « 5 milliards d’euros annuels de recettes budgétaires supplémentaires, et 100 à 200 millions de frais de gestion en moins. »"
+    raison: "Pas de règle correspondante sur le site"
+  - citation: "Suppression de trente cotisations (CRRS, CNFAL, CFPS, CDS, CET, CAGS, CR, CAVE, CET…) et vingt impôts à faible rendement (droits de timbre, de successions dérogatoires, sur les permis de chasse nationaux, sur les opérations de bourse ; contributions sur les cessions de droits sociaux, sur les cessions de droits sociaux ; taxe sur les métaux précieux, sur les conventions d’assurance…)"
+    emplacement: "Réforme 04 « L’Économie », rubrique « Fiscalité et prélèvements » (PDF, p. 28) ; « Perte d’un à deux milliards d’euros de recettes budgétaires, avant déduction de 10% à 20% de frais de gestion moyens. »"
+    raison: "Pas de règle correspondante sur le site"
+  - citation: "Fusion de l’ensemble des fonds nationaux de financement (FN(F)-X) et suppression des cotisations afférentes, remplacement par TVA intracommunautaire différenciée et prise en charge différentielle par le budget de l’État."
+    emplacement: "Réforme 04 « L’Économie », rubrique « Fiscalité et prélèvements » (PDF, p. 28) ; « Économie de gestion d’un milliard d’euros »"
+    raison: "Pas de règle correspondante sur le site"
+  - citation: "Suppression de toutes les cotisations et taxes associées liées à la formation professionnelle : la CFP, des CPF-CDD, CUPFA, FIPU, C2P, PTP, FNE-F ; Pro-A…"
+    emplacement: "Réforme 04 « L’Économie », rubrique « Travail » (PDF, p. 31) ; « 15 milliards, dont 11 milliards d’euros de dégagés par la seule CFP »"
+    raison: "Pas de règle correspondante sur le site"
+  - citation: "Suppression des exonérations fiscales issues du CICE (RGDU)."
+    emplacement: "Réforme 04 « L’Économie », rubrique « Industrie » (PDF, p. 32)"
+    raison: "Le site simule le plafond de la réduction générale, pas sa suppression"
+  - citation: "Création d’une TCI, taxe à l’importation sur tout pays utilisant plus de 200 MWh de charbon, proportionnel au taux d’emploi du charbon dans la consommation énergétique totale (entre six et douze pays aujourd’hui).³"
+    emplacement: "Réforme 04 « L’Économie », rubrique « Commerce », note 3 : « Rendement estimé à 80 milliards d’euros annuel. » (PDF, p. 31)"
+    raison: "Pas de règle correspondante sur le site (droits de douane)"
+  - citation: "Mise en œuvre d’une taxe sur les transactions financières."
+    emplacement: "Réforme 04 « L’Économie », rubrique « Marchés et système bancaire » (PDF, p. 32)"
+    raison: "Taux non précisé ; pas de règle correspondante sur le site"
+  - citation: "Grand plan de lutte contre la spéculation immobilière couplé à une suppression des APL, ALF, ALS, primes au déménagement, PAH, Action logement, Garantie VISALE, LOCA-PASS, MOBILI-JEUNE, MOBILI-PASS, Ma prime adapt’…"
+    emplacement: "Réforme 12 « L’Énergie, l’Écologie et les Logements » (PDF, p. 53)"
+    raison: "Le site ne simule que le forfait de charges des aides au logement, pas leur suppression"
+  - citation: "Suppression de l’ensemble des aides à la presse existantes."
+    emplacement: "Réforme 11 « Les Arts et la Communication » (PDF, p. 50)"
+    raison: "Montant non précisé"
+  - citation: "Suppression du Pass culture."
+    emplacement: "Réforme 11 « Les Arts et la Communication » (PDF, p. 51)"
+    raison: "Montant non précisé"
+  - citation: "Réduction des contributions aux instances internationales secondaires, réduction de l’aide au développement multilatérale aux chantiers prioritaires et transformation des autres crédits en crédits de coopération, appuyés par une politique de ré-étatisation des flux à destination de l’espace africain, négociation d’accords d’État et d’une politique de grands contrats avec les entreprises nationalisées."
+    emplacement: "Réforme 03 « L’Extérieur et la Défense »"
+    raison: "Montant non précisé"
+  - citation: "Doublement du nombre d’agents douaniers en France et renforcement des prérogatives de police judiciaire des douanes, avec un objectif de contrôle de 10% des marchandises."
+    emplacement: "Réforme 02 « L’Intérieur »"
+    raison: "Montant non précisé"

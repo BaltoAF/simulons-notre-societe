@@ -1,0 +1,46 @@
+candidat:
+  nom: "Anasse Kazib"
+  nom_tri: "Kazib"
+  parti: "Révolution permanente"
+  candidature: "declaree"
+  declaree_le: "2026-06-01"
+  source_candidature:
+    url: "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-le-cheminot-anasse-kazib-annonce-sa-candidature_8040020.html"
+    editeur: "franceinfo"
+programme:
+  statut: "premieres_propositions"
+  titre: "Notre programme — premières mesures (programme 2027 en cours d’élaboration) ; dépliant « Faire entendre la voix de notre classe »"
+  url: "https://anasse2027.fr/programme"
+  consulte_le: "2026-12-14"
+mesures:
+  - citation: "SMIC à 2000 € net, revalorisation de toutes les allocations, augmentation des salaires de 500 €, indexation sur l’inflation."
+    emplacement: "Page « Notre programme », « Nos propositions », axe 1 « Vivre, et plus survivre » (repris dans le dépliant PDF « Faire entendre la voix de notre classe », p. 3)"
+    regle: travail.smic.horaire_brut
+    valeur_programme: 2000
+    unite_programme: smic_net_mensuel
+  - citation: "Retraite à 60 ans et 55 ans pour les métiers pénibles, sans conditions d’annuité."
+    emplacement: "Page « Notre programme », « Nos propositions », axe 1 « Vivre, et plus survivre » (repris dans le dépliant PDF « Faire entendre la voix de notre classe », p. 3)"
+    regle: retraites.age_legal
+    valeur_programme: 60
+    unite_programme: age_toutes_generations
+    note: "Le programme prévoit 55 ans pour les métiers pénibles et l’absence de condition d’annuités, ce que le site ne simule pas."
+non_chiffrees_note: "Le programme complet est annoncé comme « en cours d’élaboration ». D’autres mesures de dépenses et de recettes ne sont pas encore chiffrables par le site (citées ci-dessous)."
+non_chiffrees:
+  - citation: "Répartition du travail pour une semaine de 28 h sans baisse de salaire."
+    emplacement: "Page « Notre programme », « Nos propositions », axe 2 « Confisquer le pouvoir aux patrons » (repris dans le dépliant PDF « Faire entendre la voix de notre classe », p. 3)"
+    raison: "Le texte parle de « répartition du travail », sans dire qu’il s’agit de la durée légale : traduction non univoque."
+  - citation: "SMIC à 2000 € net, revalorisation de toutes les allocations, augmentation des salaires de 500 €, indexation sur l’inflation."
+    emplacement: "Page « Notre programme », « Nos propositions », axe 1 « Vivre, et plus survivre » (repris dans le dépliant PDF « Faire entendre la voix de notre classe », p. 3)"
+    raison: "Pour la revalorisation des allocations : montant non précisé (la hausse du SMIC est chiffrée ci-dessus)"
+  - citation: "Revenu étudiant à hauteur du SMIC, financé par le patronat."
+    emplacement: "Page « Notre programme », « Nos propositions », axe 1 « Vivre, et plus survivre » (repris dans le dépliant PDF « Faire entendre la voix de notre classe », p. 3)"
+    raison: "Pas de règle correspondante sur le site"
+  - citation: "Investissements massifs dans les services publics, qui doivent être placés sous le contrôle des travailleur·ses."
+    emplacement: "Page « Notre programme », « Nos propositions », axe 1 « Vivre, et plus survivre » (repris dans le dépliant PDF « Faire entendre la voix de notre classe », p. 3)"
+    raison: "Montant non précisé"
+  - citation: "Suppression des aides publiques aux grandes entreprises."
+    emplacement: "Page « Notre programme », « Nos propositions », axe 2 « Confisquer le pouvoir aux patrons » (repris dans le dépliant PDF « Faire entendre la voix de notre classe », p. 3)"
+    raison: "Montant non précisé"
+  - citation: "Pas un euro pour la guerre, démantèlement de la machine de guerre française, 2e exportateur d’armes mondial."
+    emplacement: "Page « Notre programme », « Nos propositions », axe 5 « Contre la militarisation et l’impérialisme » (repris dans le dépliant PDF « Faire entendre la voix de notre classe », p. 3)"
+    raison: "Montant non précisé (périmètre de la « guerre » non rapporté à la mission Défense)"
