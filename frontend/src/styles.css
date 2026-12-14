@@ -950,3 +950,11 @@ section.card.depliant:not(.ouvert):not(.link):hover { border-color: var(--primar
 
 /* Boutons texte (« Des idées », « Le budget de l'État »…) : zone tactile d'au moins 44 px sur écran tactile */
 @media (pointer: coarse), (max-width: 640px) { .btn.ghost { min-height: 44px; } }
+
+/* en-tête avec « Présidentielle » (14/12/2026) : il prend toute la largeur de l'écran au lieu des 1 180 px du contenu,
+   et se resserre encore un peu sur les portables, pour que rien ne déborde à droite */
+@media (min-width: 1261px) { .header .container { max-width: none; } }
+@media (min-width: 1261px) and (max-width: 1400px) {
+  .nav a, .nav .popover-wrap > .btn { padding: 8px 6px; font-size: .86rem; }
+  .logo .tag { display: none; }
+}

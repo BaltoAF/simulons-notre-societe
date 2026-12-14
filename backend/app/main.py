@@ -13,7 +13,7 @@ from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
-from . import auth, db, frequentation, indicateurs, planificateur, retours, serveur, vcs
+from . import auth, db, frequentation, indicateurs, planificateur, programmes, retours, serveur, vcs
 from . import journal as journal_erreurs  # « journal » est déjà la route du journal des versions
 from . import config
 from .config import FRONTEND_DIST, REFERENCE_SOCIETY_ID
@@ -172,6 +172,21 @@ def cle_tri(texte: str) -> str:
 
 def rang_regle(r: dict) -> tuple:
     return (REGLES_CLES.index(r["id"]) if r["id"] in REGLES_CLES else len(REGLES_CLES), cle_tri(r["titre"]))
+
+
+@app.get("/api/programmes")
+def list_programmes():
+    """Les personnes candidates à la présidentielle et l'état de leur programme officiel (ordre alphabétique)."""
+    return {"programmes": programmes.liste(get_store()), "liste": programmes.meta()}
+
+
+@app.get("/api/programmes/{pid}")
+def get_programme(pid: str):
+    store = get_store()
+    d = next((x for x in programmes.charger() if x["id"] == pid), None)
+    if not d:
+        raise HTTPException(404, "Programme introuvable")
+    return programmes.detail(store, d)
 
 
 @app.get("/api/regles")

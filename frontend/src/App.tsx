@@ -34,6 +34,7 @@ const Soutenir = lazy(() => import('./pages/Soutenir'))
 const Tester = lazy(() => import('./pages/Tester'))
 const QuiFait = lazy(() => import('./pages/QuiFait'))
 const Frequentation = lazy(() => import('./pages/Frequentation'))
+const Programmes = lazy(() => import('./pages/Programmes'))
 
 function MenuPlus({ onVisite }: { onVisite: () => void }) {
   const [open, setOpen] = useState(false)
@@ -108,6 +109,7 @@ function Header({ onVisite }: { onVisite: () => void }) {
           {/* l'expérience centrale du site d'abord : changer les règles, et les propositions des autres */}
           <NavLink to="/atelier">Changer les règles</NavLink>
           <NavLink to="/societes">Les propositions</NavLink>
+          <NavLink to="/programmes" title="Présidentielle 2027 : les programmes des candidats">Présidentielle</NavLink>
           <NavLink to="/mes-droits">Mes droits</NavLink>
           <NavLink to="/comprendre">Comprendre</NavLink>
           <NavLink to="/budget">Le budget</NavLink>
@@ -227,6 +229,8 @@ export default function App() {
             <Route path="/societes/:id" element={<SocieteDetail />} />
             <Route path="/propositions/:id" element={<Proposition />} />
             <Route path="/comparer" element={<Comparer />} />
+            <Route path="/programmes" element={<Programmes />} />
+            <Route path="/programmes/:id" element={<Programmes />} />
             <Route path="/preuves" element={<Preuves />} />
             <Route path="/preuves/:id" element={<PreuveDetail />} />
             <Route path="/sources" element={<Sources />} />

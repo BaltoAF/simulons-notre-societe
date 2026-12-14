@@ -1,0 +1,13 @@
+# La liste des personnes déclarées n'est pas officielle avant la validation des parrainages par le Conseil
+# constitutionnel (au plus tard le 12 mars 2027 à 18 h). Elle est tenue d'après la presse, et datée.
+date: "2026-12-14"
+sources:
+  - titre: "Présidentielle 2027 : qui sont les principaux candidats déjà déclarés ?"
+    editeur: Touteleurope.eu
+    url: https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/
+    mis_a_jour_le: "2026-12-14"
+  - titre: "Présidentielle 2027 : la liste des candidats déjà en lice et des prétendants"
+    editeur: LCP
+    url: https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-deja-en-lice-et-des-pretendants-436373
+premier_tour: "2027-04-18"
+date_limite_parrainages: "2027-03-12"
