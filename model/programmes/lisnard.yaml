@@ -1,0 +1,54 @@
+candidat:
+  nom: "David Lisnard"
+  nom_tri: "Lisnard"
+  parti: "Nouvelle Énergie"
+  candidature: declaree
+  declaree_le: "2026-03-31"
+  source_candidature:
+    url: https://lcp.fr/actualites/je-suis-candidat-david-lisnard-quitte-lr-et-relance-le-debat-sur-une-primaire-a-droite
+    editeur: "LCP"
+programme:
+  statut: complet
+  titre: "Le programme de Nouvelle Énergie pour 2027"
+  url: https://www.unenouvelleenergie.fr/notre-programme/
+  consulte_le: "2026-12-14"
+  note: "Programme en trois axes, complété par des pages thématiques (éducation, sécurité, santé, agriculture, immigration) et des carnets thématiques sur le même site. Le site de campagne lisnard2027.fr renvoie à cette page."
+mesures:
+  - citation: "Avant toute nouvelle option de réforme fondamentale, en l’occurrence une combinaison de la répartition avec la capitalisation, la norme de l’âge légal de 65 ans est un impératif national urgent pour des raisons d’équilibre financier."
+    emplacement: "Programme, axe 2 « Réussir une nouvelle ambition française », partie 02, « La réforme des retraites »"
+    regle: retraites.age_legal
+    valeur_programme: 65
+    unite_programme: age_toutes_generations
+    note: "Le programme prévoit ensuite une réforme d'ensemble (socle par répartition dès 65 ans, autres régimes vers la capitalisation)."
+non_chiffrees_note: "Les mesures ci-dessous touchent des postes que le site ne sait pas encore chiffrer sans interprétation."
+non_chiffrees:
+  - citation: "– conserver un socle de pension minimale par répartition pour tous les retraités, attribué à tous sans condition dès l’âge de 65 ans, complété par un minimum-vieillesse à hauteur de 1000 euros par mois."
+    emplacement: "Programme, axe 2 « Réussir une nouvelle ambition française », partie 02, « La réforme des retraites »"
+    raison: "Montant inscrit dans un nouveau système (socle de pension complété par un minimum vieillesse) : ne se traduit pas sans interprétation dans le montant actuel de l'ASPA"
+  - citation: "– faire évoluer tous les autres régimes vers la capitalisation, à partir des cotisations obligatoires des salariés et des employeurs."
+    emplacement: "Programme, axe 2 « Réussir une nouvelle ambition française », partie 02, « La réforme des retraites »"
+    raison: "Pas de règle correspondante sur le site"
+  - citation: "La suppression de la C3S (Contribution sociale de solidarité au bénéfice de la Sécurité Sociale) et, le cas échéant, de la CVAE (Contribution sur la valeur ajoutée des entreprises au bénéfice des collectivités territoriales) représenterait 11,5 milliards d’euros qui s’ajouteraient à la baisse de 10 milliards déjà prévue par le gouvernement, soit au total une diminution de moitié des impôts de production, de 2% à 1% du PIB."
+    emplacement: "Programme, axe 2 « Réussir une nouvelle ambition française », partie 01, « La baisse de la fiscalité de production doit être intensifiée »"
+    raison: "Pas de règle correspondante sur le site (impôts de production)"
+  - citation: "Par ailleurs, les charges pour les employeurs à domicile au niveau du SMIC seront supprimées. Un système de charges patronales négatives pour les embauches de personnes au RSA depuis plus de 2 ans sera créé."
+    emplacement: "Programme, axe 2 « Réussir une nouvelle ambition française », partie 01, « Pour revenir au plein-emploi »"
+    raison: "Pas de règle correspondante sur le site"
+  - citation: "des allocations financières, notamment par le déplafonnement du quotient familial, des investissements pour les structures d’accueil et une politique du logement familial."
+    emplacement: "Programme, axe 2 « Réussir une nouvelle ambition française », partie 02, « La nécessaire relance de la politique familiale »"
+    raison: "Montant non précisé (niveau du plafond après déplafonnement)"
+  - citation: "Le budget de la justice est de loin le plus faible d’Europe (0,20% du PIB) ainsi que par le nombre des juges (10,9 pour 100 000 habitants, la médiane étant de 17,7) et procureurs. Il faut rattraper la moyenne européenne."
+    emplacement: "Programme, axe 2 « Réussir une nouvelle ambition française », partie 03, « Une justice plus efficace et responsable »"
+    raison: "Montant non précisé"
+  - citation: "– La première priorité pour la sécurité est celle d’un plan massif de remise à niveau de la police nationale, victime du « rationnement budgétaire » au profit de l’Etat-Providence et au détriment de l’Etat régalien."
+    emplacement: "Programme, axe 2 « Réussir une nouvelle ambition française », partie 03, « La sécurité au service de la liberté de tous les citoyens »"
+    raison: "Montant non précisé"
+  - citation: "Nous proposons une augmentation de 20 % des rémunérations en cinq ans, conditionnée à une réorganisation profonde : autonomie accrue, présence renforcée dans l’établissement, formation continue obligatoire, évaluation régulière."
+    emplacement: "Programme par thématiques, « Éducation », partie III"
+    raison: "Montant en euros non précisé"
+  - citation: "Supprimer l’Aide Médicale d’État (AME) et la remplacer par une aide d’urgence : 700 millions d’euros d’économies"
+    emplacement: "Programme par thématiques, « Immigration », « En finir avec l’angélisme »"
+    raison: "Économie nette sans mission budgétaire désignée dans le document"
+  - citation: "Conditionner les prestations sociales non contributives aux étrangers résidant régulièrement sur le territoire national depuis au moins cinq ans"
+    emplacement: "Programme par thématiques, « Immigration », « En finir avec l’angélisme »"
+    raison: "Pas de règle correspondante sur le site ; montant non précisé dans le programme"

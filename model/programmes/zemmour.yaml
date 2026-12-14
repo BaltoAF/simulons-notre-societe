@@ -1,0 +1,54 @@
+candidat:
+  nom: "Éric Zemmour"
+  nom_tri: "Zemmour"
+  parti: "Reconquête"
+  candidature: declaree
+  declaree_le: "2026-09-17"
+  source_candidature:
+    url: https://lcp.fr/actualites/presidentielle-2027-eric-zemmour-officialise-sa-candidature-441871
+    editeur: "LCP"
+programme:
+  statut: premieres_propositions
+  titre: "Nos priorités pour les Français"
+  url: https://www.ericzemmour.fr/priorites
+  consulte_le: "2026-12-14"
+  note: "Cinq priorités publiées sur le site du candidat. Le parti mène par ailleurs une consultation (leprogrammepourlafrance.fr) annoncée comme la base d'un futur programme."
+mesures:
+  - citation: "10 % de hausse de revenus pour tous les actifs avec la suppression de la CSG, 40 centimes de baisse de taxes sur les carburants, la fin des droits de succession et de l’impôt sur la fortune."
+    emplacement: "Nos priorités pour les Français, priorité n°4 « Dépenser moins pour taxer moins »"
+    regle: fiscalite.ifi.bareme.taux_tranche_1
+    valeur: 0
+    note: "« La fin de l’impôt sur la fortune » : taux de l'impôt sur la fortune immobilière ramené à 0 pour chaque tranche."
+  - citation: "10 % de hausse de revenus pour tous les actifs avec la suppression de la CSG, 40 centimes de baisse de taxes sur les carburants, la fin des droits de succession et de l’impôt sur la fortune."
+    emplacement: "Nos priorités pour les Français, priorité n°4 « Dépenser moins pour taxer moins »"
+    regle: fiscalite.ifi.bareme.taux_tranche_2
+    valeur: 0
+    note: "« La fin de l’impôt sur la fortune » : taux de l'impôt sur la fortune immobilière ramené à 0 pour chaque tranche."
+  - citation: "10 % de hausse de revenus pour tous les actifs avec la suppression de la CSG, 40 centimes de baisse de taxes sur les carburants, la fin des droits de succession et de l’impôt sur la fortune."
+    emplacement: "Nos priorités pour les Français, priorité n°4 « Dépenser moins pour taxer moins »"
+    regle: fiscalite.ifi.bareme.taux_tranche_3
+    valeur: 0
+    note: "« La fin de l’impôt sur la fortune » : taux de l'impôt sur la fortune immobilière ramené à 0 pour chaque tranche."
+  - citation: "10 % de hausse de revenus pour tous les actifs avec la suppression de la CSG, 40 centimes de baisse de taxes sur les carburants, la fin des droits de succession et de l’impôt sur la fortune."
+    emplacement: "Nos priorités pour les Français, priorité n°4 « Dépenser moins pour taxer moins »"
+    regle: fiscalite.ifi.bareme.taux_tranche_4
+    valeur: 0
+    note: "« La fin de l’impôt sur la fortune » : taux de l'impôt sur la fortune immobilière ramené à 0 pour chaque tranche."
+  - citation: "10 % de hausse de revenus pour tous les actifs avec la suppression de la CSG, 40 centimes de baisse de taxes sur les carburants, la fin des droits de succession et de l’impôt sur la fortune."
+    emplacement: "Nos priorités pour les Français, priorité n°4 « Dépenser moins pour taxer moins »"
+    regle: fiscalite.ifi.bareme.taux_tranche_5
+    valeur: 0
+    note: "« La fin de l’impôt sur la fortune » : taux de l'impôt sur la fortune immobilière ramené à 0 pour chaque tranche."
+non_chiffrees:
+  - citation: "10 % de hausse de revenus pour tous les actifs avec la suppression de la CSG, 40 centimes de baisse de taxes sur les carburants, la fin des droits de succession et de l’impôt sur la fortune."
+    emplacement: "Nos priorités pour les Français, priorité n°4 « Dépenser moins pour taxer moins »"
+    raison: "Suppression de la CSG : 0 % est hors des bornes du simulateur (minimum 2,4 %), et le document ne précise pas si la CSG sur les pensions et les revenus du capital est aussi supprimée"
+  - citation: "10 % de hausse de revenus pour tous les actifs avec la suppression de la CSG, 40 centimes de baisse de taxes sur les carburants, la fin des droits de succession et de l’impôt sur la fortune."
+    emplacement: "Nos priorités pour les Français, priorité n°4 « Dépenser moins pour taxer moins »"
+    raison: "Baisse de 40 centimes « de taxes » sur les carburants : la répartition entre accise, TVA et autres prélèvements n'est pas précisée dans le document"
+  - citation: "Réserver les aides sociales non-contributives, les allocations familiales et le logement social aux Français. Supprimer l’AME qui soigne les clandestins avec votre argent."
+    emplacement: "Nos priorités pour les Français, priorité n°2 « Préférence nationale : Français d’abord »"
+    raison: "Conditions d'accès sans règle correspondante ; montants non précisés"
+  - citation: "construction de 100 000 places de prison en 24 mois."
+    emplacement: "Nos priorités pour les Français, priorité n°3 « Fin du laxisme : retour à l’ordre »"
+    raison: "Montant non précisé"

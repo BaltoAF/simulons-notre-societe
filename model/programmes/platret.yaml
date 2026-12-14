@@ -1,0 +1,15 @@
+candidat:
+  nom: "Gilles Platret"
+  nom_tri: "Platret"
+  parti: "Divers droite"
+  candidature: declaree
+  declaree_le: "2026-10-08"
+  source_candidature:
+    url: https://www.lyoncapitale.fr/politique/gilles-platret-nouveau-candidat-a-lelection-presidentielle-de-2027
+    editeur: "Lyon Capitale"
+programme:
+  statut: aucun
+  consulte_le: "2026-12-14"
+  note: "Aucun site de campagne ni programme trouvé au 14 décembre 2026 (le site gillesplatret.fr présente ses publications historiques)."
+mesures: []
+non_chiffrees: []
