@@ -37,7 +37,10 @@ COMPOSANTES_INDIVIDU = [
     ("crds", ("crds_salaire", "crds_chomage", "crds_retraite"), "M"),
     ("cotisations_salariales", "cotisations_salariales", "M"),
     ("cotisations_employeur", "cotisations_employeur", "M"),
-    ("allegement_general", "allegement_general", "M"),
+    # réduction générale : en mode « anticipé », chaque mois régularise le cumul depuis janvier, si bien que le mois de
+    # référence (décembre en fin d'année) portait l'allègement de toute l'année (8 487 € pour un salarié au SMIC, contre
+    # 798 € de cotisations patronales). On prend la somme des douze mois, divisée par 12 (14/12/2026).
+    ("allegement_general", "allegement_general", "Y"),
     ("salaire_net", "salaire_net", "M"),
     ("chomage_net", "chomage_net", "M"),
     ("retraite_nette", "retraite_nette", "M"),
@@ -419,9 +422,12 @@ class Engine:
 
             def calc(var, period):
                 p = config.MOIS_REFERENCE if period == "M" else config.ANNEE_REFERENCE
+                # sur l'année, une variable mensuelle est sommée sur ses douze mois (calculate_add) ; une variable
+                # annuelle est lue telle quelle (calculate_add d'une seule période)
+                f = sim.calculate if period == "M" else sim.calculate_add
                 if isinstance(var, tuple):
-                    return sum(sim.calculate(v, p) for v in var)
-                return sim.calculate(var, p)
+                    return sum(f(v, p) for v in var)
+                return f(var, p)
 
             any_handicap = any(a.handicap for m in menages for a in m.adultes)
             any_ass = any(a.ass_precondition for m in menages for a in m.adultes)
