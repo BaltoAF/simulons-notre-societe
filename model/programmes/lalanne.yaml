@@ -8,8 +8,44 @@ candidat:
     url: https://www.lalibre.be/international/europe/2026/08/19/francis-lalanne-officiellement-candidat-a-la-presidentielle-2027-IYHINYS4IJG43AHUFIS2XZVX54/
     editeur: La Libre Belgique (reprenant un communiqué relayé par Le Parisien)
 programme:
-  statut: aucun
-  # Aucun site officiel du candidat ou du mouvement France libre publiant un programme n'a été trouvé.
+  statut: complet
+  # Site de campagne « Dieudo Lalanne 2027 », qui se présente comme le « Site officiel de la campagne présidentielle de
+  # Francis Lalanne » et vers lequel renvoie le site du mouvement France libre (france-libre.fr).
+  # Neuf rubriques de trois propositions chacune (27 puces, dont « Sortie de l'OTAN » répétée deux fois) ;
+  # le document n'indique pas lui-même de nombre de mesures.
+  titre: "Le Projet 2027 — « Nos propositions pour redresser la France » (site de campagne Dieudo Lalanne 2027)"
+  url: https://dieudolalanne2027.com/programme
   consulte_le: "2026-12-14"
 mesures: []
-non_chiffrees: []
+non_chiffrees_note: "Aucune mesure du projet ne donne de montant ou de taux : celles qui touchent des postes que le site simule sont citées ci-dessous."
+non_chiffrees:
+  - citation: "Baisse radicale des impôts et surtout des taxes sur les carburants."
+    emplacement: "Rubrique 5 « Stop Impôts ! »"
+    raison: "Montant non précisé"
+  - citation: "Soutien aux TPE/PME et artisans : Baisse drastique des charges et fin de la concurrence déloyale des multinationales."
+    emplacement: "Rubrique 5 « Stop Impôts ! »"
+    raison: "Montant non précisé"
+  - citation: "Mise en place de la gratuité des transports publics."
+    emplacement: "Rubrique 5 « Stop Impôts ! »"
+    raison: "Pas de règle correspondante sur le site"
+  - citation: "Frexit organisé : Sortie de l'Union Européenne pour retrouver la maîtrise de nos lois et de nos frontières."
+    emplacement: "Rubrique 1 « Souveraineté ! »"
+    raison: "Effet sur le prélèvement au profit de l’UE non chiffré (sortie « organisée », calendrier non précisé)"
+  - citation: "Retraitdes troupes françaises intervenant à l’étranger sur des territoires en guerre."
+    emplacement: "Rubrique 2 « Paix ! »"
+    raison: "Montant non précisé"
+  - citation: "Fin des subventions allouées à des pays en guerre pour soutenir un pays contre un autre."
+    emplacement: "Rubrique 2 « Paix ! »"
+    raison: "Montant non précisé"
+  - citation: "Nationalisation des entreprises à vocation sociale et assurant un profit à l’État."
+    emplacement: "Rubrique 6 « Stop au business d’État ! »"
+    raison: "Montant non précisé"
+  - citation: "Restauration du Service public et récupération du Patrimoine National cédé à des entreprises privées."
+    emplacement: "Rubrique 6 « Stop au business d’État ! »"
+    raison: "Montant non précisé"
+  - citation: "Chasse au gaspillage : alignement du salaire de tous les élus sur le salaire moyen des Français, et réduction du salaire annuel des hauts fonctionnaires."
+    emplacement: "Rubrique 6 « Stop au business d’État ! »"
+    raison: "Montant non précisé"
+  - citation: "Renforcement de la sécurité par une augmentation des effectifs dédiés à la lutte contre la pédocriminalité et les trafics en tous genres."
+    emplacement: "Rubrique 7 « Sécurité ! »"
+    raison: "Montant non précisé"

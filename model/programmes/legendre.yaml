@@ -1,0 +1,41 @@
+candidat:
+  nom: "Jean-François Legendre"
+  nom_tri: "Legendre"
+  parti: "À nous maintenant"
+  candidature: "declaree"
+  # Date de déclaration non précisée par les sources consultées (Ouest-France le citait déjà comme candidat début août 2026).
+  declaree_le: null
+  source_candidature:
+    url: "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html"
+    editeur: "franceinfo (trombinoscope des candidats déclarés, mis à jour le 03/12/2026)"
+programme:
+  statut: "premieres_propositions"
+  # Manifeste fondateur du mouvement, lié depuis https://www.anousmaintenant.fr/ (« Télécharger le manifeste »).
+  # Le texte indique lui-même : « Beaucoup d'autres sujets ne sont pas traités ici. »
+  titre: "« 64 % – vers une alternative citoyenne en France », manifeste fondateur du mouvement « À nous maintenant »"
+  url: "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing"
+  consulte_le: "2026-12-14"
+mesures: []
+non_chiffrees_note: "Le manifeste prévoit que les efforts budgétaires soient « proposés par une Assemblée citoyenne élue hors des partis » puis « soumises à référendum » : il annonce des orientations de dépenses et de recettes sans montant ni taux (citées ci-dessous)."
+non_chiffrees:
+  - citation: "Donc moins de remboursements pour les actes médicaux et les médicaments, moins de prestations chômage, moins de prestations sociales, moins de niches fiscales, moins d'aides diverses aux entreprises…"
+    emplacement: "Manifeste, « Les grands principes », « Construire solide en brisant la dette » (p. 12 du sommaire)"
+    raison: "Montant non précisé"
+  - citation: "L'augmentation des impôts concernera uniquement les hauts revenus et il sera procédé à une forte réduction des possibilités d'optimisation fiscale et d'évasion vers les paradis fiscaux."
+    emplacement: "Manifeste, « Les grands principes », « Construire solide en brisant la dette » (p. 12 du sommaire)"
+    raison: "Barème et montant non précisés"
+  - citation: "Si nous acceptions de réduire nos prestations de ce même pourcentage, nous serions toujours parmi les mieux couverts au monde."
+    emplacement: "Manifeste, « Les grands principes », « Construire solide en brisant la dette » (p. 12 du sommaire)"
+    raison: "Hypothèse (« si nous acceptions ») portant sur l'ensemble des dépenses de Sécurité sociale (déficit de 10 % cité juste avant), non rattachable à une règle précise"
+  - citation: "Nous proposerons qu’il n’y ait pas d'impôts et seulement des charges sociales symboliques pendant les trois premières années d'existence."
+    emplacement: "Manifeste, « Une autre vision des grands sujets de société », « L’économie », « L'entreprenariat » (p. 18 du sommaire)"
+    raison: "Pas de règle correspondante sur le site"
+  - citation: "La seule activité capable de procurer des montants suffisants est la finance internationale. Il faut donc la taxer et limiter les fabuleux montants qui disparaissent dans les paradis fiscaux."
+    emplacement: "Manifeste, « Une autre vision des grands sujets de société », « Le travail » (p. 29 du sommaire)"
+    raison: "Pas de règle correspondante sur le site ; montant non précisé"
+  - citation: "De nouvelles unités du RAID et du GIGN seront créées. Nous ouvrirons des commissariats dans les villes ou villages qui en auront besoin."
+    emplacement: "Manifeste, « Une autre vision des grands sujets de société », « La sécurité » (p. 30 du sommaire)"
+    raison: "Montant non précisé"
+  - citation: "Renforcer la sécurité passe par une Justice qui aura plus de moyens et par des procédures simplifiées qui faciliteront la mise hors d'état de nuire des délinquants."
+    emplacement: "Manifeste, « Une autre vision des grands sujets de société », « La sécurité » (p. 30 du sommaire)"
+    raison: "Montant non précisé"

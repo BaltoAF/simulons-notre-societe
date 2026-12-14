@@ -1,0 +1,21 @@
+candidat:
+  nom: "Manolo Mlekuz"
+  nom_tri: "Mlekuz"
+  parti: "Trajectoire"
+  candidature: "declaree"
+  # Date précise de l'annonce non trouvée (la presse le présente comme candidat depuis le printemps 2026).
+  declaree_le: null
+  source_candidature:
+    url: "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html"
+    editeur: "franceinfo (trombinoscope des candidats déclarés, mis à jour le 3 décembre 2026)"
+programme:
+  statut: "complet"
+  titre: "Programme de Trajectoire ; programme détaillé : livre blanc « Nouvelle démocratie. Chemin pour changer les règles du jeu politique dès 2027 » (Démocratie Ouverte, PDF de 22 pages publié par Trajectoire)"
+  url: "https://trajectoire2027.fr/programme"
+  consulte_le: "2026-12-14"
+mesures: []
+non_chiffrees_note: "Le programme porte uniquement sur un processus constituant (référendum, assemblée constituante tirée au sort, référendum d’adoption). Aucune de ses mesures ne touche une règle que le site sait simuler ; sa seule dépense mentionnée est citée ci-dessous."
+non_chiffrees:
+  - citation: "L’assemblée constituante est dotée d’un budget conséquent (plusieurs millions d’euros d’argent public) dont le montant est précisé et “sécurisé” par la loi pré-constituante adoptée par référendum."
+    emplacement: "Programme détaillé (PDF https://trajectoire2027.fr/docs/programme-detaille-trajectoire.pdf), p. 19, « Budget »"
+    raison: "Montant non précisé ; pas de règle correspondante sur le site"

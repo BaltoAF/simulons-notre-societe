@@ -35,7 +35,7 @@ function ListeProgrammes() {
       <p className="lead ink2" style={{ maxWidth: 820 }}>Les personnes qui se sont déclarées candidates, l'état de leur programme officiel, et les effets
         des mesures que le site sait chiffrer. Chaque mesure est citée mot pour mot, avec le lien vers le document officiel.</p>
       <div className="notice small" style={{ marginBottom: 16 }}><Landmark size={16} style={{ flexShrink: 0 }} /><div>
-        Liste au {l.date ? date(l.date) : '—'}, d'après {(l.sources ?? []).map((s, i) => <span key={s.url}>{i ? ' et ' : ''}<a href={s.url} target="_blank" rel="noreferrer">{s.editeur}</a></span>)}.
+        Liste au {l.date ? date(l.date) : '—'}, d'après {(l.sources ?? []).map((s, i, t) => <span key={s.url}>{i ? (i === t.length - 1 ? ' et ' : ', ') : ''}<a href={s.url} target="_blank" rel="noreferrer">{s.editeur}</a></span>)}.
         Elle n'est pas officielle : le Conseil constitutionnel publiera la liste des candidats après les parrainages
         {l.date_limite_parrainages ? ` (au plus tard le ${date(l.date_limite_parrainages)})` : ''}. Ordre alphabétique du nom de famille. Le site ne soutient aucun candidat.
       </div></div>

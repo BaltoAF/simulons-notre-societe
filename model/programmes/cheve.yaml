@@ -1,0 +1,27 @@
+candidat:
+  nom: "Joël Chevé"
+  nom_tri: "Chevé"
+  parti: "La France adulte"
+  candidature: "declaree"
+  # Date précise de l'annonce non trouvée dans une source vérifiable (le site de campagne ne la donne pas).
+  declaree_le: null
+  source_candidature:
+    url: "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html"
+    editeur: "franceinfo (trombinoscope des candidats déclarés, mis à jour le 3 décembre 2026)"
+programme:
+  statut: "complet"
+  titre: "Le programme (« Pourquoi ce programme ? », « Mes engagements », « Mes obligations »), site de campagne de Joël Chevé"
+  url: "https://joelcheve.fr/programme/"
+  consulte_le: "2026-12-14"
+mesures: []
+non_chiffrees_note: "Le programme porte sur un dispositif unique, la « Remontée Citoyenne ». Ses coûts sont chiffrés par le programme, mais ne correspondent à aucune règle que le site sait simuler (cités ci-dessous)."
+non_chiffrees:
+  - citation: "Une expérimentation couvrirait environ 10 % de la population (deux régions hexagonales contrastées et un territoire ultramarin) en s’appuyant sur 8 à 10 mille agents formés, pour un budget de l’ordre de 110 à 185 M€."
+    emplacement: "Partie 02 « Mes engagements », « Cinq ans, cinq étapes », étape 2028"
+    raison: "Pas de règle correspondante sur le site (dépense nouvelle, donnée sous forme de fourchette)"
+  - citation: "Son coût de fonctionnement en régime de croisière est estimé entre 250 et 440 M€ par an (soit à peine 4 à 6 euros par habitant et par an), car elle s’appuie essentiellement sur l’accompagnement et la reconversion progressive d’effectifs existants, sans alourdir l’administration."
+    emplacement: "Partie 02 « Mes engagements », « Cinq ans, cinq étapes », étape 2031"
+    raison: "Pas de règle correspondante sur le site (dépense nouvelle, donnée sous forme de fourchette)"
+  - citation: "Toutefois, conformément aux travaux de l’OCDE, du Conseil d’État et de la Cour des comptes, l’instauration d’un canal structuré de Remontée Citoyenne ne doit pas être analysée comme un simple coût, mais comme un investissement susceptible de compenser partiellement, voire totalement, son coût de fonctionnement et de déploiement initial (0,62 à 1,24 Md€)."
+    emplacement: "Partie 02 « Mes engagements », « Cinq ans, cinq étapes », étape 2031"
+    raison: "Pas de règle correspondante sur le site (coût de déploiement donné sous forme de fourchette)"

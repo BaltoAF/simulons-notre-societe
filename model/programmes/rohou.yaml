@@ -1,0 +1,28 @@
+candidat:
+  nom: "Erwan Rohou"
+  nom_tri: "Rohou"
+  parti: "Mouvement écologiste indépendant"
+  candidature: "declaree"
+  # Désigné candidat par le Conseil national du MEI réuni à Rodez les 28 et 29 août 2026 (annonce publiée le 02/09/2026) ;
+  # campagne lancée à Strasbourg le 11/09/2026 (RCF Alsace).
+  declaree_le: "2026-08-29"
+  source_candidature:
+    url: "https://infodujour.fr/politique/elections/presidentielles/86679-le-mouvement-ecologiste-independant-a-designe-son-candidat-a-la-presidentielle"
+    editeur: "Infodujour"
+programme:
+  statut: "complet"
+  # Le site précise : « De nouvelles propositions seront publiées au fil de la campagne. »
+  titre: "Le projet politique du MEI pour 2027 (10 grands chapitres)"
+  url: "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/"
+  publie_le: "2026-10-22"
+  consulte_le: "2026-12-14"
+  nombre_mesures: 39
+mesures: []
+non_chiffrees_note: "Le projet ne donne aucun montant ni taux pour les règles que le site sait simuler. Les orientations de dépense ci-dessous sont citées sans être chiffrées."
+non_chiffrees:
+  - citation: "Une part importante des consommations françaises provient du chauffage des bâtiments. La rénovation du parc immobilier doit devenir un chantier national, avec une attention particulière portée aux bâtiments les moins performants."
+    emplacement: "Chapitre 02 « Énergie et climat », « Nos priorités », « Accélérer la rénovation énergétique »"
+    raison: "Montant non précisé"
+  - citation: "Les investissements doivent permettre d’entretenir le réseau existant, de renforcer les TER et, lorsque cela est pertinent, de rouvrir certaines dessertes ferroviaires."
+    emplacement: "Chapitre 04 « Mobilités et transports », « Nos priorités », « Donner la priorité au ferroviaire du quotidien »"
+    raison: "Montant non précisé"

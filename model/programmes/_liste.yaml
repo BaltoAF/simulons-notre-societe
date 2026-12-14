@@ -9,12 +9,17 @@ sources:
   - titre: "Présidentielle 2027 : la liste des candidats déjà en lice et des prétendants"
     editeur: LCP
     url: https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-deja-en-lice-et-des-pretendants-436373
+  - titre: "Présidentielle 2027 : qui sont les candidats déjà déclarés ?"
+    editeur: franceinfo
+    url: https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html
+    mis_a_jour_le: "2026-12-03"
+# Règle : une personne figure ici dès que l'une de ces sources la donne comme officiellement déclarée.
 premier_tour: "2027-04-18"
 date_limite_parrainages: "2027-03-12"
 # Xavier Bertrand n'y figure pas : il a annoncé le 07/12/2026 qu'il se déclarerait en janvier (son « Je le serai »
 # du 27/08 n'était pas une déclaration officielle, selon son entourage). À ajouter le jour de sa déclaration.
 # Personnes déclarées à cette date (identifiant = nom du fichier de leur fiche). Toutes doivent avoir une fiche :
 # le test test_chaque_declare_a_sa_fiche refuse une liste incomplète (aucun candidat ne doit manquer).
-candidats: [arthaud, asselineau, attal, batho, becht, branco, cazeneuve, dupont-aignan, egger, glucksmann,
-            kazib, labib, lalanne, le-pen, lisnard, markovic, mathieu, melenchon, mikolajczak, philippe, philippot,
-            platret, polony, retailleau, riner, roussel, villepin, zemmour]
+candidats: [arthaud, asselineau, attal, batho, becht, billetdoux, branco, cazeneuve, collovati, dupont-aignan, egger,
+            glucksmann, kazib, labib, lalanne, lassalle, le-pen, legendre, lisnard, markovic, mathieu, melenchon,
+            mikolajczak, philippe, philippot, platret, polony, retailleau, riner, rohou, roussel, villepin, zemmour]

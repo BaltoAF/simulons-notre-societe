@@ -1,0 +1,50 @@
+candidat:
+  nom: "Sylvain Pierre Durif"
+  nom_tri: "Durif"
+  parti: "Elvita"
+  candidature: "declaree"
+  # Annonce par vidéo « fin août 2026 » selon franceinfo ; date précise non trouvée.
+  declaree_le: null
+  source_candidature:
+    url: "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html"
+    editeur: "franceinfo (trombinoscope des candidats déclarés, mis à jour le 3 décembre 2026)"
+programme:
+  statut: "complet"
+  titre: "Programme 2027 (page « Programme 2027 » du site officiel, dont « Les 18 axes » ; document PDF « Programme présidentiel 2027 », programme « Zéro défaut »)"
+  url: "https://sylvaindurif.com/programme"
+  consulte_le: "2026-12-14"
+mesures:
+  - citation: "Suppression de certaines taxes comme la TVA et la CSG."
+    emplacement: "Page « Programme 2027 », « Les 18 axes », axe 17 « Défiscalisation »"
+    regle: fiscalite.tva.taux_normal
+    valeur: 0
+    note: "Suppression de la TVA : taux normal ramené à 0 %. Le document PDF du programme (p. 8) écrit de son côté « Zéro Impôt Fiscalité supprimée »."
+  - citation: "Suppression de certaines taxes comme la TVA et la CSG."
+    emplacement: "Page « Programme 2027 », « Les 18 axes », axe 17 « Défiscalisation »"
+    regle: fiscalite.tva.taux_intermediaire
+    valeur: 0
+    note: "Suppression de la TVA : taux intermédiaire ramené à 0 %."
+  - citation: "Suppression de certaines taxes comme la TVA et la CSG."
+    emplacement: "Page « Programme 2027 », « Les 18 axes », axe 17 « Défiscalisation »"
+    regle: fiscalite.tva.taux_reduit
+    valeur: 0
+    note: "Suppression de la TVA : taux réduit ramené à 0 %."
+  - citation: "Suppression de certaines taxes comme la TVA et la CSG."
+    emplacement: "Page « Programme 2027 », « Les 18 axes », axe 17 « Défiscalisation »"
+    regle: fiscalite.tva.taux_particulier
+    valeur: 0
+    note: "Suppression de la TVA : taux particulier ramené à 0 %."
+non_chiffrees_note: "Le programme ne dit pas comment il compense la suppression de la TVA. Les autres mesures de recettes ou de dépenses qu’il annonce ne sont pas chiffrables par le site (citées ci-dessous)."
+non_chiffrees:
+  - citation: "Suppression de certaines taxes comme la TVA et la CSG."
+    emplacement: "Page « Programme 2027 », « Les 18 axes », axe 17 « Défiscalisation »"
+    raison: "Pour la CSG : le site ne sait pas simuler une CSG supprimée (taux minimal de 2,4 % sur les revenus d’activité et les pensions) ; « certaines taxes » n’est pas une liste complète (la TVA est chiffrée ci-dessus)"
+  - citation: "Zéro Impôt Fiscalité supprimée"
+    emplacement: "Document PDF « Programme présidentiel 2027 », p. 8, « Programme Zéro défaut, partie 1 »"
+    raison: "Périmètre et calendrier non précisés : traduction non univoque en taux"
+  - citation: "Zéro Géno(cide) Désarmement total"
+    emplacement: "Document PDF « Programme présidentiel 2027 », p. 8, « Programme Zéro défaut, partie 1 »"
+    raison: "Montant et calendrier non précisés (la page « Programme 2027 » parle d’un « démantèlement de l’appareil militaire mondial »)"
+  - citation: "Sortir de l’Union européenne et de l’OTAN"
+    emplacement: "Page « Programme 2027 », « Les mesures », rubrique « International » (intitulé de la mesure)"
+    raison: "Sortie de l’Union européenne : effet sur le prélèvement au profit de l’UE non chiffré (calendrier non précisé)"

@@ -1,0 +1,18 @@
+candidat:
+  nom: "Augustin Billetdoux"
+  nom_tri: "Billetdoux"
+  parti: "Sans étiquette"
+  candidature: "declaree"
+  # Vidéo de déclaration publiée sur LinkedIn le 25/09/2025 (« Je suis candidat à l'élection présidentielle »),
+  # reprise sur son site https://billetdoux2027.fr/ (« La déclaration »).
+  declaree_le: "2025-09-25"
+  source_candidature:
+    url: "https://www.linkedin.com/feed/update/urn:li:ugcPost:7376899440596647936/"
+    editeur: "Augustin Billetdoux (publication LinkedIn, reprise sur billetdoux2027.fr)"
+programme:
+  statut: "aucun"
+  # Le site de campagne billetdoux2027.fr ne présente que la vidéo de déclaration, des témoignages de soutien et une
+  # inscription à la lettre d'information : aucun programme ni liste de propositions écrites au 14/12/2026.
+  consulte_le: "2026-12-14"
+mesures: []
+non_chiffrees: []

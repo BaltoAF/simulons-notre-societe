@@ -1,0 +1,19 @@
+candidat:
+  nom: "Jean Lassalle"
+  nom_tri: "Lassalle"
+  parti: "Résistons"
+  candidature: "declaree"
+  # Pas de date d'annonce précise trouvée. Cagnotte lancée le 10/07/2026 pour « pouvoir être de nouveau candidat »
+  # (décision annoncée pour l'automne) ; listé parmi les candidats déclarés par franceinfo au 03/12/2026 ;
+  # ICI Béarn Bigorre, 14/12/2026 : « Jean Lassalle est candidat à l'élection présidentielle de 2027 ».
+  declaree_le: null
+  source_candidature:
+    url: "https://www.ici.fr/emissions/l-invite-de-la-redaction-de-ici-bearn-bigorre/presidentielle-2027-ca-me-manquait-jean-lassalle-repart-en-campagne-mais-doit-reunir-suffisamment-d-argent-8570491"
+    editeur: "ICI Béarn Bigorre (14/12/2026)"
+programme:
+  statut: "aucun"
+  # Aucun programme pour 2027 trouvé ; le site jeanlassalle.fr refuse l'accès aux robots (protection Cloudflare)
+  # et n'a pas pu être consulté.
+  consulte_le: "2026-12-14"
+mesures: []
+non_chiffrees: []
