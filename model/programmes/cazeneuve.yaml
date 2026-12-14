@@ -1,0 +1,33 @@
+candidat:
+  nom: "Bernard Cazeneuve"
+  nom_tri: "Cazeneuve"
+  parti: "La Convention"
+  candidature: "declaree"
+  declaree_le: "2026-04-28"
+  source_candidature:
+    url: https://www.europe1.fr/politique/presidentielle-2027-bernard-cazeneuve-annonce-sa-candidature-le-barrage-a-jean-luc-melenchon-se-precise-929339
+    editeur: "Europe 1"
+programme:
+  statut: premieres_propositions
+  titre: "Tenir la promesse de la France — lettre aux Françaises et aux Français"
+  url: https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599
+  publie_le: "2026-07-15"
+  consulte_le: "2026-12-14"
+mesures: []
+non_chiffrees_note: "La lettre (86 pages, datée du 15 juillet 2026) se termine par 30 propositions. Aucune ne se traduit sans interprétation en une valeur d’une règle simulée ; celles ci-dessous touchent des postes que le site simule."
+non_chiffrees:
+  - citation: "Toute exonération de cotisation décidée par l’État serait compensée à l’euro près à la Sécurité sociale, et indexée sur les salaires pour que le temps ne l’érode pas, qu’elle porte sur la part salariale ou patronale, sur les heures supplémentaires comme sur les primes, et à titre rétroactif, pour réparer les pertes accumulées depuis 2019."
+    emplacement: "Partie II « Protéger les vies », section « La règle d’or sociale », p. 27"
+    raison: "Transfert entre l’État et la Sécurité sociale, montant non précisé"
+  - citation: "Fiscalité et finances publiques : fiscalité atteignant réellement les très grandes fortunes, les plus hauts revenus du capital et les rentes ; rééquilibrage de la taxation entre travail et capital ; simplification de l’impôt : moins de dérogations, moins de niches ; baisse des impôts de production financée par une réduction des aides fiscales, au bénéfice de toute la chaîne productive (ETI, PME, TPE) ; vérité budgétaire et maîtrise de la dette ;"
+    emplacement: "Partie VIII « Les propositions de Bernard Cazeneuve », proposition 18, p. 81"
+    raison: "Instruments, taux et montants non précisés"
+  - citation: "Le deuxième donnera à chaque étudiant boursier, au cours de ses deux premières années, là où l’on décroche le plus, une aide supplémentaire d’au moins deux mille euros."
+    emplacement: "Partie IV « Les souverainetés », section « Transmettre », p. 48"
+    raison: "Pas de règle correspondante sur le site (bourses étudiantes) ; périodicité non précisée"
+  - citation: "Quant au troisième, il ouvrira aux jeunes de dix-huit à vingt-quatre ans, sans diplôme ni emploi, une avance jeunesse de trois mille euros, sous conditions de ressources, que les collectivités territoriales pourront compléter."
+    emplacement: "Partie IV « Les souverainetés », section « Transmettre », p. 48"
+    raison: "Pas de règle correspondante sur le site (avance jeunesse)"
+  - citation: "Plutôt que de reculer encore l’âge légal au prix d’un débat sans issue, il faut reprendre, sur des bases nouvelles et négociées, la trajectoire d’allongement engagée en 2014."
+    emplacement: "Partie II « Protéger les vies », section « Sauver le modèle social », p. 24"
+    raison: "Pas de nouvelle valeur d’âge légal ; allongement de la durée de cotisation non chiffré"
