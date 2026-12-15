@@ -13,6 +13,10 @@ Chaque piste dit d'où elle vient. Les pistes « à soumettre » relèvent du re
   laissés non chiffrés par prudence, à revoir si le programme se précise : SMIC « net » obtenu par baisse de cotisations
   (Glucksmann, Dupont-Aignan), contribution à l'UE (solde net ≠ prélèvement brut), durées d'indemnisation en mois.
 
+- **Visite du 15/12/2026 (mardi, « Mes droits »)** : faite par lecture du code. Fait : « ménage » expliqué au toucher sur la
+  tuile « Pouvoir d'achat » (icône), « avis d'échéance » au lexique et relié, « C2S » et « chèque énergie » expliqués au toucher
+  dans « Avez-vous pensé à… ? ». Reste : visite en navigateur à 390 px de « Mes droits » (résultat, « Pourquoi ce montant ? »).
+
 - **Visite du 14/12/2026 (lundi)** : faite par lecture du code. Fait : « élasticité » et « PLFSS » au lexique, « ménage » expliqué au survol des tuiles. Reste : l'explication de « ménage » n'existe qu'au survol (pas au toucher sur téléphone) ; visite en navigateur de l'accueil à 390 px.
 
 - **Visite du 13/12/2026 (dimanche)** : faite par lecture du code. Fait : quatre mots au lexique, note sur le « périmètre » des chiffrages (Fiabilité), point d'entrée du registre des sources. Idées restantes : « élasticité » et « PLFSS » au lexique ; vérifier en navigateur sur téléphone la longueur du lexique (une barre de lettres ?).
