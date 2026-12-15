@@ -60,3 +60,12 @@ non_chiffrees:
   - citation: "Je garantirai le cumul d’un salaire pour le travail et d’une allocation pour le handicap."
     emplacement: "Livre 05 « Handicap », 10 promesses présidentielles, n° 3 (PDF, p. 2)"
     raison: "Pas de règle correspondante sur le site (cumul de l’AAH avec un salaire) ; montant du complément non précisé"
+
+# Photo : celle que retient l'article Wikipédia de la personne, sous licence libre (recadrée), voir LISEZMOI.md.
+photo:
+  fichier: candidats/polony.jpg
+  auteur: "Georges Biard"
+  licence: "CC BY-SA 3.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Natacha_Polony_Cannes_2015.jpg"
+  consulte_le: "2026-12-15"

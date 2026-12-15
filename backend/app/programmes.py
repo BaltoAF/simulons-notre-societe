@@ -93,7 +93,7 @@ def detail(store, d: dict) -> dict:
             erreurs.append(f"mesure {i + 1} : {e}")
     c, p = d.get("candidat") or {}, d.get("programme") or {}
     return {"id": d["id"], "fichier": d["fichier"], "candidat": c, "programme": {**p, "statut_libelle": STATUTS.get(p.get("statut"), "")},
-            "mesures": mesures, "non_chiffrees": d.get("non_chiffrees") or [], "non_chiffrees_note": d.get("non_chiffrees_note"),
+            "photo": d.get("photo"), "mesures": mesures, "non_chiffrees": d.get("non_chiffrees") or [], "non_chiffrees_note": d.get("non_chiffrees_note"),
             "overrides": overrides, "erreurs": erreurs}
 
 
@@ -106,6 +106,6 @@ def liste(store) -> list[dict]:
     out = []
     for d in charger():
         x = detail(store, d)
-        out.append({"id": x["id"], "candidat": x["candidat"], "programme": x["programme"],
+        out.append({"id": x["id"], "candidat": x["candidat"], "programme": x["programme"], "photo": x["photo"],
                     "nb_mesures_chiffrees": len(x["mesures"]), "nb_non_chiffrees": len(x["non_chiffrees"])})
     return out

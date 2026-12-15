@@ -75,3 +75,12 @@ non_chiffrees:
   - citation: "Pour cela, nos 170 000 clubs et 17 millions de licenciés recevront, via les Régions, une dotation de 200 millions d’euros par an, conditionnée au respect de la laïcité dans le sport, et une dotation de 500 millions par an sur 5 ans rénovera des équipements dont quatre sur dix ont plus de 40 ans."
     emplacement: "Livre « Le Projet France », partie 9 « Un nouveau modèle de rayonnement » (PDF de la partie 9, p. 6)"
     raison: "Dotations versées « via les Régions » : le texte ne précise pas si elles passent par la mission « Sport, jeunesse et vie associative »"
+
+# Photo : celle que retient l'article Wikipédia de la personne, sous licence libre (recadrée), voir LISEZMOI.md.
+photo:
+  fichier: candidats/becht.jpg
+  auteur: "Palácio do Planalto from Brasilia, Brasil"
+  licence: "CC BY 2.0"
+  licence_url: "https://creativecommons.org/licenses/by/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Olivier_Becht_2023_(cropped).jpg"
+  consulte_le: "2026-12-15"

@@ -49,3 +49,12 @@ non_chiffrees:
   - citation: "Renforcement de la sécurité par une augmentation des effectifs dédiés à la lutte contre la pédocriminalité et les trafics en tous genres."
     emplacement: "Rubrique 7 « Sécurité ! »"
     raison: "Montant non précisé"
+
+# Photo : celle que retient l'article Wikipédia de la personne, sous licence libre (recadrée), voir LISEZMOI.md.
+photo:
+  fichier: candidats/lalanne.jpg
+  auteur: "Thomas Bresson"
+  licence: "CC BY 4.0"
+  licence_url: "https://creativecommons.org/licenses/by/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Lalanne_2021_(cropped).jpg"
+  consulte_le: "2026-12-15"

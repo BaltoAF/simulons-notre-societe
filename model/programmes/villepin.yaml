@@ -116,3 +116,12 @@ non_chiffrees:
   - citation: "Défendre les petites salles du spectacle vivant par un mécanisme de solidarité professionnelle permettant de financer la diffusion des œuvres à travers une taxe sur les billets d’entrée dans les grandes salles, incluant les festivals à but lucratif, finançant les projets dans les petites salles."
     emplacement: "Partie 4, chapitre 24, proposition 248"
     raison: "Pas de règle correspondante sur le site ; taux non précisé"
+
+# Photo : celle que retient l'article Wikipédia de la personne, sous licence libre (recadrée), voir LISEZMOI.md.
+photo:
+  fichier: candidats/villepin.jpg
+  auteur: "Georges Seguin (Okki)"
+  licence: "CC BY-SA 3.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_2_cropped.jpg"
+  consulte_le: "2026-12-15"

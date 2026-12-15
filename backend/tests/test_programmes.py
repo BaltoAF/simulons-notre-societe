@@ -67,3 +67,19 @@ def test_chaque_declare_a_sa_fiche():
     assert attendus, "liste des déclarés vide"
     assert not attendus - presents, f"fiches manquantes : {sorted(attendus - presents)}"
     assert not presents - attendus, f"fiches hors de la liste : {sorted(presents - attendus)}"
+
+
+def test_photos_libres_et_creditees():
+    """Une photo n'est affichée qu'avec son auteur, sa licence et sa source ; le fichier existe, au même format pour tous."""
+    from pathlib import Path
+    public = Path(__file__).resolve().parents[2] / "frontend" / "public"
+    for d in programmes.charger():
+        ph = d.get("photo")
+        if not ph:
+            continue
+        ou = d["fichier"]
+        assert ph.get("fichier") == f"candidats/{d['id']}.jpg", ou
+        assert (public / ph["fichier"]).is_file(), ou
+        assert ph.get("auteur") and ph.get("licence"), ou
+        assert ph.get("source", "").startswith("https://commons.wikimedia.org/"), ou
+        assert DATE.match(str(ph.get("consulte_le", ""))), ou

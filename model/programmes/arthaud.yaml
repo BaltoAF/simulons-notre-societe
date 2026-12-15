@@ -22,3 +22,12 @@ non_chiffrees:
   - citation: "Nous devons imposer une augmentation massive des salaires, des allocations et des pensions et leur indexation sur la hausse des prix : quand les prix montent, notre salaire doit suivre !"
     emplacement: "Brochure de campagne du 26 juin 2026, p. 8 (p. 11 du PDF)"
     raison: "Montant non précisé"
+
+# Photo : celle que retient l'article Wikipédia de la personne, sous licence libre (recadrée), voir LISEZMOI.md.
+photo:
+  fichier: candidats/arthaud.jpg
+  auteur: "Kokluts"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Nathalie_Arthaud_(LO)_19-05-2024.jpg"
+  consulte_le: "2026-12-15"

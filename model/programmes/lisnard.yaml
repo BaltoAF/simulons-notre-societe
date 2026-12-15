@@ -52,3 +52,12 @@ non_chiffrees:
   - citation: "Conditionner les prestations sociales non contributives aux étrangers résidant régulièrement sur le territoire national depuis au moins cinq ans"
     emplacement: "Programme par thématiques, « Immigration », « En finir avec l’angélisme »"
     raison: "Pas de règle correspondante sur le site ; montant non précisé dans le programme"
+
+# Photo : celle que retient l'article Wikipédia de la personne, sous licence libre (recadrée), voir LISEZMOI.md.
+photo:
+  fichier: candidats/lisnard.jpg
+  auteur: "Grégor Sauvagère"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:David_Lisnard_en_2026.jpg"
+  consulte_le: "2026-12-15"

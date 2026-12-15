@@ -79,3 +79,12 @@ non_chiffrees:
   - citation: "Élue Présidente de la République, je renforcerai les moyens des SDIS de 400 millions d’euros la première année, auxquels s’ajouteront 200 millions d’euros chaque année pour atteindre jusqu’à 1,2 milliard en 2031."
     emplacement: "Lettre ouverte « Aux sapeurs-pompiers de France » (décembre 2026), engagement 1"
     raison: "Financement des SDIS (départements, TSCA) : pas de règle correspondante sur le site"
+
+# Photo : celle que retient l'article Wikipédia de la personne, sous licence libre (recadrée), voir LISEZMOI.md.
+photo:
+  fichier: candidats/le-pen.jpg
+  auteur: "Vox España"
+  licence: "CC0 (domaine public)"
+  licence_url: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  source: "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_2025_(cropped).jpg"
+  consulte_le: "2026-12-15"

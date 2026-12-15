@@ -52,3 +52,12 @@ non_chiffrees:
   - citation: "construction de 100 000 places de prison en 24 mois."
     emplacement: "Nos priorités pour les Français, priorité n°3 « Fin du laxisme : retour à l’ordre »"
     raison: "Montant non précisé"
+
+# Photo : celle que retient l'article Wikipédia de la personne, sous licence libre (recadrée), voir LISEZMOI.md.
+photo:
+  fichier: candidats/zemmour.jpg
+  auteur: "Anh De France"
+  licence: "CC0 (domaine public)"
+  licence_url: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  source: "https://commons.wikimedia.org/wiki/File:Portrait_d%27%C3%89ric_Zemmour,_avril_2022.jpg"
+  consulte_le: "2026-12-15"

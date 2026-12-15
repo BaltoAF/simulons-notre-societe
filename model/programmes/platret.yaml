@@ -13,3 +13,12 @@ programme:
   note: "Aucun site de campagne ni programme trouvé au 14 décembre 2026 (le site gillesplatret.fr présente ses publications historiques)."
 mesures: []
 non_chiffrees: []
+
+# Photo : celle que retient l'article Wikipédia de la personne, sous licence libre (recadrée), voir LISEZMOI.md.
+photo:
+  fichier: candidats/platret.jpg
+  auteur: "Jérémy Viger"
+  licence: "CC0 (domaine public)"
+  licence_url: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  source: "https://commons.wikimedia.org/wiki/File:GPlatret.jpg"
+  consulte_le: "2026-12-15"

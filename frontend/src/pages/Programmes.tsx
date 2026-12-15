@@ -12,10 +12,27 @@ import { LegendeTableau, TableauDeBord } from '../components/TableauDeBord'
 
 type Candidat = { nom: string; nom_tri?: string; parti: string; candidature: string; declaree_le?: string; source_candidature?: { url: string; editeur?: string } }
 type Programme = { statut: 'complet' | 'premieres_propositions' | 'aucun'; statut_libelle: string; titre?: string; url?: string; publie_le?: string; consulte_le?: string; nombre_mesures?: number }
-type Resume = { id: string; candidat: Candidat; programme: Programme; nb_mesures_chiffrees: number; nb_non_chiffrees: number }
+type Resume = { id: string; candidat: Candidat; programme: Programme; photo?: Photo | null; nb_mesures_chiffrees: number; nb_non_chiffrees: number }
 type Mesure = { citation: string; emplacement: string; regle: string; titre_regle: string; unite: string; avant: Valeur | null; changements: Record<string, Valeur>; conversion?: string | null; note?: string }
-type Detail = { id: string; candidat: Candidat; programme: Programme; mesures: Mesure[]; non_chiffrees: { citation: string; emplacement: string; raison: string }[]; non_chiffrees_note?: string; overrides: Record<string, Valeur> }
+type Detail = { id: string; candidat: Candidat; programme: Programme; photo?: Photo | null; mesures: Mesure[]; non_chiffrees: { citation: string; emplacement: string; raison: string }[]; non_chiffrees_note?: string; overrides: Record<string, Valeur> }
+type Photo = { fichier: string; auteur: string; licence: string; licence_url?: string; source: string }
 type Liste = { date?: string; sources?: { titre: string; editeur: string; url: string }[]; premier_tour?: string; date_limite_parrainages?: string }
+
+// Portrait identique pour tous : photo libre recadrée de la même façon, ou initiales quand aucune photo libre n'existe.
+function initiales(nom: string) {
+  const m = nom.split(/\s+/).filter(Boolean)
+  return (m[0][0] + (m.length > 1 ? m[m.length - 1][0] : '')).toUpperCase()
+}
+function Portrait({ nom, photo, taille }: { nom: string; photo?: Photo | null; taille: number }) {
+  const [echec, setEchec] = useState(false)
+  const style = { width: taille, height: taille, fontSize: taille * 0.36 }
+  if (photo && !echec) return <img className="portrait" src={`/${photo.fichier}`} alt={`Portrait de ${nom}`} width={taille} height={taille} loading="lazy" style={style} onError={() => setEchec(true)} />
+  return <span className="portrait portrait-vide" role="img" aria-label={`${nom} (pas de photo sous licence libre)`} style={style}>{initiales(nom)}</span>
+}
+function CreditPhoto({ photo }: { photo: Photo }) {
+  return <span>Photo : {photo.auteur}, {photo.licence_url ? <a href={photo.licence_url} target="_blank" rel="noreferrer">{photo.licence}</a> : photo.licence}, recadrée
+    (<a href={photo.source} target="_blank" rel="noreferrer">Wikimedia Commons</a>)</span>
+}
 
 const BADGE: Record<Programme['statut'], string> = { complet: 'gain', premieres_propositions: 'warn', aucun: '' }
 
@@ -42,8 +59,11 @@ function ListeProgrammes() {
       <div className="grid cols-3">
         {data.programmes.map((p) => (
           <Link key={p.id} to={`/programmes/${p.id}`} className="card link">
-            <strong>{p.candidat.nom}</strong>
-            <span className="small muted" style={{ display: 'block' }}>{p.candidat.parti}{p.candidat.candidature === 'retiree' ? ' · candidature retirée' : ''}</span>
+            <div className="candidat-tete">
+              <Portrait nom={p.candidat.nom} photo={p.photo} taille={56} />
+              <div><strong>{p.candidat.nom}</strong>
+                <span className="small muted" style={{ display: 'block' }}>{p.candidat.parti}{p.candidat.candidature === 'retiree' ? ' · candidature retirée' : ''}</span></div>
+            </div>
             <div className="pill-list" style={{ marginTop: 8 }}>
               <span className={`badge ${BADGE[p.programme.statut]}`}>{p.programme.statut_libelle}</span>
               {p.nb_mesures_chiffrees > 0 && <span className="badge primary">{p.nb_mesures_chiffrees} mesure{p.nb_mesures_chiffrees > 1 ? 's' : ''} chiffrée{p.nb_mesures_chiffrees > 1 ? 's' : ''}</span>}
@@ -52,7 +72,8 @@ function ListeProgrammes() {
         ))}
       </div>
       <p className="small muted" style={{ marginTop: 16 }}>Comment les fiches sont faites : seul le programme officiel compte (ni presse, ni entretien) ; une mesure n'est chiffrée que si elle
-        se traduit sans interprétation en une règle que le site sait simuler ; toutes ces mesures sont reprises, celles qui coûtent comme celles qui rapportent. <Link to="/methode">La méthode du site</Link></p>
+        se traduit sans interprétation en une règle que le site sait simuler ; toutes ces mesures sont reprises, celles qui coûtent comme celles qui rapportent. Les photos sont celles, sous licence libre,
+        que retient l'article Wikipédia de chaque personne, recadrées de la même façon ; sans photo libre, ses initiales sont affichées. <Link to="/methode">La méthode du site</Link></p>
     </div>
   )
 }
@@ -81,9 +102,15 @@ function ProgrammeDetail({ id }: { id: string }) {
   return (
     <div className="container page" style={{ maxWidth: 1000 }}>
       <div className="breadcrumb"><Link to="/programmes">Présidentielle 2027</Link> › {c.nom}</div>
-      <h1 style={{ marginBottom: 4 }}>{c.nom}</h1>
-      <p className="ink2" style={{ marginTop: 0 }}>{c.parti}{c.declaree_le ? <> · candidature {c.candidature === 'retiree' ? 'retirée' : 'déclarée'} le {date(c.declaree_le)}</> : null}
+      <div className="candidat-tete entete-candidat" style={{ gap: 16, marginBottom: 12 }}>
+      <Portrait nom={c.nom} photo={d.photo} taille={104} />
+      <div>
+      <h1 style={{ margin: '0 0 4px' }}>{c.nom}</h1>
+      <p className="ink2" style={{ margin: 0 }}>{c.parti}{c.declaree_le ? <> · candidature {c.candidature === 'retiree' ? 'retirée' : 'déclarée'} le {date(c.declaree_le)}</> : null}
         {c.source_candidature?.url && <> (<a href={c.source_candidature.url} target="_blank" rel="noreferrer">{c.source_candidature.editeur ?? 'source'}</a>)</>}</p>
+      {d.photo && <p className="small muted" style={{ margin: '4px 0 0' }}><CreditPhoto photo={d.photo} /></p>}
+      </div>
+      </div>
 
       <div className="card" style={{ marginBottom: 16 }}>
         <div className="pill-list"><span className={`badge ${BADGE[p.statut]}`}>{p.statut_libelle}</span></div>

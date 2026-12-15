@@ -14,3 +14,12 @@ programme:
   consulte_le: "2026-12-14"
 mesures: []
 non_chiffrees: []
+
+# Photo : celle que retient l'article Wikipédia de la personne, sous licence libre (recadrée), voir LISEZMOI.md.
+photo:
+  fichier: candidats/riner.jpg
+  auteur: "Georges Biard"
+  licence: "CC BY-SA 3.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Teddy_Riner_Cannes_2016.jpg"
+  consulte_le: "2026-12-15"

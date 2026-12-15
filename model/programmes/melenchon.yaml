@@ -134,3 +134,12 @@ non_chiffrees:
   - citation: "Consacrer 0,7 % du revenu national brut à une aide publique au développement débarrassée du carcan néolibéral"
     emplacement: "Partie 6 « Un monde ordonné », chapitre 3 « Les nouvelles coopérations de la diplomatie altermondialiste », section « Construire des coopérations altermondialistes et internationalistes », mesure clé"
     raison: "Exprimé en part du revenu national brut ; l’aide publique au développement ne se limite pas à la mission budgétaire du même nom"
+
+# Photo : celle que retient l'article Wikipédia de la personne, sous licence libre (recadrée), voir LISEZMOI.md.
+photo:
+  fichier: candidats/melenchon.jpg
+  auteur: "jlm2017.fr"
+  licence: "CC BY 4.0"
+  licence_url: "https://creativecommons.org/licenses/by/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Jean_Luc_M%C3%A9lenchon_en_mai_2026-_55261894422_(cropped).jpg"
+  consulte_le: "2026-12-15"

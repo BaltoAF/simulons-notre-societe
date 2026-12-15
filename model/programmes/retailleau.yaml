@@ -113,3 +113,12 @@ non_chiffrees:
   - citation: "Instaurer un délai de carence de cinq ans pour les prestations non contributives, maintenir dix ans pour le minimum vieillesse, proportionner les droits maladie, porter la résidence effective à neuf mois, généraliser la condition de quinze ans de cotisation pour les retraités à l'étranger, fermer les droits au départ durable, supprimer l'AME"
     emplacement: "Le projet, thème « Immigration », mesure n°122 « Réduire les aides sociales accessibles aux étrangers », rubrique « L'engagement »"
     raison: "Conditions d'accès sans règle correspondante ; la fiche presse 9 chiffre l'ensemble du volet immigration à 10 Md€ sans le répartir par mission"
+
+# Photo : celle que retient l'article Wikipédia de la personne, sous licence libre (recadrée), voir LISEZMOI.md.
+photo:
+  fichier: candidats/retailleau.jpg
+  auteur: "Anthonymontardyfr"
+  licence: "CC BY 4.0"
+  licence_url: "https://creativecommons.org/licenses/by/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Bruno_Retailleau_-_Ministre_de_l%27Int%C3%A9rieur_fran%C3%A7ais_(cropped).jpg"
+  consulte_le: "2026-12-15"

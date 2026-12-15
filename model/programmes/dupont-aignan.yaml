@@ -207,3 +207,12 @@ non_chiffrees:
   - citation: "Exclure la résidence principale de l’Impôt sur la Fortune Immobilière (IFI)"
     emplacement: "Site, page « Logement » (https://www.debout-la-france.fr/projet/logement/)"
     raison: "Pas de règle correspondante sur le site (assiette de l’IFI)"
+
+# Photo : celle que retient l'article Wikipédia de la personne, sous licence libre (recadrée), voir LISEZMOI.md.
+photo:
+  fichier: candidats/dupont-aignan.jpg
+  auteur: "Debout la France"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Nicolas_Dupont-Aignan,_homme_politique_fran%C3%A7ais.jpg"
+  consulte_le: "2026-12-15"

@@ -48,3 +48,12 @@ non_chiffrees:
   - citation: "Sortir de l’Union européenne et de l’OTAN"
     emplacement: "Page « Programme 2027 », « Les mesures », rubrique « International » (intitulé de la mesure)"
     raison: "Sortie de l’Union européenne : effet sur le prélèvement au profit de l’UE non chiffré (calendrier non précisé)"
+
+# Photo : celle que retient l'article Wikipédia de la personne, sous licence libre (recadrée), voir LISEZMOI.md.
+photo:
+  fichier: candidats/durif.jpg
+  auteur: "chatzefratz"
+  licence: "CC BY 3.0"
+  licence_url: "https://creativecommons.org/licenses/by/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Sylvain_Durif,_sur_une_aire_d%27autoroute,_en_2013.png"
+  consulte_le: "2026-12-15"

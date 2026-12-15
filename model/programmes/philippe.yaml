@@ -84,3 +84,12 @@ non_chiffrees:
   - citation: "Une partie des recettes qui financent aujourd’hui d’autres branches, comme les retraites ou le chômage, qui devront faire des économies, sera réaffectée à l’Assurance maladie."
     emplacement: "Thématique « Santé » (https://www.edouardphilippe.fr/programme/sante), Questions-réponses, « Comment Édouard Philippe rétablira-t-il l’équilibre de l’Assurance maladie ? »"
     raison: "Réaffectation de recettes entre branches de la Sécurité sociale, montant non précisé"
+
+# Photo : celle que retient l'article Wikipédia de la personne, sous licence libre (recadrée), voir LISEZMOI.md.
+photo:
+  fichier: candidats/philippe.jpg
+  auteur: "Wasasaq8"
+  licence: "CC0 (domaine public)"
+  licence_url: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  source: "https://commons.wikimedia.org/wiki/File:Edouard_Philippe_3x4_crop.jpg"
+  consulte_le: "2026-12-15"

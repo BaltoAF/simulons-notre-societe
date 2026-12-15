@@ -31,3 +31,12 @@ non_chiffrees:
   - citation: "Plutôt que de reculer encore l’âge légal au prix d’un débat sans issue, il faut reprendre, sur des bases nouvelles et négociées, la trajectoire d’allongement engagée en 2014."
     emplacement: "Partie II « Protéger les vies », section « Sauver le modèle social », p. 24"
     raison: "Pas de nouvelle valeur d’âge légal ; allongement de la durée de cotisation non chiffré"
+
+# Photo : celle que retient l'article Wikipédia de la personne, sous licence libre (recadrée), voir LISEZMOI.md.
+photo:
+  fichier: candidats/cazeneuve.jpg
+  auteur: "Jérémy Barande"
+  licence: "CC BY-SA 2.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Bernard_Cazeneuve,_(42399145362)_(cropped).jpg"
+  consulte_le: "2026-12-15"

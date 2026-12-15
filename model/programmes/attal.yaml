@@ -84,3 +84,12 @@ non_chiffrees:
   - citation: "Parmi les aides ciblées face à la hausse des prix du carburant, Gabriel Attal propose que l'État finance la moitié du coût d'installation d'un boîtier E85."
     emplacement: "Mesure « Financer la moitié des boîtiers E85 pour voiture » (https://attalpresident.fr/programme/mesures/boitiers-e85), publiée le 23 septembre 2026"
     raison: "Coût non précisé ; pas de règle correspondante sur le site"
+
+# Photo : celle que retient l'article Wikipédia de la personne, sous licence libre (recadrée), voir LISEZMOI.md.
+photo:
+  fichier: candidats/attal.jpg
+  auteur: "Ismail Aissoub"
+  licence: "CC BY 4.0"
+  licence_url: "https://creativecommons.org/licenses/by/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Gabriel_Attal_2025_(close_crop).jpg"
+  consulte_le: "2026-12-15"

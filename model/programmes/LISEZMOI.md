@@ -59,3 +59,11 @@ non_chiffrees:             # seulement les mesures de financement ou d'économie
 
 Le serveur (`backend/app/programmes.py`) lit ces fiches, vérifie chaque règle et chaque valeur, et calcule les
 changements à simuler. Les tests (`backend/tests/test_programmes.py`) refusent une fiche incomplète.
+
+## Photos
+
+Même règle pour tous : la photo est celle que retient l'article Wikipédia (français) de la personne, à condition qu'elle
+soit sous licence libre sur Wikimedia Commons. Elle est recadrée en carré (tête et épaules), 256 × 256 px, enregistrée dans
+`frontend/public/candidats/<id>.jpg`, et le bloc `photo` de la fiche donne l'auteur, la licence, son lien et la page
+Commons ; le site affiche ce crédit sous le portrait. Sans photo libre (pas d'article, ou image non libre), pas de bloc
+`photo` : le site affiche les initiales, au même format. Jamais de photo de site de campagne ou de presse (droits réservés).

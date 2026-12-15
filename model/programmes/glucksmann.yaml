@@ -52,3 +52,12 @@ non_chiffrees:
   - citation: "Sécurité civile : nous préparerons notre pays à mieux faire face aux risques de canicules et d’incendies, en allouant 1 Md € d’investissement, dès juin 2027, à la sécurité civile."
     emplacement: "Livret, partie 04 « Adapter la France au nouveau régime climatique », p. 18"
     raison: "La sécurité civile n’est qu’un programme de la mission « Sécurités », et le texte ne dit pas si le montant est ponctuel ou annuel"
+
+# Photo : celle que retient l'article Wikipédia de la personne, sous licence libre (recadrée), voir LISEZMOI.md.
+photo:
+  fichier: candidats/glucksmann.jpg
+  auteur: "European Union 2024 - Source : EP"
+  licence: "réutilisation autorisée par le Parlement européen, source citée"
+  licence_url: "https://www.europarl.europa.eu/legal-notice/"
+  source: "https://commons.wikimedia.org/wiki/File:1720448398743_20240708_GLUCKSMANN_Raphael_FR_006.jpg"
+  consulte_le: "2026-12-15"

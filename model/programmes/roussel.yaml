@@ -60,3 +60,12 @@ non_chiffrees:
   - citation: "Il réclame pour France Télévisions et Radio France un financement plus important et garanti dans la durée, qui ne dépende plus des choix budgétaires de chaque année, et veut garantir la liberté des journalistes face au pouvoir politique comme aux intérêts privés."
     emplacement: "« Nos propositions », mesure « Défendre l'audiovisuel public : sanctuariser les budgets et l'indépendance des médias publics »"
     raison: "Montant non précisé"
+
+# Photo : celle que retient l'article Wikipédia de la personne, sous licence libre (recadrée), voir LISEZMOI.md.
+photo:
+  fichier: candidats/roussel.jpg
+  auteur: "Zouhair NAKARA"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Roussel_Fabien_1.jpg"
+  consulte_le: "2026-12-15"

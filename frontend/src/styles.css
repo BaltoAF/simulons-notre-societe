@@ -958,3 +958,13 @@ section.card.depliant:not(.ouvert):not(.link):hover { border-color: var(--primar
   .nav a, .nav .popover-wrap > .btn { padding: 8px 6px; font-size: .86rem; }
   .logo .tag { display: none; }
 }
+
+/* Présidentielle : portraits des candidats, au même format pour tous */
+.candidat-tete { display: flex; align-items: center; gap: 12px; }
+.candidat-tete strong { color: var(--titre-lien); }
+.portrait { flex-shrink: 0; border-radius: 50%; object-fit: cover; background: var(--line); border: 1px solid var(--line); }
+.portrait-vide { display: inline-flex; align-items: center; justify-content: center; font-weight: 600; color: var(--ink-2); background: var(--line); letter-spacing: .02em; }
+@media (max-width: 600px) {
+  .entete-candidat { align-items: flex-start; }
+  .entete-candidat .portrait { width: 72px !important; height: 72px !important; font-size: 26px !important; margin-top: 6px; }
+}

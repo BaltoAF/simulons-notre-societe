@@ -44,3 +44,12 @@ non_chiffrees:
   - citation: "Pas un euro pour la guerre, démantèlement de la machine de guerre française, 2e exportateur d’armes mondial."
     emplacement: "Page « Notre programme », « Nos propositions », axe 5 « Contre la militarisation et l’impérialisme » (repris dans le dépliant PDF « Faire entendre la voix de notre classe », p. 3)"
     raison: "Montant non précisé (périmètre de la « guerre » non rapporté à la mission Défense)"
+
+# Photo : celle que retient l'article Wikipédia de la personne, sous licence libre (recadrée), voir LISEZMOI.md.
+photo:
+  fichier: candidats/kazib.jpg
+  auteur: "PabloMorao27"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Anasse_Kazib,_d%C3%A9cembre_2021.jpg"
+  consulte_le: "2026-12-15"
