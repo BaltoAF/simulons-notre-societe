@@ -68,7 +68,8 @@ function Tuile({ d, v, statut }: { d: Def; v?: ValeurIndicateur; statut: Indicat
       <span className="tuile-libelle">{reference && d.termeRef ? <Terme id={d.termeRef}>{libelle}</Terme> : libelle}</span>
       <span className="tuile-valeur">{Fleche && <Fleche size={16} strokeWidth={2.6} aria-hidden />}{fmt[0]}
         {!reference && <span className="sr-only"> ({SENS_TXT[sens]})</span>}</span>
-      <span className="tuile-unite" title={d.id === 'menages' ? 'Un ménage, c\'est toutes les personnes qui vivent dans un même logement (définition de l\'Insee).' : undefined}>{unite}{reference && v?.annee ? ` · ${v.annee}` : ''}</span>
+      {/* « ménage » : explication au survol comme au toucher (le survol seul ne marche pas sur téléphone) */}
+      <span className="tuile-unite">{unite}{reference && v?.annee ? ` · ${v.annee}` : ''}{d.id === 'menages' && !reference && <> <Terme id="menage" icone /></>}</span>
       {manque && <span className="tuile-manque">{manque}</span>}
       {!reference && v?.confiance && <span className="tuile-conf"><ConfidenceBadge c={v.confiance} compact /></span>}
     </div>

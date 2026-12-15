@@ -44,7 +44,7 @@ export function AvezVousPense({ s, lignes }: { s: SituationSaisie; lignes: Ligne
         {aides.map((a) => (
           <li key={a.id} className="aide-oubliee">
             <div className="list-row" style={{ alignItems: 'flex-start', flexWrap: 'wrap' }}>
-              <strong>{a.libelle}</strong>
+              <strong>{a.id === 'c2s' || a.id === 'cheque_energie' ? <Terme id={a.id}>{a.libelle}</Terme> : a.libelle}</strong>
               {a.montant != null
                 ? <span className="badge gain">Déjà comptée ci-dessus{a.versement === 'annuel' ? ` (${euros(a.montant)} par an)` : ` : ${euros(a.montant)} / mois`}</span>
                 : <span className="row" style={{ gap: 8 }}><span className="badge">Piste à vérifier</span>
