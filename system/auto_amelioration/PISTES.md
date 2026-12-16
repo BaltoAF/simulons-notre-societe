@@ -13,6 +13,8 @@ Chaque piste dit d'où elle vient. Les pistes « à soumettre » relèvent du re
   laissés non chiffrés par prudence, à revoir si le programme se précise : SMIC « net » obtenu par baisse de cotisations
   (Glucksmann, Dupont-Aignan), contribution à l'UE (solde net ≠ prélèvement brut), durées d'indemnisation en mois.
 
+- **Visite du 16/12/2026 (mercredi, atelier)** : faite en copie locale à 390 px (aucun débordement ni erreur). Fait : chiffre périmé corrigé (prélèvements sociaux sur l'épargne, 18,6 % depuis 2026), « flat tax » et « retraite complémentaire » au lexique, logo à 44 px. Reste : les textes de `POURQUOI` dans `MesDroits.tsx` écrivent des taux en dur (12,8 %, 18,6 %…) ; les lire dans les règles pour qu'ils ne périment plus ; « taux d'emploi » et « chiffre d'affaires » au lexique.
+
 - **Visite du 15/12/2026 (mardi, « Mes droits »)** : faite par lecture du code. Fait : « ménage » expliqué au toucher sur la
   tuile « Pouvoir d'achat » (icône), « avis d'échéance » au lexique et relié, « C2S » et « chèque énergie » expliqués au toucher
   dans « Avez-vous pensé à… ? ». Reste : visite en navigateur à 390 px de « Mes droits » (résultat, « Pourquoi ce montant ? »).
