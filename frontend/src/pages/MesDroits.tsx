@@ -47,7 +47,7 @@ const AIDE_MONTANT: Record<string, ReactNode> = {
   apprenti: "La ligne « Net à payer avant impôt sur le revenu » de votre fiche de paie. La prime d'activité ne s'ouvre aux apprentis qu'au-delà d'environ 1 144 € nets par mois.",
   independant: <>Ce que vous facturez en moyenne par mois, celui que vous déclarez à l'<Terme id="urssaf">Urssaf</Terme>, avant de payer vos cotisations. Le site calcule vos cotisations, votre impôt et vos aides.</>,
   chomeur: <>Le montant versé chaque mois par <Terme id="france_travail">France Travail</Terme>, avant prélèvement à la source.</>,
-  retraite: "Toutes vos retraites additionnées (base, complémentaire, et pension de réversion si vous en touchez une), avant prélèvement à la source : le montant net de votre relevé de pension ou de votre espace info-retraite.fr.",
+  retraite: <>Toutes vos retraites additionnées (base, <Terme id="retraite_complementaire">complémentaire</Terme>, et pension de réversion si vous en touchez une), avant prélèvement à la source : le montant net de votre relevé de pension ou de votre espace info-retraite.fr.</>,
   etudiant: "En alternance ? Choisissez plutôt « Apprenti(e) ». Une personne étudiante n'a droit à la prime d'activité que si elle gagne plus d'environ 1 144 € nets par mois. Les bourses ne sont pas calculées par le site, mais le résultat vous dira comment les demander.",
 }
 
@@ -88,8 +88,8 @@ const POURQUOI: Record<string, { regles: string[]; texte: ReactNode }> = {
   revenu_micro: { regles: ['travail.micro_entreprise.cotisations_services', 'travail.micro_entreprise.cotisations_vente', 'travail.micro_entreprise.cotisations_liberal'],
     texte: "Votre chiffre d'affaires moins vos cotisations sociales, qui sont un pourcentage fixe de ce que vous facturez, selon votre activité (voir les règles). Vos frais (vélo, téléphone, carburant…) ne sont pas déduits : à vous de les retirer. Pour l'impôt et les aides, l'administration retire elle-même une part forfaitaire de votre chiffre d'affaires pour tenir compte de vos frais." },
   retraite_nette: { regles: ['fiscalite.csg.retraites_taux_plein'], texte: <>Pension brute moins la <Terme id="csg">CSG</Terme>, la <Terme id="crds">CRDS</Terme> et la <Terme id="casa">Casa</Terme>.</> },
-  pfu: { regles: ['fiscalite.capital.pfu_taux_ir'], texte: 'Impôt forfaitaire de 12,8 % sur les intérêts et dividendes.' },
-  epargne: { regles: ['fiscalite.capital.pfu_taux_ir'], texte: 'Sur les intérêts et dividendes de votre épargne (hors livret A et autres livrets réglementés) : un impôt de 12,8 % et des prélèvements sociaux de 17,2 %.' },
+  pfu: { regles: ['fiscalite.capital.pfu_taux_ir'], texte: <>Impôt forfaitaire (<Terme id="pfu">« flat tax »</Terme>) de 12,8 % sur les intérêts et dividendes.</> },
+  epargne: { regles: ['fiscalite.capital.pfu_taux_ir'], texte: <>Sur les intérêts et dividendes de votre épargne (hors livret A et autres livrets réglementés) : un impôt de 12,8 % (le <Terme id="pfu">prélèvement forfaitaire unique</Terme>) et des prélèvements sociaux de 18,6 % (17,2 % pour l'assurance-vie et les plans d'épargne logement, qui restent à l'ancien taux).</> },
   impot_revenu_zero: { regles: ['fiscalite.impot_revenu.bareme', 'fiscalite.impot_revenu.decote.taux'], texte: <>Le revenu du <Terme id="foyer_fiscal">foyer</Terme> est divisé en <Terme id="part_fiscale">parts</Terme> (une part par adulte, une demi-part par enfant). Par part, il reste sous le seuil où l'impôt commence, ou bien l'impôt calculé est si faible qu'une réduction automatique, la <Terme id="decote">décote</Terme>, l'annule. C'est le cas d'environ la moitié des foyers.</> },
 }
 
