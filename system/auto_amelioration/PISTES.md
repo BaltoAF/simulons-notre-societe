@@ -5,6 +5,8 @@ Chaque piste dit d'où elle vient. Les pistes « à soumettre » relèvent du re
 
 ## À faire
 
+- **Visite du 17/12/2026 (jeudi, grandes questions)** : faite par lecture du code. Fait : « chiffre d'affaires », « taux d'emploi », « temps partiel » et « SDES » au lexique et expliqués au toucher. Reste : visite en navigateur à 390 px des grandes questions et de « Ce qui fait débat » ; taux écrits en dur dans `POURQUOI` (`MesDroits.tsx`).
+
 - **Présidentielle 2027 : tenir les fiches à jour** (demande du responsable, 14/12/2026). Page /programmes, une fiche par
   personne déclarée (model/programmes/, règles dans LISEZMOI.md ; la liste des déclarés est dans _liste.yaml et un test
   exige une fiche pour chacune). À suivre : Xavier Bertrand a annoncé qu'il se déclarerait en janvier 2027 (ajouter sa

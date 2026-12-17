@@ -86,7 +86,7 @@ const POURQUOI: Record<string, { regles: string[]; texte: ReactNode }> = {
   aah: { regles: ['prestations.aah.montant'], texte: 'Allocation pour les personnes en situation de handicap aux ressources modestes.' },
   salaire_net: { regles: ['fiscalite.csg.salaires_taux'], texte: <>Salaire brut moins les <Terme id="cotisations">cotisations sociales</Terme>, la <Terme id="csg">CSG</Terme> et la <Terme id="crds">CRDS</Terme>.</> },
   revenu_micro: { regles: ['travail.micro_entreprise.cotisations_services', 'travail.micro_entreprise.cotisations_vente', 'travail.micro_entreprise.cotisations_liberal'],
-    texte: "Votre chiffre d'affaires moins vos cotisations sociales, qui sont un pourcentage fixe de ce que vous facturez, selon votre activité (voir les règles). Vos frais (vélo, téléphone, carburant…) ne sont pas déduits : à vous de les retirer. Pour l'impôt et les aides, l'administration retire elle-même une part forfaitaire de votre chiffre d'affaires pour tenir compte de vos frais." },
+    texte: <>Votre <Terme id="chiffre_affaires">chiffre d'affaires</Terme> moins vos cotisations sociales, qui sont un pourcentage fixe de ce que vous facturez, selon votre activité (voir les règles). Vos frais (vélo, téléphone, carburant…) ne sont pas déduits : à vous de les retirer. Pour l'impôt et les aides, l'administration retire elle-même une part forfaitaire de votre chiffre d'affaires pour tenir compte de vos frais.</> },
   retraite_nette: { regles: ['fiscalite.csg.retraites_taux_plein'], texte: <>Pension brute moins la <Terme id="csg">CSG</Terme>, la <Terme id="crds">CRDS</Terme> et la <Terme id="casa">Casa</Terme>.</> },
   pfu: { regles: ['fiscalite.capital.pfu_taux_ir'], texte: <>Impôt forfaitaire (<Terme id="pfu">« flat tax »</Terme>) de 12,8 % sur les intérêts et dividendes.</> },
   epargne: { regles: ['fiscalite.capital.pfu_taux_ir'], texte: <>Sur les intérêts et dividendes de votre épargne (hors livret A et autres livrets réglementés) : un impôt de 12,8 % (le <Terme id="pfu">prélèvement forfaitaire unique</Terme>) et des prélèvements sociaux de 18,6 % (17,2 % pour l'assurance-vie et les plans d'épargne logement, qui restent à l'ancien taux).</> },
@@ -296,7 +296,7 @@ export default function MesDroits() {
       }
       if (l.id === 'revenu_micro') {
         const ca = s.adultes.filter((a) => a.activite === 'independant').reduce((t, a) => t + a.montant_net, 0)
-        if (ca > 0) return <>Votre chiffre d'affaires ({euros(ca, 0)}) moins vos cotisations sociales : {euros(ca - l.montant, 0)} par mois,
+        if (ca > 0) return <>Votre <Terme id="chiffre_affaires">chiffre d'affaires</Terme> ({euros(ca, 0)}) moins vos cotisations sociales : {euros(ca - l.montant, 0)} par mois,
           soit {(Math.round(((ca - l.montant) / ca) * 1000) / 10).toLocaleString('fr-FR')} % de ce que vous facturez (retraite, maladie, CSG et CRDS comprises).
           Vos frais (vélo, téléphone, carburant…) ne sont pas déduits : à vous de les retirer. Pour l'impôt et les aides, l'administration
           retire elle-même une part forfaitaire de votre chiffre d'affaires pour tenir compte de ces frais.</>
