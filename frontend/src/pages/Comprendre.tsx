@@ -1,6 +1,6 @@
 // « Les grandes questions » : comprendre la France en quelques chiffres officiels, expliqués simplement, puis agir
 // (calculer pour soi, tester une idée). Chaque chiffre vient d'une statistique du modèle, avec sa source.
-import { useEffect, useMemo, useState, type ReactNode } from 'react'
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { ArrowRight, Briefcase, Coins, ExternalLink, Globe, GraduationCap, HeartPulse, Hourglass, Info, Landmark, Leaf, Scale, TrendingDown, Users } from 'lucide-react'
 import { api, type Regle } from '../lib/api'
@@ -59,7 +59,7 @@ const TERMES: [RegExp, string][] = [
   [/\bOCDE\b/, 'ocde'], [/\bPISA\b/, 'pisa'], [/\bAME\b/, 'ame'], [/\bSMIC\b/, 'smic'], [/\bRSA\b/, 'rsa'],
   [/prime d['’]activité/i, 'prime_activite'], [/allocation aux adultes handicapés|\bAAH\b/, 'aah'], [/\bAPL\b/, 'apl'], [/\bCAF\b/, 'caf'], [/\bCRDS\b/, 'crds'],
   [/\bInsee\b/, 'insee'], [/\bEurostat\b/, 'eurostat'], [/\bCepii\b/, 'cepii'], [/\bDGFiP\b/, 'dgfip'], [/France Travail/, 'france_travail'],
-  [/durée légale/i, 'duree_legale'], [/heures supplémentaires/i, 'heures_sup'], [/forfait(?:s)? (?:en )?jours?/i, 'forfait_jours'], [/\bdette\b/, 'dette'], [/\bdéficit\b/, 'deficit'],
+  [/durée légale/i, 'duree_legale'], [/heures supplémentaires/i, 'heures_sup'], [/forfait(?:s)? (?:en )?jours?|cadres au forfait/i, 'forfait_jours'], [/\bdette\b/, 'dette'], [/\bdéficit\b/, 'deficit'],
   [/taux de remplacement/i, 'taux_remplacement'], [/«[\s\u202f\u00a0]?répartition[\s\u202f\u00a0]?»/i, 'repartition'], [/\bmédian(?:e)?\b/i, 'mediane'],
   [/loi de finances/i, 'loi_finances'], [/équivalent(?:s)? temps plein|\bEQTP\b/i, 'eqtp'],
   [/loi de financement de la Sécurité sociale|\bLFSS\b/i, 'lfss'], [/\bPLFSS\b/, 'plfss'], [/prélèvements obligatoires/i, 'prelevements_obligatoires'], [/\bSécurité sociale\b/, 'securite_sociale'], [/\bcotisations?\b/i, 'cotisations'],
@@ -185,11 +185,19 @@ function CarteVraiFaux({ c }: { c: VraiFaux }) {
   const [vu, setVu] = useState(false)
   const { v, sources } = useValeurs(c.chiffres)
   const q = { chiffres: c.chiffres } as Question
+  // le bouton qu'on vient d'activer disparaît : le focus clavier passe à la réponse (ou revient au bouton) au lieu de se perdre
+  const reponse = useRef<HTMLDivElement>(null)
+  const bouton = useRef<HTMLButtonElement>(null)
+  const premier = useRef(true)
+  useEffect(() => {
+    if (premier.current) { premier.current = false; return }
+    ;(vu ? reponse.current : bouton.current)?.focus()
+  }, [vu])
   return (
     <div className="card vrai-faux">
       <p style={{ fontWeight: 700, fontSize: '1.05rem', margin: '0 0 10px' }}>« {avecTermes(c.affirmation, new Set())} »</p>
-      {!vu ? <button className="btn" onClick={() => setVu(true)} aria-expanded={false}>Vrai ou faux ? Voir la réponse</button> : (
-        <div role="status">
+      {!vu ? <button ref={bouton} className="btn" onClick={() => setVu(true)} aria-expanded={false}>Vrai ou faux ? Voir la réponse</button> : (
+        <div role="status" ref={reponse} tabIndex={-1} style={{ outline: 'none' }}>
           <span className={`badge ${VERDICTS[c.verdict].cls}`} style={{ fontSize: '.9rem' }}>{VERDICTS[c.verdict].txt}</span>
           <p style={{ margin: '8px 0 6px' }}>{avecChiffres(c.explication, q, v)}</p>
           <div className="small muted">{sources.length > 0 && <>Sources : {sources.join(', ')}. </>}{c.lien && <Link to={c.lien.lien!}>{c.lien.libelle} →</Link>}</div>

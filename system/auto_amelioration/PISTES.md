@@ -5,6 +5,8 @@ Chaque piste dit d'où elle vient. Les pistes « à soumettre » relèvent du re
 
 ## À faire
 
+- **Visite du 18/12/2026 (vendredi, budget et « Vrai ou faux »)** : faite en copie locale à 390 px et 1280 px (aucun débordement, aucune erreur). Fait : les cinq branches de la Sécurité sociale dites en clair (lexique « Branches », « AT-MP »), « cadres au forfait » relié au lexique, focus clavier du « Vrai ou faux » (passe à la réponse, revient au bouton). Reste : relire les cartes « Vrai ou faux » à 390 px ; « Services publics généraux » et « Affaires économiques » (titres du « Sur 100 € ») à expliquer au toucher.
+
 - **Visite du 17/12/2026 (jeudi, grandes questions)** : faite par lecture du code. Fait : « chiffre d'affaires », « taux d'emploi », « temps partiel » et « SDES » au lexique et expliqués au toucher. Reste : visite en navigateur à 390 px des grandes questions et de « Ce qui fait débat » ; taux écrits en dur dans `POURQUOI` (`MesDroits.tsx`).
 
 - **Présidentielle 2027 : tenir les fiches à jour** (demande du responsable, 14/12/2026). Page /programmes, une fiche par
