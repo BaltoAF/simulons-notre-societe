@@ -311,6 +311,7 @@ export default function Budget() {
           {!toutesRecettes && n.recettes.length > 5 && <button className="btn ghost small" onClick={() => setToutesRecettes(true)}>Voir {n.recettes.length - 5 > 1 ? `les ${n.recettes.length - 5} autres recettes` : "l'autre recette"}</button>}
           <details className="explain">
             <summary><ChevronDown size={15} /> La Sécurité sociale, branche par branche</summary>
+            <p className="small muted" style={{ margin: '6px 0' }}>Elle compte cinq <Terme id="branches_secu">branches</Terme> : maladie, retraites (vieillesse), famille, autonomie et <Terme id="at_mp">accidents du travail et maladies professionnelles</Terme>. Objectifs de dépenses votés pour 2026.</p>
             <ul className="list small">{n.secu_branches.map((x) => <li key={x.id} className="list-row" style={{ padding: '5px 0' }}><Link to={`/regles/r/${x.id}`}>{x.titre}</Link><span>{milliards(x.md)}</span></li>)}</ul>
           </details>
         </div>
