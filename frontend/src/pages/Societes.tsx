@@ -6,6 +6,7 @@ import { relatif } from '../lib/format'
 import { ligneMesure } from '../components/DiffSociete'
 import { useFetch } from '../lib/state'
 import { Empty, Loading } from '../components/ui'
+import { Terme } from '../components/Terme'
 import { LegendeTableau, TableauDeBord, useRelance } from '../components/TableauDeBord'
 
 // classer par indicateur (piste « tableau de bord, suite ») : sens où l'effet est le plus favorable d'abord ;
@@ -49,7 +50,7 @@ export default function Societes() {
       <div className="row between">
         <div>
           <h1>{auteur ? `Les propositions de ${auteur}` : 'Les propositions'}</h1>
-          <p className="ink2" style={{ maxWidth: 720, margin: 0 }}>La loi d'aujourd'hui, avec quelques règles changées : les effets de chaque idée, côte à côte.</p>
+          <p className="ink2" style={{ maxWidth: 720, margin: 0 }}><Terme id="societe_1_0">La loi d'aujourd'hui</Terme>, avec quelques règles changées : les effets de chaque idée, côte à côte.</p>
         </div>
         <div className="row">
           <Link to="/comparer" className="btn"><Scale size={16} /> Comparer deux propositions</Link>
