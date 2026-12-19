@@ -99,7 +99,7 @@ export default function Comparer() {
   return (
     <div className="container page">
       <h1>Comparer deux propositions</h1>
-      <p className="ink2" style={{ maxWidth: 720, margin: '0 0 14px' }}>Choisissez deux idées pour voir, côte à côte, ce qu'elles changent et ce qui en résulterait pour l'argent public, le climat et les ménages. La première est par défaut la loi d'aujourd'hui : vous pouvez la remplacer.</p>
+      <p className="ink2" style={{ maxWidth: 720, margin: '0 0 14px' }}>Choisissez deux idées pour voir, côte à côte, ce qu'elles changent et ce qui en résulterait pour l'argent public, le climat et les <Terme id="menage">ménages</Terme>. La première est par défaut <Terme id="societe_1_0">la loi d'aujourd'hui</Terme> : vous pouvez la remplacer.</p>
       <div className="grid cols-2" style={{ marginBottom: 18 }}>
         {(['a', 'b'] as const).map((cle) => (
           <label key={cle} className="field"><span>{cle === 'a' ? 'Première proposition' : 'Deuxième proposition'}</span>
@@ -167,7 +167,7 @@ export default function Comparer() {
 
           <div className="card">
             <h2 style={{ fontSize: '1.25rem' }}>Leurs effets</h2>
-            {enCours && <p className="small muted">Calcul des effets des deux propositions (jusqu'à une minute)…</p>}
+            {enCours && <p className="small muted" role="status">Calcul des effets des deux propositions (jusqu'à une minute)…</p>}
             <div className="table-wrap">
               <table className="table comparaison">
                 <thead><tr><th></th><th>{sa?.nom ?? '…'}</th><th>{sb?.nom ?? '…'}</th></tr></thead>
@@ -179,7 +179,7 @@ export default function Comparer() {
                         <td key={id as string} data-label={(s as Societe | undefined)?.nom ?? ''}>{effets[id as string]
                           ? (effets[id as string].erreur ? <span className="muted">indisponible</span>
                             : <>{l.rendu(effets[id as string].rapport)}{l.foyer && horsTaxes(s as Societe | undefined) && (l.titre !== 'Votre porte-monnaie' || effets[id as string].rapport?.pour_vous) && ' *'}</>)
-                          : <span className="spinner" style={{ width: 14, height: 14, borderWidth: 2 }} />}</td>
+                          : <span className="spinner" style={{ width: 14, height: 14, borderWidth: 2 }} role="img" aria-label="Calcul en cours" />}</td>
                       ))}
                     </tr>
                   ))}
