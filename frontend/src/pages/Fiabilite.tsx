@@ -6,6 +6,7 @@ import { date, natureLien, nombre } from '../lib/format'
 import { useEffect } from 'react'
 import { useApp, useFetch } from '../lib/state'
 import { ErrorBox, Loading } from '../components/ui'
+import { Terme } from '../components/Terme'
 
 type Resultat = { simule_md: number; officiel_md: number; ecart_md: number; ecart_pct: number | null; verdict: 'concordant' | 'proche' | 'ecart'; erreur?: string }
 type Reference = {
@@ -60,8 +61,8 @@ export default function Fiabilite() {
   return (
     <div className="container page" style={{ maxWidth: 980 }}>
       <h1>Nos chiffres face aux chiffrages officiels</h1>
-      <p className="lead ink2">Pour savoir si le site calcule juste, on lui fait chiffrer des réformes que des institutions publiques ont déjà chiffrées
-        (Cour des comptes, Conseil d'orientation des retraites, ministère des Finances…), et on compare. Les écarts sont publiés, pas cachés.</p>
+      <p className="lead ink2">Pour savoir si le site calcule juste, on lui fait <Terme id="chiffrage">chiffrer</Terme> des réformes que des institutions publiques ont déjà chiffrées
+        (<Terme id="cour_comptes">Cour des comptes</Terme>, <Terme id="cor">Conseil d'orientation des retraites</Terme>, ministère des Finances…), et on compare. Les écarts sont publiés, pas cachés.</p>
       <p className="small muted" style={{ maxWidth: 800 }}>Pour lire les cartes : « à comportements inchangés » veut dire qu'on suppose que les gens ne changent
         ni leur travail ni leurs achats après la réforme ; « en tenant compte des réactions » ajoute ces changements de comportement ; « constaté après coup » est un résultat
         mesuré une fois la réforme appliquée. Deux chiffrages ne sont comparables que s'ils comptent de la même façon.</p>
@@ -128,7 +129,7 @@ export default function Fiabilite() {
 
       <details className="card soft small curieux" style={{ marginTop: 18 }}>
         <summary>Comment la comparaison est faite</summary>
-        <p>Chaque réforme est décrite par les règles qu'elle change, puis rejouée par le moteur sur la population simulée. Pour un chiffrage officiel
+        <p>Chaque réforme est décrite par les règles qu'elle change, puis rejouée par le moteur de calcul sur la <Terme id="population_synthetique">population simulée</Terme>. Pour un chiffrage officiel
           « à comportements inchangés » (le plus courant, celui des lois de finances), on compare avec l'effet direct calculé par le site ; pour un chiffrage
           qui tient compte des réactions (emploi, consommation), avec l'effet total. Les chiffrages officiels portent parfois sur une autre année ou un
           champ un peu différent : la note de chaque ligne le précise.</p>

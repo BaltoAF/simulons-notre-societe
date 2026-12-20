@@ -152,7 +152,7 @@ function Footer() {
           <Link to="/vos-avis">Ce que vos avis ont changé</Link>
           <Link to="/tester">Tester le site en 10 minutes</Link>
           {meta?.soutien?.lien && <Link to="/soutenir">Soutenir le projet ☕</Link>}
-          {meta && <span>Législation au {new Date(meta.date_reference).toLocaleDateString('fr-FR')} · moteur {meta.moteur.nom} {meta.moteur.version ?? ''}</span>}
+          {meta && <span>Législation au {new Date(meta.date_reference).toLocaleDateString('fr-FR')} · <Terme id="openfisca">moteur de calcul</Terme> {meta.moteur.nom} {meta.moteur.version ?? ''}</span>}
         </div>
       </div>
     </footer>
