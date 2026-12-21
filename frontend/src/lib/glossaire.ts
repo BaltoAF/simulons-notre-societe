@@ -4,6 +4,7 @@ export type Entree = { terme: string; definition: string; exemple?: string }
 export const GLOSSAIRE: Record<string, Entree> = {
   societe_1_0: { terme: 'La loi actuelle', definition: 'Les règles de la France telles qu\'elles sont aujourd\'hui, reproduites par le site : impôts, aides, travail, retraites, justice… Chaque valeur est prouvée par un texte officiel. Personne ne la modifie à la main : elle suit la loi.' },
   societe: { terme: 'Proposition', definition: "Une version des règles de la France imaginée par quelqu'un : la loi actuelle, avec quelques règles changées. Chacun peut créer la sienne, la partager et voir ce qu'elle donne." },
+  amendement: { terme: 'Amendement', definition: "Une modification proposée à un texte déjà écrit. Ici, vous proposez un changement à la version de quelqu'un d'autre : son auteur l'accepte ou le refuse, comme les députés le font pour une loi." },
   version: { terme: 'Partir d\'une proposition', definition: 'Copier une proposition pour la modifier librement, sans toucher à l\'originale.' },
   prime_activite: { terme: 'Prime d\'activité', definition: 'Une aide mensuelle de la CAF pour les personnes qui travaillent avec des revenus modestes (en gros, jusqu\'à 1,5 SMIC pour une personne seule).' },
   smic: { terme: 'SMIC', definition: 'Le salaire minimum : aucun salarié ne peut être payé moins, par heure travaillée. Il est fixé chaque année par l\'État.' },

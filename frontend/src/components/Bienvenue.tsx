@@ -1,10 +1,11 @@
-// Première visite : une prise en main en quatre écrans courts, qu'on peut passer à tout moment, puis « par où commencer ».
+// Première visite : une prise en main en cinq écrans courts, qu'on peut passer à tout moment, puis « par où commencer ».
 // Rouvrable depuis le menu « Comprendre » (Visite guidée). Rien n'est enregistré ailleurs que dans le navigateur.
 import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { ArrowLeft, ArrowRight, BadgeCheck, Calculator, GitFork, HelpCircle, Landmark, Sparkles, Users } from 'lucide-react'
 import { useApp } from '../lib/state'
 import { Modal } from './ui'
+import { Terme } from './Terme'
 
 const ECRANS = [
   {
@@ -22,8 +23,8 @@ const ECRANS = [
   {
     Icone: Users,
     titre: '2. Partez des idées des autres',
-    texte: "Chacun peut enregistrer sa version des règles : une « proposition ». Comparez-les, partez de celle de quelqu'un, ou suggérez-lui un changement "
-      + "qu'il acceptera ou non, comme un amendement. Un parti pourrait y écrire son programme, et ses adhérents l'amender.",
+    texte: <>Chacun peut enregistrer sa version des règles : une « proposition ». Comparez-les, partez de celle de quelqu'un, ou suggérez-lui un changement
+      qu'il acceptera ou non, comme un <Terme id="amendement">amendement</Terme>. Un parti pourrait y écrire son programme, et ses adhérents l'amender.</>,
   },
   {
     Icone: Calculator,
