@@ -5,6 +5,8 @@ Chaque piste dit d'où elle vient. Les pistes « à soumettre » relèvent du re
 
 ## À faire
 
+- **Visite du 21/12/2026 (lundi, accueil et visite guidée)** : faite en copie locale à 390 px et 1280 px (aucun débordement, aucune erreur). Fait : « des actifs » et « amendement » expliqués au toucher, « règles numérisées » dit en clair. Reste : relire chaque écran de la visite guidée à 390 px ; « synthèse » et « sujets étudiés » du bandeau de chiffres à dire en clair.
+
 - **Visite du 20/12/2026 (dimanche, lexique, sources, « Nos chiffres sont-ils justes ? », pied de page)** : faite par lecture du code. Fait : « chiffrage », « Cour des comptes », « COR », « population simulée », « études » et « moteur de calcul » expliqués au toucher. Reste : visite en navigateur à 390 px de la page « Nos chiffres… » (cartes et verdicts) et du lexique (longueur) ; « périmètre » des cartes à dire en clair.
 
 - **Visite du 19/12/2026 (samedi, propositions et « Comparer »)** : faite par lecture du code. Fait : « ménages » et « loi d'aujourd'hui » expliqués dans « Comparer » et « Les propositions », attente du calcul annoncée aux lecteurs d'écran. Reste : visite en navigateur à 390 px de « Comparer » avec deux propositions chiffrées ; relire « Vrai ou faux » à 390 px ; « mission » dans les tuiles à dire en clair.

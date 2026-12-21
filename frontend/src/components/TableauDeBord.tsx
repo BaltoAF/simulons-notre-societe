@@ -69,7 +69,7 @@ function Tuile({ d, v, statut }: { d: Def; v?: ValeurIndicateur; statut: Indicat
       <span className="tuile-valeur">{Fleche && <Fleche size={16} strokeWidth={2.6} aria-hidden />}{fmt[0]}
         {!reference && <span className="sr-only"> ({SENS_TXT[sens]})</span>}</span>
       {/* « ménage » : explication au survol comme au toucher (le survol seul ne marche pas sur téléphone) */}
-      <span className="tuile-unite">{unite}{reference && v?.annee ? ` · ${v.annee}` : ''}{d.id === 'menages' && !reference && <> <Terme id="menage" icone /></>}</span>
+      <span className="tuile-unite">{unite}{reference && v?.annee ? ` · ${v.annee}` : ''}{d.id === 'menages' && !reference && <> <Terme id="menage" icone /></>}{d.id === 'emploi' && reference && <> <Terme id="actifs" icone /></>}</span>
       {manque && <span className="tuile-manque">{manque}</span>}
       {!reference && v?.confiance && <span className="tuile-conf"><ConfidenceBadge c={v.confiance} compact /></span>}
     </div>
