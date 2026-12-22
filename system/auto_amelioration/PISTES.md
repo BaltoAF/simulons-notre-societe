@@ -5,6 +5,8 @@ Chaque piste dit d'où elle vient. Les pistes « à soumettre » relèvent du re
 
 ## À faire
 
+- **Visite du 22/12/2026 (mardi, « Mes droits »)** : faite par lecture du code. Fait : ASF, ARS et AAH expliquées au toucher, allocations familiales précisées. Reste : visite en navigateur à 390 px (résultat, « Pourquoi ce montant ? ») ; taux écrits en dur dans `POURQUOI` (12,8 %, 18,6 %, 3,8 %…) à lire dans les règles.
+
 - **Visite du 21/12/2026 (lundi, accueil et visite guidée)** : faite en copie locale à 390 px et 1280 px (aucun débordement, aucune erreur). Fait : « des actifs » et « amendement » expliqués au toucher, « règles numérisées » dit en clair. Reste : relire chaque écran de la visite guidée à 390 px ; « synthèse » et « sujets étudiés » du bandeau de chiffres à dire en clair.
 
 - **Visite du 20/12/2026 (dimanche, lexique, sources, « Nos chiffres sont-ils justes ? », pied de page)** : faite par lecture du code. Fait : « chiffrage », « Cour des comptes », « COR », « population simulée », « études » et « moteur de calcul » expliqués au toucher. Reste : visite en navigateur à 390 px de la page « Nos chiffres… » (cartes et verdicts) et du lexique (longueur) ; « périmètre » des cartes à dire en clair.
