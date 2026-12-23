@@ -248,7 +248,7 @@ export default function Atelier() {
               const avant = Number(r.valeur)
               const detail = GENERATIONS.filter((id) => agesModifies.includes(id) && regles[id])
               return (
-                <Changement key={AGE_TERME} id={AGE_TERME} titre="Âge légal de départ à la retraite" avant={`${valeur(avant, r.unite, r.type)} (à terme)`}
+                <Changement key={AGE_TERME} id={AGE_TERME} titre="Âge légal de départ à la retraite" avant={`${valeur(avant, r.unite, r.type)} (pour les nés à partir de 1969)`}
                   apres={v !== avant ? valeur(v, r.unite, r.type) : null}
                   badge={v !== avant && <span className="badge primary">{ecartLisible(avant, v, r.unite)}</span>}
                   ouvert={ouvert === AGE_TERME || v === avant} repliable={v !== avant} onBasculer={() => setOuvert(ouvert === AGE_TERME ? null : AGE_TERME)}>
@@ -322,7 +322,7 @@ export default function Atelier() {
               {!changes.length && <div className="small muted" style={{ marginTop: 6, textAlign: 'center' }}>Réglez au moins une valeur pour voir ses effets.</div>}
               <label className="row" style={{ cursor: situation ? 'pointer' : 'default', flexWrap: 'nowrap', alignItems: 'flex-start', marginTop: 12 }}>
                 <input type="checkbox" checked={avecFoyer && !!situation} disabled={!situation} onChange={(e) => setAvecFoyer(e.target.checked)} style={{ marginTop: 3 }} />
-                <span className="small"><User size={14} /> Calculer aussi l'effet sur mon foyer{situation && avecFoyer && <span className="muted"> ({resumeSituation(situation)} · <Link to="/mes-droits?retour=atelier&modifier=1">modifier</Link>)</span>}</span>
+                <span className="small"><User size={14} /> Calculer aussi l'effet sur mon foyer <Terme id="foyer_fiscal" icone />{situation && avecFoyer && <span className="muted"> ({resumeSituation(situation)} · <Link to="/mes-droits?retour=atelier&modifier=1">modifier</Link>)</span>}</span>
               </label>
               {!situation && (
                 <div className="small muted" style={{ marginTop: 6 }}>Décrivez votre situation dans <Link to="/mes-droits?retour=atelier">Mes droits</Link>, ou choisissez un foyer qui vous ressemble :
