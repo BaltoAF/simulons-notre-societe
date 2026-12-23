@@ -153,7 +153,7 @@ export default function Accueil() {
             <h3><ShieldCheck size={18} /> Des principes non négociables</h3>
             <ul className="list small">
               <li><BadgeCheck size={15} color="var(--gain)" /> <strong>Pas de chiffre sans source.</strong> Chaque règle renvoie à son texte officiel (loi, décret, consignes des impôts) ; chaque estimation à son étude.</li>
-              <li><Scale size={15} color="var(--primary)" /> <strong>Neutralité.</strong> Toutes les études crédibles sont prises en compte, même contradictoires. La synthèse est calculée par une méthode publique.</li>
+              <li><Scale size={15} color="var(--primary)" /> <strong>Neutralité.</strong> Toutes les études crédibles sont prises en compte, même contradictoires. La <Terme id="synthese_etudes">synthèse</Terme> est calculée par une méthode publique.</li>
               <li><GitFork size={15} color="var(--accent)" /> <strong>Ouverture.</strong> Tester est libre et anonyme ; un compte ne sert qu'à enregistrer et partager. Le code et les données sont publics.</li>
             </ul>
           </div>
@@ -182,7 +182,7 @@ export default function Accueil() {
               <div><div className="kpi">{nombre(s.regles, 0)}</div><div className="kpi-label"><Terme id="regle">règles</Terme> de la loi mises en chiffres</div></div>
               <div><div className="kpi">{nombre(s.sources, 0)}</div><div className="kpi-label">sources référencées</div></div>
               <div><div className="kpi">{s.regles ? nombre(s.regles_texte_officiel / s.regles * 100, 0) : 0} %</div><div className="kpi-label">des règles prouvées par un texte officiel</div></div>
-              <div><div className="kpi">{nombre(s.estimations, 0)}</div><div className="kpi-label">résultats d'études, sur {nombre(s.preuves, 0)} sujets étudiés (emploi, prix, santé…)</div></div>
+              <div><div className="kpi">{nombre(s.estimations, 0)}</div><div className="kpi-label">résultats d'<Terme id="etudes">études</Terme>, sur {nombre(s.preuves, 0)} <Terme id="sujets_etudies">sujets étudiés</Terme> (emploi, prix, santé…)</div></div>
             </div>
           </div>
         </section>
