@@ -65,6 +65,7 @@ const TERMES: [RegExp, string][] = [
   [/loi de financement de la Sécurité sociale|\bLFSS\b/i, 'lfss'], [/\bPLFSS\b/, 'plfss'], [/prélèvements obligatoires/i, 'prelevements_obligatoires'], [/\bSécurité sociale\b/, 'securite_sociale'], [/\bcotisations?\b/i, 'cotisations'],
   [/impôt sur les sociétés/i, 'impot_societes'], [/taxe foncière/i, 'taxe_fonciere'], [/\bONDAM\b/, 'ondam'], [/niveau de vie/i, 'niveau_vie'],
   [/\bSDES\b/, 'sdes'], [/temps partiel/i, 'temps_partiel'], [/taux d['’]emploi/i, 'taux_emploi'], [/chiffre d['’]affaires/i, 'chiffre_affaires'],
+  [/impôt sur le revenu/i, 'impot_revenu'], [/Cour des comptes/, 'cour_comptes'], [/\bbarème progressif\b|\bbarème\b/, 'bareme'], [/\btranches? d['’]impôt\b/i, 'tranche_impot'], [/\bASPA\b|minimum vieillesse/, 'aspa'],
   [/\binflation\b/i, 'inflation'], [/\bindexation\b|\bindexé(?:e|s|es)?\b|\brevalorisation\b/i, 'indexation'],
 ]
 
@@ -295,7 +296,7 @@ function Detail({ q }: { q: Question }) {
                   // un chiffre écrit en toutes lettres (« 359,4 millions de tonnes de CO₂ ») s'affiche un peu plus petit
                   return <div className={`kpi ${t.length > 16 ? 'kpi-long' : ''}`}>{t}</div>
                 })()}
-                <div className="small muted">
+                <div className="small muted source-chiffre">
                   {s?.derniere?.date && <>{s.derniere.date.slice(0, 4)} · </>}
                   {s?.source ? (s.source.url
                     ? <a href={s.source.url} target="_blank" rel="noreferrer">{s.source.editeur ?? s.source.titre}{natureLien(s.source.url)} <ExternalLink size={11} /></a>
