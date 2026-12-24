@@ -5,6 +5,8 @@ Chaque piste dit d'où elle vient. Les pistes « à soumettre » relèvent du re
 
 ## À faire
 
+- **Visite du 24/12/2026 (jeudi, grandes questions)** : faite en copie locale à 390 px (aucun débordement, aucune erreur). Fait : « impôt sur le revenu », « Cour des comptes », « tranche d'impôt », « ASPA / minimum vieillesse » et « barème » (nouvelle entrée du lexique) expliqués au toucher ; zone tactile agrandie pour les sources sous les chiffres (« Insee », « DREES »). Reste : relire « Ce qui fait débat » à 390 px ; « solde » (immigration) à dire en clair ; taux écrits en dur dans `POURQUOI` (`MesDroits.tsx`).
+
 - **Visite du 23/12/2026 (mercredi, atelier)** : faite en copie locale à 390 px (étapes 1 et 2, aucun débordement, aucune erreur). Fait : « synthèse », « études », « sujets étudiés » expliqués (accueil), « à terme » dit en clair, « foyer » expliqué. Reste : parcourir les étapes 3 à 5 (effets, équilibres) à 390 px ; taux en dur dans `POURQUOI` (`MesDroits.tsx`).
 
 - **Visite du 22/12/2026 (mardi, « Mes droits »)** : faite par lecture du code. Fait : ASF, ARS et AAH expliquées au toucher, allocations familiales précisées. Reste : visite en navigateur à 390 px (résultat, « Pourquoi ce montant ? ») ; taux écrits en dur dans `POURQUOI` (12,8 %, 18,6 %, 3,8 %…) à lire dans les règles.
