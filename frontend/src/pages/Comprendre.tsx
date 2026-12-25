@@ -66,7 +66,8 @@ const TERMES: [RegExp, string][] = [
   [/impôt sur les sociétés/i, 'impot_societes'], [/taxe foncière/i, 'taxe_fonciere'], [/\bONDAM\b/, 'ondam'], [/niveau de vie/i, 'niveau_vie'],
   [/\bSDES\b/, 'sdes'], [/temps partiel/i, 'temps_partiel'], [/taux d['’]emploi/i, 'taux_emploi'], [/chiffre d['’]affaires/i, 'chiffre_affaires'],
   [/impôt sur le revenu/i, 'impot_revenu'], [/Cour des comptes/, 'cour_comptes'], [/\bbarème progressif\b|\bbarème\b/, 'bareme'], [/\btranches? d['’]impôt\b/i, 'tranche_impot'], [/\bASPA\b|minimum vieillesse/, 'aspa'],
-  [/\binflation\b/i, 'inflation'], [/\bindexation\b|\bindexé(?:e|s|es)?\b|\brevalorisation\b/i, 'indexation'],
+  [/\binflation\b/i, 'inflation'],
+  [/crédits? d['’]impôt/i, 'credit_impot'], [/\bprogressi(?:f|ve)\b/i, 'bareme'], [/part «[\s\u202f\u00a0]?patronale[\s\u202f\u00a0]?»|cotisations patronales/i, 'cotisations_patronales'], [/\bindexation\b|\bindexé(?:e|s|es)?\b|\brevalorisation\b/i, 'indexation'],
 ]
 
 function avecTermes(txt: string, deja: Set<string>): ReactNode[] {
@@ -201,7 +202,7 @@ function CarteVraiFaux({ c }: { c: VraiFaux }) {
         <div role="status" ref={reponse} tabIndex={-1} style={{ outline: 'none' }}>
           <span className={`badge ${VERDICTS[c.verdict].cls}`} style={{ fontSize: '.9rem' }}>{VERDICTS[c.verdict].txt}</span>
           <p style={{ margin: '8px 0 6px' }}>{avecChiffres(c.explication, q, v)}</p>
-          <div className="small muted">{sources.length > 0 && <>Sources : {sources.join(', ')}. </>}{c.lien && <Link to={c.lien.lien!}>{c.lien.libelle} →</Link>}</div>
+          <div className="small muted source-reponse">{sources.length > 0 && <>Sources : {sources.join(', ')}. </>}{c.lien && <Link to={c.lien.lien!}>{c.lien.libelle} →</Link>}</div>
           <button type="button" className="btn ghost" style={{ marginTop: 8 }} onClick={() => setVu(false)}>Masquer la réponse</button>
         </div>
       )}

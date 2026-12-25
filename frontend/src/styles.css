@@ -974,3 +974,9 @@ section.card.depliant:not(.ouvert):not(.link):hover { border-color: var(--primar
   .entete-candidat { align-items: flex-start; }
   .entete-candidat .portrait { width: 72px !important; height: 72px !important; font-size: 26px !important; margin-top: 6px; }
 }
+
+/* lien sous chaque réponse de « Vrai ou faux ? » : 18 px de haut, agrandi au doigt (visite du 25/12/2026) */
+@media (pointer: coarse), (max-width: 640px) {
+  .source-reponse a { position: relative; }
+  .source-reponse a::after { content: ''; position: absolute; inset: -12px -4px; }
+}

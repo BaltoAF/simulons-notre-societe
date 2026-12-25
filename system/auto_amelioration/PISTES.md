@@ -5,6 +5,8 @@ Chaque piste dit d'où elle vient. Les pistes « à soumettre » relèvent du re
 
 ## À faire
 
+- **Visite du 25/12/2026 (vendredi, budget et « Vrai ou faux »)** : faite en copie locale à 390 px (aucun débordement, aucune erreur). Fait : « progressif », « crédits d'impôt » et « part patronale » (nouvelle entrée du lexique) expliqués au toucher dans les réponses de « Vrai ou faux » ; zone tactile agrandie pour le lien sous chaque réponse. Les titres du « Sur 100 € » étaient déjà dits en clair (piste du 18/12 close). Reste : « veufs » (retraites, première dépense) à relier aux pensions de réversion ; taux écrits en dur dans `POURQUOI` (`MesDroits.tsx`).
+
 - **Visite du 24/12/2026 (jeudi, grandes questions)** : faite en copie locale à 390 px (aucun débordement, aucune erreur). Fait : « impôt sur le revenu », « Cour des comptes », « tranche d'impôt », « ASPA / minimum vieillesse » et « barème » (nouvelle entrée du lexique) expliqués au toucher ; zone tactile agrandie pour les sources sous les chiffres (« Insee », « DREES »). Reste : relire « Ce qui fait débat » à 390 px ; « solde » (immigration) à dire en clair ; taux écrits en dur dans `POURQUOI` (`MesDroits.tsx`).
 
 - **Visite du 23/12/2026 (mercredi, atelier)** : faite en copie locale à 390 px (étapes 1 et 2, aucun débordement, aucune erreur). Fait : « synthèse », « études », « sujets étudiés » expliqués (accueil), « à terme » dit en clair, « foyer » expliqué. Reste : parcourir les étapes 3 à 5 (effets, équilibres) à 390 px ; taux en dur dans `POURQUOI` (`MesDroits.tsx`).

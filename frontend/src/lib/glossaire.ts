@@ -140,4 +140,6 @@ export const GLOSSAIRE: Record<string, Entree> = {
   at_mp: { terme: 'AT-MP (accidents du travail et maladies professionnelles)', definition: "La branche de la Sécurité sociale qui indemnise un salarié blessé ou rendu malade par son travail : soins pris en charge, indemnités pendant l'arrêt, rente en cas de séquelles. Elle est financée surtout par les cotisations des employeurs." },
   // initiative du 20/12/2026 : le mot « chiffrage » de la page « Nos chiffres sont-ils justes ? »
   chiffrage: { terme: 'Chiffrage', definition: "Le calcul de ce qu'une mesure coûte ou rapporte à l'État, en milliards d'euros par an. Une institution publique (Cour des comptes, ministère des Finances…) en publie un pour une réforme ; le site refait le même calcul pour voir s'il trouve un montant proche." },
+  // initiative du 25/12/2026 : « Vrai ou faux ? » (les entreprises et leurs cotisations)
+  cotisations_patronales: { terme: 'Cotisations patronales', definition: "La part des cotisations sociales payée par l'employeur, en plus du salaire brut. Elle finance la retraite, la santé, la famille et le chômage. Le salarié, lui, paie sa propre part, retirée de son salaire brut.", exemple: "Pour un salaire brut de 2 000 €, l'employeur paie aussi ses cotisations patronales : le coût total pour l'entreprise est donc plus élevé que 2 000 €." },
 }
