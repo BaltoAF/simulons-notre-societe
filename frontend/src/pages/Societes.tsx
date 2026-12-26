@@ -63,7 +63,7 @@ export default function Societes() {
           <ul style={{ margin: '6px 0 0', paddingLeft: 18 }}>
             <li><strong>Partir d'un modèle</strong> : copiez la loi actuelle ou la proposition de quelqu'un, puis changez-la librement.</li>
             <li><strong>Comparer</strong> : deux propositions côte à côte, avec leurs effets.</li>
-            <li><strong>Suggérer un changement</strong> : sur la proposition de quelqu'un, il l'accepte ou non, comme un amendement.</li>
+            <li><strong>Suggérer un changement</strong> : sur la proposition de quelqu'un, il l'accepte ou non, comme un <Terme id="amendement">amendement</Terme>.</li>
           </ul>
         </details>
       )}

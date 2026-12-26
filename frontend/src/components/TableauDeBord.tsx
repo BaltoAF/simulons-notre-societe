@@ -19,7 +19,7 @@ export const TUILES: Def[] = [
   { id: 'finances', libelle: 'Argent public', libelleRef: 'Solde public', termeRef: 'solde_public',
     effet: (v) => [s(v, md(v)), 'milliards € par an'], ref: (v) => [s(v, md(v)), 'milliards € par an'] },
   // effet moyen par ménage, taxes sur les achats comprises ; gagnants et perdants dessous (la part de gagnants seule cache les pertes)
-  { id: 'menages', libelle: "Pouvoir d'achat", libelleRef: 'Ménages',
+  { id: 'menages', libelle: "Pouvoir d'achat", libelleRef: 'Ménages', termeRef: 'menage',
     effet: (v) => [Math.abs(v) < 0.5 ? '0' : s(v, nombre(Math.abs(v), 0)) + ' €', 'par ménage et par mois'] },
   { id: 'pauvrete', libelle: 'Taux de pauvreté', termeRef: 'pauvrete',
     effet: (v) => [Math.abs(v) < 0.005 ? '0' : s(v, nombre(Math.abs(v), 2)), 'point'], ref: (v) => [`${nombre(v, 1)} %`, 'des personnes'] },
@@ -40,8 +40,8 @@ function Tuile({ d, v, statut }: { d: Def; v?: ValeurIndicateur; statut: Indicat
       <span className="tuile-libelle">{libelle}</span><span className="tuile-valeur muted">…</span><span className="tuile-unite">en calcul</span></div>
   }
   if (reference && d.id === 'menages') {
-    return <div className="tuile vide"><span className="tuile-libelle">{libelle}</span>
-      <span className="tuile-valeur nc">—</span><span className="tuile-unite">point de départ</span></div>
+    return <div className="tuile vide"><span className="tuile-libelle">{d.termeRef ? <Terme id={d.termeRef}>{libelle}</Terme> : libelle}</span>
+      <span className="tuile-valeur nc">—</span><span className="tuile-unite">aucun écart : c'est la référence</span></div>
   }
   const val = v?.valeur
   const fmt = val === null || val === undefined ? null : reference ? d.ref?.(val) : d.effet(val)
