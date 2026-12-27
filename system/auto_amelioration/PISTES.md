@@ -5,6 +5,8 @@ Chaque piste dit d'où elle vient. Les pistes « à soumettre » relèvent du re
 
 ## À faire
 
+- **Visite du 27/12/2026 (dimanche, lexique, sources, « Nos chiffres… », pied de page)** : faite en copie locale à 390 px (aucun débordement, aucune erreur). Fait : recherche du lexique étiquetée avec message de résultat ; « fourchette » expliquée ; ponctuation de « Comparaison approchée ». Reste : les notes des chiffrages écrivent « euros 2024 » sans explication (données, pas du JSX) ; une barre de lettres pour le lexique (122 entrées) serait une nouveauté à passer en bêta.
+
 - **Visite du 26/12/2026 (samedi, propositions et « Comparer »)** : faite en copie locale à 390 px (aucun débordement, aucune erreur). Fait : tuile « Ménages » de la loi actuelle expliquée au toucher et « point de départ » dit en clair (« aucun écart : c'est la référence ») ; « amendement » expliqué dans « Comment ça marche ? » ; lien « Comment c'est calculé » de la légende à zone tactile agrandie. Reste : « veufs » (retraites) à relier aux pensions de réversion ; relire une proposition chiffrée à 390 px (aucune proposition publique en copie locale) ; taux écrits en dur dans `POURQUOI` (`MesDroits.tsx`).
 
 - **Visite du 25/12/2026 (vendredi, budget et « Vrai ou faux »)** : faite en copie locale à 390 px (aucun débordement, aucune erreur). Fait : « progressif », « crédits d'impôt » et « part patronale » (nouvelle entrée du lexique) expliqués au toucher dans les réponses de « Vrai ou faux » ; zone tactile agrandie pour le lien sous chaque réponse. Les titres du « Sur 100 € » étaient déjà dits en clair (piste du 18/12 close). Reste : « veufs » (retraites, première dépense) à relier aux pensions de réversion ; taux écrits en dur dans `POURQUOI` (`MesDroits.tsx`).

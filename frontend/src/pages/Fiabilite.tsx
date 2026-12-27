@@ -95,7 +95,7 @@ export default function Fiabilite() {
                 <div>
                   <div className="kpi-label">Chiffrage officiel ({r.annee})</div>
                   <div style={{ fontWeight: 700 }}>{montant(r.valeur_md)} par an</div>
-                  {r.fourchette_md && <div className="small muted">fourchette officielle : {fourchette(r.fourchette_md)}</div>}
+                  {r.fourchette_md && <div className="small muted"><Terme id="fourchette">fourchette</Terme> officielle : {fourchette(r.fourchette_md)}</div>}
                   <div className="small muted">{PERIMETRE[r.perimetre] ?? r.perimetre}</div>
                 </div>
                 <div>
@@ -115,7 +115,7 @@ export default function Fiabilite() {
                 </div>
               </div>
               {r.comparabilite === 'moyenne' && <div className="small" style={{ marginTop: 8 }}><span className="badge">Comparaison approchée</span>{' '}
-                <span className="muted">la réforme officielle portait sur une autre année ou un champ un peu différent : un écart peut s'expliquer par là.</span></div>}
+                <span className="muted">: la réforme officielle portait sur une autre année ou un champ un peu différent : un écart peut s'expliquer par là.</span></div>}
               {r.note && <p className="small ink2" style={{ margin: '8px 0 0' }}>{r.note}</p>}
               <div className="small muted" style={{ marginTop: 6 }}>
                 Source : {r.source.url ? <a href={r.source.url} target="_blank" rel="noreferrer">{r.source.editeur ? `${r.source.editeur}, ` : ''}{r.source.titre ?? r.source.id}{natureLien(r.source.url)} <ExternalLink size={12} /></a>
