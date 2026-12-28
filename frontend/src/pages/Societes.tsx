@@ -69,7 +69,7 @@ export default function Societes() {
       )}
       <div className="row" style={{ margin: '12px 0 18px' }}>
         <form className="input-suffix grow" style={{ maxWidth: 420 }} onSubmit={(e) => { e.preventDefault(); params.set('q', q); setParams(params) }}>
-          <input type="search" placeholder="Rechercher une proposition" value={q} onChange={(e) => setQ(e.target.value)} />
+          <input type="search" aria-label="Rechercher une proposition" placeholder="Rechercher une proposition" value={q} onChange={(e) => setQ(e.target.value)} />
           <span className="suffix"><Search size={16} /></span>
         </form>
         <div className="choices">

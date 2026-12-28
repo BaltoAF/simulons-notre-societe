@@ -127,7 +127,7 @@ export function RulePicker({ onPick, onClose, exclude, domaine = '', idees = [],
     <Modal title="Quelle règle voulez-vous changer ?" onClose={onClose} width={820}>
       <div className="row" style={{ marginBottom: 12 }}>
         <div className="input-suffix grow">
-          <input type="search" autoFocus placeholder="Rechercher : RSA, TVA, SMIC, peine, retraite…" value={q} onChange={(e) => setQ(e.target.value)} />
+          <input type="search" autoFocus aria-label="Rechercher une règle" placeholder="Rechercher : RSA, TVA, SMIC, peine, retraite…" value={q} onChange={(e) => setQ(e.target.value)} />
           <span className="suffix"><Search size={16} /></span>
         </div>
         <select value={dom} onChange={(e) => setDom(e.target.value)} style={{ width: 'auto' }}>

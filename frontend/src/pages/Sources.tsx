@@ -20,7 +20,7 @@ export default function Sources() {
       <p className="small muted" style={{ maxWidth: 800 }}>Par où commencer ? Les « Textes officiels » et les « Statistiques publiques » sont les plus solides : ce sont eux qui fixent les valeurs de la loi actuelle. Les <Terme id="etudes">études</Terme> et les rapports servent à estimer les effets d'une réforme, avec moins de certitude.</p>
       <div className="row" style={{ margin: '10px 0 16px' }}>
         <form className="input-suffix grow" style={{ maxWidth: 420 }} onSubmit={(e) => { e.preventDefault(); if (q) p.set('q', q); else p.delete('q'); setP(p) }}>
-          <input type="search" placeholder="Titre, éditeur, auteur…" value={q} onChange={(e) => setQ(e.target.value)} />
+          <input type="search" aria-label="Chercher une source" placeholder="Titre, éditeur, auteur…" value={q} onChange={(e) => setQ(e.target.value)} />
           <span className="suffix"><Search size={16} /></span>
         </form>
       </div>

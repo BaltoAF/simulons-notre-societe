@@ -17,26 +17,26 @@ const ECRANS = [
   {
     Icone: GitFork,
     titre: '1. Réimaginez les règles de la France',
-    texte: "« Et si le salaire minimum augmentait ? Et si on baissait les impôts ? » Changez une règle, ou cent : le site simule tout, pour vous "
-      + "et pour le pays, et vous aide à trouver vos équilibres entre argent public, climat et bien-être. Pas à pas, vous imaginez votre France, et si vous voulez, votre programme.",
+    texte: <>« Et si le salaire minimum augmentait ? Et si on baissait les impôts ? » Changez une règle, ou cent : le site simule tout, pour vous
+      et pour le pays, et vous aide à trouver vos <Terme id="equilibre">équilibres</Terme> entre argent public, climat et bien-être. Pas à pas, vous imaginez votre France, et si vous voulez, votre programme.</>,
   },
   {
     Icone: Users,
     titre: '2. Partez des idées des autres',
-    texte: <>Chacun peut enregistrer sa version des règles : une « proposition ». Comparez-les, partez de celle de quelqu'un, ou suggérez-lui un changement
+    texte: <>Chacun peut enregistrer sa version des règles : une « <Terme id="societe">proposition</Terme> ». Comparez-les, partez de celle de quelqu'un, ou suggérez-lui un changement
       qu'il acceptera ou non, comme un <Terme id="amendement">amendement</Terme>. Un parti pourrait y écrire son programme, et ses adhérents l'amender.</>,
   },
   {
     Icone: Calculator,
     titre: '3. Voyez ce que ça change pour vous',
-    texte: "Décrivez votre foyer en trois étapes : le site calcule vos aides, vos impôts, ce qui vous reste chaque mois et l'âge auquel vous pourrez partir à la retraite. "
-      + 'Vos réponses restent sur votre appareil.',
+    texte: <>Décrivez votre <Terme id="menage">foyer</Terme> en trois étapes : le site calcule vos aides, vos impôts, ce qui vous reste chaque mois et l'âge auquel vous pourrez partir à la retraite.
+      Vos réponses restent sur votre appareil.</>,
   },
   {
     Icone: BadgeCheck,
     titre: '4. Chaque chiffre dit d\'où il vient',
-    texte: "Chaque règle renvoie au texte de loi qui la fixe, chaque estimation à ses études. Une étiquette « Fiabilité » dit à quel point on peut s'y fier, "
-      + "et nos calculs sont comparés à ceux des institutions publiques.",
+    texte: <>Chaque règle renvoie au texte de loi qui la fixe, chaque estimation à ses <Terme id="etudes">études</Terme>. Une étiquette « <Terme id="confiance">Fiabilité</Terme> » dit à quel point on peut s'y fier,
+      et nos calculs sont comparés à ceux des institutions publiques.</>,
     exemple: true,
   },
 ]
