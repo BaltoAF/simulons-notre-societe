@@ -5,6 +5,8 @@ Chaque piste dit d'où elle vient. Les pistes « à soumettre » relèvent du re
 
 ## À faire
 
+- **Visite du 29/12/2026 (mardi, « Mes droits »)** : faite par lecture du code. Fait : « SMIC » (prime d'activité), « CAF » (ASF, PAJE) et « PAJE » expliqués au toucher dans « Pourquoi ce montant ? ». Reste : visite en navigateur à 390 px du résultat ; taux écrits en dur dans `POURQUOI` (12,8 %, 18,6 %, 17,2 %) à lire dans les règles ; « bonification » et « décote » du texte du barème à relire.
+
 - **Visite du 28/12/2026 (lundi, accueil et visite guidée)** : faite en copie locale à 390 px (aucun débordement, aucune erreur). Fait : cinq mots de la visite guidée expliqués au toucher ; champs de recherche étiquetés. Reste : les descriptions des idées toutes prêtes de l'accueil (« tranche », « pensions de base ») sont des chaînes simples dans des boutons, sans explication au toucher ; champ « Filtrer… » de Systeme.tsx (page réservée) non étiqueté.
 
 - **Visite du 27/12/2026 (dimanche, lexique, sources, « Nos chiffres… », pied de page)** : faite en copie locale à 390 px (aucun débordement, aucune erreur). Fait : recherche du lexique étiquetée avec message de résultat ; « fourchette » expliquée ; ponctuation de « Comparaison approchée ». Reste : les notes des chiffrages écrivent « euros 2024 » sans explication (données, pas du JSX) ; une barre de lettres pour le lexique (122 entrées) serait une nouveauté à passer en bêta.
