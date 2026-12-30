@@ -157,3 +157,13 @@ def test_suggestion_en_un_parcours():
         assert p.status_code == 200, p.text
         assert [ch["regle"] for ch in p.json()["changements"]] == ["fiscalite.tva.taux_normal"]
         assert c.get(f"/api/societes/{sid}").json()["propositions"][0]["titre"] == "TVA à 20,5 %"
+
+
+def test_adresse_absurde_ne_provoque_pas_d_erreur_serveur():
+    """Des robots testent des adresses très longues : le site répond par sa page d'entrée, sans erreur 500."""
+    from app.main import FRONTEND_DIST
+    if not FRONTEND_DIST.exists():
+        return
+    with TestClient(app, raise_server_exceptions=False) as c:
+        r = c.get("/dist/" + "a" * 400 + "/@id/x")
+        assert r.status_code == 200
