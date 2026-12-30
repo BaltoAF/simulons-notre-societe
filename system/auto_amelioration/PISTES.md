@@ -5,6 +5,7 @@ Chaque piste dit d'où elle vient. Les pistes « à soumettre » relèvent du re
 
 ## À faire
 
+- **Visite du 30/12/2026 (mercredi, atelier)** : relecture du code de l'atelier et du budget. Fait : « Sécurité sociale », « RSA » (renvois du budget) et « déficit » (économies) expliqués au toucher ; adresses absurdes des robots ne provoquent plus d'erreur 500. Reste : parcourir les étapes 3 à 5 à 390 px en copie locale ; chiffre « 274 milliards » en dur dans `RENVOIS` (`BudgetEditor.tsx`), à lire dans les données.
 - **Visite du 29/12/2026 (mardi, « Mes droits »)** : faite par lecture du code. Fait : « SMIC » (prime d'activité), « CAF » (ASF, PAJE) et « PAJE » expliqués au toucher dans « Pourquoi ce montant ? ». Reste : visite en navigateur à 390 px du résultat ; taux écrits en dur dans `POURQUOI` (12,8 %, 18,6 %, 17,2 %) à lire dans les règles ; « bonification » et « décote » du texte du barème à relire.
 
 - **Visite du 28/12/2026 (lundi, accueil et visite guidée)** : faite en copie locale à 390 px (aucun débordement, aucune erreur). Fait : cinq mots de la visite guidée expliqués au toucher ; champs de recherche étiquetés. Reste : les descriptions des idées toutes prêtes de l'accueil (« tranche », « pensions de base ») sont des chaînes simples dans des boutons, sans explication au toucher ; champ « Filtrer… » de Systeme.tsx (page réservée) non étiqueté.

@@ -993,7 +993,11 @@ if FRONTEND_DIST.exists():
         if path.startswith("api/"):
             raise HTTPException(404, "Ressource inconnue")
         f = FRONTEND_DIST / path
-        if path and f.is_file():
+        try:
+            est_un_fichier = bool(path) and f.is_file()
+        except (OSError, ValueError):  # adresse absurde (nom trop long, caractère nul…) : simple page d'entrée
+            est_un_fichier = False
+        if est_un_fichier:
             return FileResponse(f)
         # la page d'entrée doit être relue à chaque visite : après une mise à jour du site, elle pointe vers les
         # nouveaux fichiers (dont les noms changent) ; ceux-ci, eux, peuvent rester en cache

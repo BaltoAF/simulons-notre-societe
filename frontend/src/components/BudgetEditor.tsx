@@ -8,17 +8,18 @@ import { infoMission } from '../lib/missions'
 import { AGE_TERME } from '../lib/retraite'
 import { Terme } from './Terme'
 import { Modal } from './ui'
+import type { ReactNode } from 'react'
 
 type Mode = 'repartir' | 'total'
 
 // ce que l'on cherche souvent dans le budget de l'État alors que c'est payé ailleurs (Sécurité sociale) : on y renvoie
-const RENVOIS: { motif: RegExp; texte: string; lien: string; regle: string }[] = [
+const RENVOIS: { motif: RegExp; texte: ReactNode; lien: string; regle: string }[] = [
   { motif: /hopita|sante|soin|medec|medic|maladie/, regle: 'budget.secu.ondam.total', lien: "Dépenser plus (ou moins) pour l'hôpital et les soins",
-    texte: "L'hôpital, les médecins et les médicaments sont payés surtout par la Sécurité sociale (environ 274 milliards € par an), pas par le budget de l'État." },
+    texte: <>L'hôpital, les médecins et les médicaments sont payés surtout par la <Terme id="securite_sociale">Sécurité sociale</Terme> (environ 274 milliards € par an), pas par le budget de l'État.</> },
   { motif: /retraite|pension/, regle: AGE_TERME, lien: "Changer l'âge de départ à la retraite",
-    texte: "Les retraites sont payées par la Sécurité sociale et les caisses de retraite, pas par le budget de l'État." },
+    texte: <>Les retraites sont payées par la <Terme id="securite_sociale">Sécurité sociale</Terme> et les caisses de retraite, pas par le budget de l'État.</> },
   { motif: /rsa|allocation|familial|chomage/, regle: 'prestations.rsa.montant_forfaitaire', lien: 'Changer le montant du RSA',
-    texte: 'Le RSA, les allocations familiales et le chômage dépendent surtout de leurs règles (montants, durées), pas de ce budget.' },
+    texte: <>Le <Terme id="rsa">RSA</Terme>, les allocations familiales et le chômage dépendent surtout de leurs règles (montants, durées), pas de ce budget.</> },
 ]
 
 export function BudgetEditor({ regles, overrides, onClose, onApply, onRegle }: {
@@ -115,7 +116,7 @@ export function BudgetEditor({ regles, overrides, onClose, onApply, onRegle }: {
       ? <div className="muted">Utilisez + et − pour dépenser plus ou moins.</div>
       : ecartTotal > 0
         ? <div><strong className="delta neg">+{milliards(ecartTotal)} de dépenses par an</strong>{Math.abs(ecartTotal) >= 0.4 && <> (environ {parMenageMois(ecartTotal)} par mois et par <Terme id="menage">ménage</Terme>)</>}. Il faudra les financer : à l'étape suivante, le site vous proposera comment.</div>
-        : <div><strong className="delta pos">{milliards(Math.abs(ecartTotal))} d'économies par an</strong>{Math.abs(ecartTotal) >= 0.4 && <> (environ {parMenageMois(ecartTotal)} par mois et par <Terme id="menage">ménage</Terme>)</>}. Elles réduisent le déficit, ou financent vos autres mesures.</div>
+        : <div><strong className="delta pos">{milliards(Math.abs(ecartTotal))} d'économies par an</strong>{Math.abs(ecartTotal) >= 0.4 && <> (environ {parMenageMois(ecartTotal)} par mois et par <Terme id="menage">ménage</Terme>)</>}. Elles réduisent le <Terme id="deficit">déficit</Terme>, ou financent vos autres mesures.</div>
   )
 
   return (
