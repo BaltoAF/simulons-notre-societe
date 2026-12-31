@@ -5,6 +5,8 @@ Chaque piste dit d'où elle vient. Les pistes « à soumettre » relèvent du re
 
 ## À faire
 
+- **Visite du 31/12/2026 (jeudi, grandes questions)** : faite par lecture du code. Fait : « solde », « espérance de vie », « pauvre » et « indice de Gini » expliqués au toucher. Reste : relire « Ce qui fait débat » à 390 px en copie locale ; « solde migratoire » et « natifs » non utilisés dans les textes ; « bonne santé » à relier à sa source (DREES) dans l'explication ; taux écrits en dur dans `POURQUOI` (`MesDroits.tsx`).
+
 - **Visite du 30/12/2026 (mercredi, atelier)** : relecture du code de l'atelier et du budget. Fait : « Sécurité sociale », « RSA » (renvois du budget) et « déficit » (économies) expliqués au toucher ; adresses absurdes des robots ne provoquent plus d'erreur 500. Reste : parcourir les étapes 3 à 5 à 390 px en copie locale ; chiffre « 274 milliards » en dur dans `RENVOIS` (`BudgetEditor.tsx`), à lire dans les données.
 - **Visite du 29/12/2026 (mardi, « Mes droits »)** : faite par lecture du code. Fait : « SMIC » (prime d'activité), « CAF » (ASF, PAJE) et « PAJE » expliqués au toucher dans « Pourquoi ce montant ? ». Reste : visite en navigateur à 390 px du résultat ; taux écrits en dur dans `POURQUOI` (12,8 %, 18,6 %, 17,2 %) à lire dans les règles ; « bonification » et « décote » du texte du barème à relire.
 
