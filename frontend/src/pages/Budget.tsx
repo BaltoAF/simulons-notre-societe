@@ -288,7 +288,7 @@ export default function Budget() {
               {LEVIERS_FONCTION[f.id] && <Link className="small" to={`/atelier?regle=${LEVIERS_FONCTION[f.id][0]}`}>{LEVIERS_FONCTION[f.id][1]} →</Link>}
               {ouvert === f.id && f.detail && (
                 <ul className="list small" style={{ marginLeft: 12 }}>
-                  {f.detail.map((d) => <li key={d.id} className="list-row" style={{ padding: '5px 0' }}><span>{d.id === 'protection_sociale_survivants' ? <>Pensions de réversion (pour le veuf ou la veuve)</> : d.titre}</span><span>{milliards(d.md)} · {euros(d.par_habitant_an)}/hab.</span></li>)}
+                  {f.detail.map((d) => <li key={d.id} className="list-row" style={{ padding: '5px 0' }}><span>{d.id === 'protection_sociale_survivants' ? <><Terme id="reversion">Pensions de réversion</Terme> (pour le veuf ou la veuve)</> : d.id === 'protection_sociale_exclusion' ? <Terme id="exclusion_sociale">{d.titre}</Terme> : d.titre}</span><span>{milliards(d.md)} · {euros(d.par_habitant_an)}/hab.</span></li>)}
                   {/* le détail publié ne couvre pas tout : la différence s'affiche, pour que la somme tombe juste */}
                   {(() => { const reste = f.md - f.detail.reduce((a, d) => a + d.md, 0); return reste > 0.5
                     ? <li className="list-row" style={{ padding: '5px 0' }}><span className="muted">Autres dépenses de ce domaine</span><span className="muted">{milliards(reste)}</span></li> : null })()}
@@ -297,7 +297,7 @@ export default function Budget() {
             </div>
           ))}
           {!toutesFonctions && n.fonctions.length > 5 && <button className="btn ghost small" onClick={() => setToutesFonctions(true)}>Voir {n.fonctions.length - 5 > 1 ? `les ${n.fonctions.length - 5} autres domaines` : "l'autre domaine"}</button>}
-          <div className="small muted">Source : <Terme id="eurostat">Eurostat</Terme> / <Terme id="insee">Insee</Terme>, comptes des <Terme id="administrations">administrations publiques</Terme>, classés par grande fonction selon une règle commune à tous les pays.</div>
+          <div className="small muted">Source : <Terme id="eurostat">Eurostat</Terme> / <Terme id="insee">Insee</Terme>, comptes des <Terme id="administrations">administrations publiques</Terme>, classés par grande fonction selon une règle commune à tous les pays (la <Terme id="cofog">COFOG</Terme>).</div>
         </div>
         <div className="card">
           <h3><PiggyBank size={18} /> D'où vient l'argent</h3>
