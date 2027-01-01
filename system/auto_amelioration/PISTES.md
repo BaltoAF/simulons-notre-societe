@@ -5,6 +5,8 @@ Chaque piste dit d'où elle vient. Les pistes « à soumettre » relèvent du re
 
 ## À faire
 
+- **Visite du 01/01/2027 (vendredi, budget)** : faite par lecture du code. Fait : « Pensions de réversion », « Exclusion sociale » et « COFOG » expliqués au toucher. Reste : relire le budget à 390 px en copie locale ; les titres des domaines (boutons) ne peuvent pas porter d'explication au toucher sans restructurer le bouton ; taux écrits en dur dans `POURQUOI` (`MesDroits.tsx`).
+
 - **Visite du 31/12/2026 (jeudi, grandes questions)** : faite par lecture du code. Fait : « solde », « espérance de vie », « pauvre » et « indice de Gini » expliqués au toucher. Reste : relire « Ce qui fait débat » à 390 px en copie locale ; « solde migratoire » et « natifs » non utilisés dans les textes ; « bonne santé » à relier à sa source (DREES) dans l'explication ; taux écrits en dur dans `POURQUOI` (`MesDroits.tsx`).
 
 - **Visite du 30/12/2026 (mercredi, atelier)** : relecture du code de l'atelier et du budget. Fait : « Sécurité sociale », « RSA » (renvois du budget) et « déficit » (économies) expliqués au toucher ; adresses absurdes des robots ne provoquent plus d'erreur 500. Reste : parcourir les étapes 3 à 5 à 390 px en copie locale ; chiffre « 274 milliards » en dur dans `RENVOIS` (`BudgetEditor.tsx`), à lire dans les données.
