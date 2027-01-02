@@ -67,6 +67,8 @@ const TERMES: [RegExp, string][] = [
   [/\bSDES\b/, 'sdes'], [/temps partiel/i, 'temps_partiel'], [/taux d['’]emploi/i, 'taux_emploi'], [/chiffre d['’]affaires/i, 'chiffre_affaires'],
   [/impôt sur le revenu/i, 'impot_revenu'], [/Cour des comptes/, 'cour_comptes'], [/\bbarème progressif\b|\bbarème\b/, 'bareme'], [/\btranches? d['’]impôt\b/i, 'tranche_impot'], [/\bASPA\b|minimum vieillesse/, 'aspa'],
   [/\binflation\b/i, 'inflation'],
+  // initiative du 02/01/2027 : « veufs » (pension de réversion), « intérêts de la dette » et « points » de PIB dits en clair
+  [/\bveufs?\b/i, 'reversion'], [/intérêts de la dette(?: publique)?/i, 'charge_dette'], [/\bpoints? de (?:PIB|pourcentage)\b/i, 'point_pourcentage'],
   [/\bsoldes?\b/i, 'solde'], [/espérance de vie/i, 'esperance_vie'], [/\bpauvre\b|seuil de pauvreté|taux de pauvreté/i, 'pauvrete'], [/indice de Gini/, 'gini'],
   [/crédits? d['’]impôt/i, 'credit_impot'], [/\bprogressi(?:f|ve)\b/i, 'bareme'], [/part «[\s\u202f\u00a0]?patronale[\s\u202f\u00a0]?»|cotisations patronales/i, 'cotisations_patronales'], [/\bindexation\b|\bindexé(?:e|s|es)?\b|\brevalorisation\b/i, 'indexation'],
 ]
